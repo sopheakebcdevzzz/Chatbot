@@ -1,0 +1,172 @@
+{
+    "Q1": {
+      "question": "What is the name of the university?",
+      "answer": "Royal University of Phnom Penh. abreviation : RUPP. in khemer usually called សាកលវិទ្យាល័យភូមិន្ទភ្នំពេញ​ or សាលាភូមិន្ទ. "
+    },
+    "Q1_1": {
+      "question": "What is the motto of the Royal University of Phnom Penh?",
+      "answer": "the motto of the Royal University of Phnom Penh is Education, Research and Service to Society"
+    },
+    "Q2": {
+      "question": "Where is the Royal University of Phnom Penh located?",
+      "answer": "Phnom Penh, Cambodia"
+    },
+    "Q3": {
+      "question": "What is the official website of the Royal University of Phnom Penh?",
+      "answer": "https://rupp.edu.kh"
+    },
+    "Q4": {
+      "question": "What is the motto of the Royal University of Phnom Penh?",
+      "answer": "Education, Research and Service to Society"
+    },
+    "Q5": {
+      "question": "What is the Google Maps link for the Royal University of Phnom Penh?",
+      "answer": "https://maps.app.goo.gl/uKjja6QBLBq8teFm6"
+    },
+    "Q6": {
+      "question": "What faculties  or institutes are available at the Royal University of Phnom Penh (RUPP)?",
+      "answer": [
+        "Faculty of Science",
+        "Faculty of Social Sciences and Humanities",
+        "Faculty of Engineering",
+        "Faculty of Development Studies",
+        "Faculty of Education",
+        "Institute of Foreign Languages",
+        "Institute for International Studies and Public Policy"
+      ]
+    },
+    "Q7": {
+      "question": "What departments are under the Faculty of Science?",
+      "answer": [
+        "Department of Biology",
+        "Department of Chemistry",
+        "Department of Computer Science",
+        "Department of Environmental Science",
+        "Department of Mathematics",
+        "Department of Physics"
+      ]
+    },
+    "Q8": {
+      "question": "What departments are under the Faculty of Social Sciences and Humanities?",
+      "answer": [
+        "Department of Geography and Land Management",
+        "Department of History",
+        "Department of Khmer Literature",
+        "Department of International Business Management",
+        "Department of Linguistics",
+        "Department of Media and Communication",
+        "Department of Philosophy",
+        "Department of Psychology",
+        "Department of Sociology",
+        "Department of Social Works",
+        "Department of Tourism"
+      ]
+    },
+    "Q9": {
+      "question": "What departments are under the Faculty of Engineering?",
+      "answer": [
+        "Department of Information Technology Engineering",
+        "Department of Bio-Engineering Biotechnology",
+        "Department of Telecommunication and Electronic Engineering",
+        "Department of Environmental Engineering",
+        "Department of Supply Chain & Automation"
+      ]
+    },
+    "Q10": {
+      "question": "What departments are under the Faculty of Development Studies?",
+      "answer": [
+        "Department of Community Development",
+        "Department of Economic Development",
+        "Department of Natural Resource Management and Development",
+        "Department of Sustainable Urban Planning and Development"
+      ]
+    },
+    "Q11": {
+      "question": "What departments are under the Faculty of Education?",
+      "answer": [
+        "Department of Life Long Learning",
+        "Department of Educational Studies",
+        "Department of Higher Education Development and Management"
+      ]
+    },
+    "Q12": {
+      "question": "What institutes are part of the Royal University of Phnom Penh?",
+      "answer": [
+        "Institute of Foreign Languages",
+        "Institute for International Studies and Public Policy"
+      ]
+    },
+    "Q13": {
+      "question": "What departments are under the Institute of Foreign Languages?",
+      "answer": [
+        "Department of Chinese",
+        "Department of English",
+        "Department of French",
+        "Department of Japanese",
+        "Department of Korean",
+        "Department of Thai"
+      ]
+    },
+    "Q14": {
+      "question": "What programs are offered by the Department of Chinese?",
+      "answer": ["Bachelor of Arts in Chinese"]
+    },
+    "Q15": {
+      "question": "Where can I find more information about the Department of Chinese?",
+      "answer": "https://rupp.edu.kh/ifl/chinese/"
+    },
+    "Q16": {
+      "question": "What programs are offered by the Department of English?",
+      "answer": ["Bachelor of Arts in English"]
+    },
+    "Q17": {
+      "question": "Where can I find more information about the Department of English?",
+      "answer": "https://rupp.edu.kh/ifl/english/"
+    },
+    "Q18": {
+      "question": "What programs are offered by the Department of French?",
+      "answer": ["Bachelor of Arts in French"]
+    },
+    "Q19": {
+      "question": "Where can I find more information about the Department of French?",
+      "answer": "https://rupp.edu.kh/ifl/french/"
+    },
+    "Q20": {
+      "question": "What departments are under the Institute for International Studies and Public Policy?",
+      "answer": [
+        "Department of International Relations",
+        "Department of International Economics",
+        "Department of Political Science and Public Policy",
+        "Department of Vietnamese Studies"
+      ]
+    },
+    "Q21": {
+      "question": "What programs are offered by the Department of International Relations?",
+      "answer": ["Bachelor of Arts in International Relations"]
+    },
+    "Q22": {
+      "question": "Where can I find more information about the Department of International Relations?",
+      "answer": "https://rupp.edu.kh/iispp/dir/"
+    },
+    "Q23": {
+      "question": "What programs are offered by the Department of International Economics?",
+      "answer": ["Bachelor of Arts in International Economics"]
+    },
+    "Q24": {
+      "question": "Where can I find more information about the Department of International Economics?",
+      "answer": "https://rupp.edu.kh/iispp/dieco/"
+    },
+    "Q25": {
+      "question": "What programs are offered by the Department of Political Science and Public Policy?",
+      "answer": ["Bachelor of Arts in Political Science and Public Policy"]
+    },
+    "Q26": {
+      "question": "Where can I find more information about the Department of Political Science and Public Policy?",
+      "answer": "https://rupp.edu.kh/iispp/dpspp/"
+    },
+    "Q27": {
+      "question": "What programs are offered by the Department of Vietnamese Studies?",
+      "answer": ["Bachelor of Arts in Vietnamese Studies"]
+    }
+  }
+  

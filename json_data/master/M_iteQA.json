@@ -1,0 +1,391 @@
+{
+  "Q1": {
+    "question": "What is the purpose of establishing the Master of IT Engineering (MITE) program at RUPP?",
+    "answer": "The MITE program was established to develop qualified and professional human resources in information and communication technologies (ICT) to meet the increasing demand in Cambodia's growing IT and telecommunications sectors."
+  },
+  "Q2": {
+    "question": "What is the vision of the Master of IT Engineering program?",
+    "answer": "The vision is to upgrade students’ skills and knowledge in ICT to a specialist level, preparing them for various ICT careers by teaching the latest developments and research trends and enabling them to conduct international-standard research projects."
+  },
+  "Q3": {
+    "question": "What career opportunities are available to graduates of the Master of IT Engineering program?",
+    "answer": "Graduates can work as programmers/software developers, database administrators, system analysts, IT consultants, researchers, network administrators, wireless/mobile specialists, IT educators, or sales and marketing managers in IT or electronics companies."
+  },
+  "Q4": {
+    "question": "Which international universities cooperate with the Master of IT Engineering program at RUPP?",
+    "answer": "The program cooperates with universities such as Group T and International University College Leuven (Belgium), Waseda University (Japan), Dresden University of Technology (Germany), IWR Heidelberg University (Germany), and Pace University (USA), among others."
+  },
+  "Q5": {
+    "question": "How does the program collaborate with private companies?",
+    "answer": "The program builds relationships and cooperation with local and international private companies to provide students with practical work experience and job opportunities."
+  },
+  "Q6": {
+    "question": "What facilities are available to support student learning and research in the Master of IT Engineering program?",
+    "answer": "The program has laboratories fully equipped with high-tech computers and network equipment for experiments and practical training."
+  },
+  "Q7": {
+    "question": "How is the curriculum developed for the Master of IT Engineering program?",
+    "answer": "The curriculum is co-designed with international university partners and emphasizes building both research and professional skills."
+  },
+  "Q8": {
+    "question": "What are the special features of the Master of IT Engineering program?",
+    "answer": "The program focuses on building a strong technical foundation in the first year, then allows students to specialize in their preferred research area during the second year."
+  },
+  "Q9": {
+    "question": "What are the three research focus areas students can choose from in the second year?",
+    "answer": "Students can specialize in Software Development, Network Engineering, or Multimedia Science."
+  },
+  "Q10": {
+    "question": "What does the Software Development area focus on?",
+    "answer": "It focuses on education and research in computer software development, software project management, and offers guided research projects with experienced instructors."
+  },
+  "Q11": {
+    "question": "What knowledge and skills are taught in the Network Engineering area?",
+    "answer": "This area prepares students to become professional network administrators or engineers, covering wired and wireless communications such as Wireless LAN, WiMAX, cellular networks, and satellite communications, with practical lab experiments."
+  },
+  "Q12": {
+    "question": "What opportunities does the Multimedia Science area offer?",
+    "answer": "Students can learn and conduct research in computer media, 3D modeling, computer graphics, multimedia presentations, image processing, and media design."
+  },
+  "Q13": {
+    "question": "Who should enroll in the Master of IT Engineering program?",
+    "answer": "Those currently working in the ICT industry or government sector who want to advance their careers, those seeking to enhance their knowledge to a specialist level, and fresh graduates aiming to increase their career opportunities."
+  },
+  "Q14": {
+    "question": "What are the program admission requirements for the Master of IT Engineering?",
+    "answer": "Applicants must hold a Bachelor Degree in Computer Science, Information Technology, Management Information Systems, Electrical and Electronic Engineering or equivalent; pass an English test prepared by the program; and submit a completed application form with required documents."
+  },
+  "Q15": {
+    "question": "What documents are required for application to the Master of IT Engineering program?",
+    "answer": "A completed application form, certified copy of Bachelor Degree or equivalent, transcript, three recent 4 x 6 photos, and a valid ID card or family book copy."
+  },
+  "Q16": {
+    "question": "What is the application process for the Master of IT Engineering program?",
+    "answer": "Request the program information booklet and application form from the office or website, fill out and submit the application with required documents by the deadline, undergo document screening and an English test, and await the announcement of admission results."
+  },
+  "Q17": {
+    "question": "What happens after submitting the application for the Master of IT Engineering program?",
+    "answer": "The academic board screens the documents to check eligibility, candidates take an English test, and final results are announced. Successful candidates receive further information about admission and tuition payment."
+  },
+  "Q18": {
+    "question": "What are the program information details such as class timing, language, duration, and location?",
+    "answer": "Classes are offered in morning, afternoon, evening, or weekend sessions. Instruction is in English and Khmer. The program duration is 4 semesters and takes place at the RUPP main campus."
+  },
+  "Q19": {
+    "question": "Who is Mr. Phal DES and what is his qualification?",
+    "answer": "Mr. Phal DES is the Vice Rector. He holds a Diplôme d'Etudes Spéciales en informatique Appliquée aux Science de L’Education (Université Libre de Bruxelles, Belgium, 1998) and a D.E.A en télématique et Organisation (Université Libre de Bruxelles, Belgium, 1999)."
+  },
+  "Q20": {
+    "question": "Who is Mr. Ngorn Moi and what are his qualifications?",
+    "answer": "Mr. Ngorn Moi is the Deputy Director of the IT Center. He holds B.Sc. degrees in Physics and Computer Science and Engineering from RUPP (2003) and an M.Sc. in Information Technology from RUPP (2005)."
+  },
+  "Q21": {
+    "question": "Who is Mr. Mauk Pheakdei and what is his background?",
+    "answer": "Mr. Mauk Pheakdei is a Lecturer with a B.Sc. in Mathematics from RUPP (2001) and an M.Sc. in Operational Research (Applied Mathematics) from University of Delhi (2005)."
+  },
+  "Q22": {
+    "question": "What are Mr. Khim Chamroeun's qualifications?",
+    "answer": "Mr. Khim Chamroeun is a Lecturer holding a Diploma in Chemistry and Food Technology (ITC, 2003), a B.Sc. in Computer Science and Engineering from RUPP (2005), and an M.Sc. in Information Management System from SHU-TE University, Taiwan (2007)."
+  },
+  "Q23": {
+    "question": "Who is Dr. Pheakdey Nguonphan and what are his qualifications?",
+    "answer": "Dr. Pheakdey Nguonphan is a Lecturer with a Ph.D. in Natural Science from the Interdisciplinary Center for Scientific Computing, University of Heidelberg, Germany (2009), and a Diploma in Architecture and Urban Planning from the Royal University of Fine Arts, Cambodia (2001)."
+  },
+  "Q24": {
+    "question": "What is Dr. Srun Sovila's academic background?",
+    "answer": "Dr. Srun Sovila is a Lecturer with a Ph.D. in Theoretical Foundation of Informatics from Taganrog Institute of Technology of Southern Federal University, Russian Federation."
+  },
+  "Q25": {
+    "question": "Who is Mr. Taing Ngnounly and what is his qualification?",
+    "answer": "Mr. Taing Ngnounly is a Lecturer holding an M.Sc. in Global Information and Telecommunication Studies from Waseda University, Japan."
+  },
+  "Q26": {
+    "question": "What are the qualifications of Mr. Heng Por?",
+    "answer": "Mr. Heng Por is a Lecturer with a Master in e-Media from GroupT (Leuven, Belgium, 2010) and a Bachelor of Computer Science and Engineering from RUPP (2007)."
+  },
+  "Q27": {
+    "question": "Who is Ms. Rim Beanbonyka and what are her qualifications?",
+    "answer": "Ms. Rim Beanbonyka is a Lecturer holding a Master in e-Media from GroupT (Leuven, Belgium, 2010) and a Bachelor of Computer Science and Engineering from RUPP (2007)."
+  },
+  "Q28": {
+    "question": "What is the curriculum structure for the Master of IT Engineering program?",
+    "answer": "The curriculum has been carefully co-designed and structured to conform to international academic standards for graduate studies in ICT. To be awarded the degree, students must enroll in four semesters, complete the required courses, and write a thesis under close guidance from assigned faculty members."
+  },
+  "Q29": {
+    "question": "What subjects are included in Semester 1 of the Master of IT Engineering program?",
+    "answer": "Semester 1 includes the following subjects:\n- Advanced Network Computing (Course Code: MITE511, 3 credits)\n- Software Engineering (Course Code: MITE512, 3 credits)\n- UID (Course Code: MITE513, 3 credits)\n- Research Methodologies (Course Code: MITE514, 3 credits)\n- Scientific Experience (Course Code: MITE515, 3 credits)"
+  },
+  "Q30": {
+    "question": "What subjects are included in Semester 2 of the Master of IT Engineering program?",
+    "answer": "Semester 2 includes the following subjects:\n- Database Design and Application (Course Code: MITE521, 3 credits)\n- Computer Graphics (Course Code: MITE522, 3 credits)\n- Network Security (Course Code: MITE523, 3 credits)\n- Image Processing (Course Code: MITE524, 3 credits)\n- Advanced Java Programming (Course Code: MITE525, 3 credits)"
+  },
+  "Q31": {
+    "question": "What subjects are included in Semester 3 of the Master of IT Engineering program?",
+    "answer": "Semester 3 includes the following subjects:\n- Mobile Application (Course Code: MITE631, 3 credits)\n- Machine Learning & Natural Language Processing (Course Code: MITE632, 3 credits)\n- Satellite & Terrestrial Communication System (Course Code: MITE633, 3 credits)\n- Artificial Intelligence (Course Code: MITE634, 3 credits)"
+  },
+  "Q32": {
+    "question": "What subjects are included in Semester 4 of the Master of IT Engineering program?",
+    "answer": "Semester 4 includes the following subjects:\n- Multimedia (Course Code: MITE641, 3 credits)\n- General ICT4D (Course Code: MITE642, 3 credits)\n- Final Project 1 (Course Code: MITE643, 3 credits)\n- Final Project 2 (Course Code: MITE644, 3 credits)\n- Master's Thesis (Course Code: MITE-MT, 12 credits)"
+  },
+   "Q33": {
+    "question": "What is the aim of the Database Design and Applications course in the Master of IT Engineering program?",
+    "answer": "The aim of the course is to provide IT professionals with an advanced level of study in database design and applications that is current, relevant, and integrated with industry certifications. It covers fundamentals of database systems, principles of database management systems, and their use in developing data-intensive applications."
+  },
+  "Q34": {
+    "question": "What specific topics are covered in the Database Design and Applications course?",
+    "answer": "The course covers fundamentals of database systems, database management system principles, unstructured databases such as XML databases, data mining, and information retrieval technologies relevant to current data analysis and information retrieval needs."
+  },
+    "Q35": {
+    "question": "What is the main focus of the Software Engineering course in the Master of IT Engineering program?",
+    "answer": "The course introduces fundamental principles of software engineering, including software process models, requirements engineering, software quality and testing, software design, project management, and formal methods. It also covers practical skills such as designing UML diagrams using Rational Rose software."
+  },
+  "Q36": {
+    "question": "What are some of the specific topics covered in the Software Engineering course?",
+    "answer": "Topics include software engineering processes, requirements engineering, software quality and testing, software design, global software development, software maintenance and evolution, project management, computer and human interaction, formal methods, software development, and UML."
+  },
+  "Q37": {
+    "question": "What prior knowledge is expected for students taking the Software Engineering course?",
+    "answer": "Students should have at least basic knowledge of diagrams, computer science, and object-oriented programming."
+  },
+    "Q38": {
+    "question": "What is the goal of the Advanced Network Computing course in the Master of IT Engineering program?",
+    "answer": "The course aims to provide students with deep insight and understanding of networking technologies, covering various layers of the ISO model and latest mobile and wireless communication technologies, preparing students for research or professional careers."
+  },
+  "Q39": {
+    "question": "What are the main topics covered in the Advanced Network Computing course?",
+    "answer": "The course covers Computer Network and Internet trends, Application Layer, Transport Layer, Network Layer, Link Layer and Local Area Network, Wireless and Mobile Network, Multimedia Networking, Network Security, and Network Management."
+  },
+  "Q40": {
+    "question": "What prior knowledge is required for students enrolling in the Advanced Network Computing course?",
+    "answer": "Students should have basic knowledge of computer networks, protocol layers, and data communications."
+  },
+   "Q41": {
+    "question": "What is the objective of the Distributed Systems course?",
+    "answer": "To introduce the principles and characteristics of distributed systems, covering the seven key components and various real-life distributed systems, along with programming paradigms used in distributed computing."
+  },
+  "Q42": {
+    "question": "What are the seven components of a distributed system taught in this course?",
+    "answer": "Processes, Communication, Naming, Synchronization, Consistency and Replication, Fault Tolerance, and Security."
+  },
+  "Q43": {
+    "question": "Which distributed system topics and technologies are covered in this course?",
+    "answer": "Peer-to-Peer networks, Ad Hoc and Sensor Networks, Virtualization, Server Clusters, Grid computing, Cloud computing, and distributed programming technologies such as JINI, RMI, EJB, and CORBA."
+  },
+  "Q44": {
+    "question": "What prior knowledge is expected for students taking this course?",
+    "answer": "Students should have at least basic knowledge of computer science and Java programming language."
+  },
+    "Q45": {
+    "question": "What is the aim of the Mobile Communication and Computing course?",
+    "answer": "To provide students with an understanding of mobile communications and related technical problems, including applications and communication paradigms."
+  },
+  "Q46": {
+    "question": "What are some of the key technical topics covered in this course?",
+    "answer": "Radio spectrum regulation, analog and digital signal processing, propagation channels, multiple access techniques, frequency management, hand-offs, switching, and traffic system evaluations."
+  },
+  "Q47": {
+    "question": "Which wireless networks receive special emphasis in this course?",
+    "answer": "Wireless Local Area Network (WLAN) and Wireless Metropolitan Area Network (WMAN)."
+  },
+  "Q48": {
+    "question": "What multiple access techniques are studied in this course?",
+    "answer": "FDMA, TDMA, and CDMA."
+  },
+  "Q49": {
+    "question": "Which standardized wireless systems are included in the curriculum?",
+    "answer": "GSM, WCDMA/UMTS, IP for 3G and 4G, IEEE 802.11 WLAN networks, and IEEE 802.16 WMAN."
+  },
+    "Q50": {
+    "question": "Why is network security an important subject in computing?",
+    "answer": "Because computers are widely connected through LAN, WAN, and the World Wide Web, making information a valuable asset that needs protection."
+  },
+  "Q51": {
+    "question": "What is the main goal of the Network Security course?",
+    "answer": "To educate and raise awareness about different methodologies in information security, especially network security."
+  },
+  "Q52": {
+    "question": "What are some of the ten domains of security covered in this course?",
+    "answer": [
+      "Access Control System and Methodology",
+      "Applications and Systems Development Security",
+      "Business Continuity Planning and Disaster Recovery Planning",
+      "Cryptography",
+      "Law, Investigation, and Ethics",
+      "Operations Security",
+      "Physical Security",
+      "Security Models and Architecture",
+      "Security Management Practices",
+      "Telecommunications and Network Security"
+    ]
+  },
+  "Q53": {
+    "question": "What is the focus of the Probability and Random Processes for Engineering course?",
+    "answer": "To provide theories of probability and random processes through practical applications using MATLAB."
+  },
+  "Q54": {
+    "question": "What topics are covered in this course?",
+    "answer": [
+      "Introduction",
+      "Basic Probability",
+      "Conditional Probability",
+      "Discrete Random Variables",
+      "Multiple Discrete Random Variables",
+      "Continuous Random Variables",
+      "Estimation",
+      "Poisson Random Processes",
+      "Gaussian Random Processes"
+    ]
+  },
+  "Q55": {
+    "question": "What abilities will students gain from this course?",
+    "answer": [
+      "Ability to design and conduct experiments, analyze and interpret data",
+      "Ability to formulate and solve engineering problems",
+      "Ability to use techniques and modern engineering tools necessary for engineering practice"
+    ]
+  },
+  "Q56": {
+    "question": "What tools will be used to illustrate the concepts in this course?",
+    "answer": "MATLAB will be used to illustrate practical applications of the theories."
+  },
+   "Q57": {
+    "question": "What is the main objective of the Advance Java Programming course?",
+    "answer": "To guide students to learn more about Java programming, tools, frameworks, and how to write quality code accepted by software companies."
+  },
+  "Q58": {
+    "question": "What programming concepts and tools are covered in the course?",
+    "answer": [
+      "Java and working environment tools (Eclipse, Bugzilla, etc.)",
+      "Java Object-Oriented Programming and basic review",
+      "Java IO",
+      "Java XML",
+      "JDBC (Java Database Connectivity)",
+      "Java code conventions for quality code",
+      "J2EE concept",
+      "Struts Framework",
+      "Spring Framework",
+      "Hibernate Framework",
+      "Using Eclipse to build applications"
+    ]
+  },
+  "Q59": {
+    "question": "What will students learn about application development in this course?",
+    "answer": "Students will learn how to combine tools, frameworks, and databases to build complete Java applications for both desktop and web environments."
+  },
+  "Q60": {
+    "question": "Does the course include team collaboration skills?",
+    "answer": "Yes, several working tools are suggested to help students work as a team and develop team spirit."
+  },
+    "Q61": {
+    "question": "What is the main purpose of the Research Methodology course?",
+    "answer": "To build students' knowledge and skills to solve problems and meet challenges in fast-paced decision-making environments."
+  },
+  "Q62": {
+    "question": "What research topics are covered in this course?",
+    "answer": [
+      "Research methodologies",
+      "Defining research designs",
+      "Measurement and scaling techniques",
+      "Methods of data collection, processing, analysis, and interpretation",
+      "Report writing"
+    ]
+  },
+  "Q63": {
+    "question": "Which statistical software package is taught in this course to assist in research and analysis?",
+    "answer": "SPSS (Statistical Package for the Social Sciences)"
+  },
+    "Q64": {
+    "question": "What is the main focus of the Computer Graphics, Computer Human Interaction course?",
+    "answer": "To teach students how to design successful user interfaces."
+  },
+  "Q65": {
+    "question": "What user interface design elements do students learn to develop in this course?",
+    "answer": [
+      "User scenarios",
+      "User object models",
+      "Navigational models",
+      "Exploratory views of user interfaces"
+    ]
+  },
+  "Q66": {
+    "question": "What prototyping technique is emphasized in this course?",
+    "answer": "Low-fidelity prototyping techniques."
+  },
+  "Q67": {
+    "question": "What will students have developed by the end of this course?",
+    "answer": "A set of user scenarios and a user project prototype for a small software application or web application."
+  },
+    "Q68": {
+    "question": "What core ideas are introduced in the Artificial Intelligence course?",
+    "answer": [
+      "Automated problem solving by searching",
+      "Logic and deduction",
+      "Reasoning systems",
+      "Knowledge representation",
+      "Fuzzy logic",
+      "Planning",
+      "Machine learning",
+      "Language understanding"
+    ]
+  },
+  "Q69": {
+    "question": "Which AI programming languages are covered in this course?",
+    "answer": ["LISP", "Prolog"]
+  },
+  "Q70": {
+    "question": "Does the course discuss applications of AI methodologies?",
+    "answer": "Yes, it includes some discussion of important applications of artificial intelligence methodology."
+  },
+   "Q71": {
+    "question": "What is the aim of the Information Retrieval course?",
+    "answer": "To provide students with an advanced level study in classical and web information retrieval, including web search, text classification, and text clustering."
+  },
+  "Q72": {
+    "question": "What prior knowledge is assumed for this course?",
+    "answer": [
+      "Introductory courses in data structures and algorithms",
+      "Linear algebra",
+      "Probability theory"
+    ]
+  },
+  "Q73": {
+    "question": "What topics are covered under classical information retrieval?",
+    "answer": [
+      "Boolean retrieval",
+      "Term vocabulary and postings lists",
+      "Dictionaries and tolerant retrieval",
+      "Index construction",
+      "Index compression",
+      "Scoring, term weighting, and vector space model",
+      "Computing score in a complete search system",
+      "Evaluation in information retrieval",
+      "Relevance feedback and query expansion"
+    ]
+  },
+  "Q74": {
+    "question": "What are some specialized retrieval topics included in the course?",
+    "answer": [
+      "XML retrieval",
+      "Probabilistic information retrieval",
+      "Language models for information retrieval"
+    ]
+  },
+  "Q75": {
+    "question": "What machine learning topics related to text are covered?",
+    "answer": [
+      "Text classification",
+      "Vector space classification",
+      "Support vector machines on documents",
+      "Flat clustering",
+      "Hierarchical clustering"
+    ]
+  },
+  "Q76": {
+    "question": "What topics related to web search are included in the course?",
+    "answer": [
+      "Web search basics",
+      "Web crawling and indexes",
+      "Link analysis"
+    ]
+  }
+}

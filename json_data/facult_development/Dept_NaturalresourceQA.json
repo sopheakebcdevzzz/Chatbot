@@ -1,0 +1,324 @@
+{
+  "Q1": {
+    "question": "What is the main focus of the Bachelor of Arts in Natural Resource Management and Development program offered by the Department of Natural Resource Management and Development?",
+    "answer": "The Bachelor of Arts in Natural Resource Management and Development program focuses on equipping students with theoretical and practical knowledge and skills on natural resource management (NRM), biodiversity conservation and protection, and development planning. The program is multidisciplinary and emphasizes field practice and interaction with local communities, practitioners, policy developers, and decision makers."
+  },
+  "Q2": {
+    "question": "Why is the Bachelor of Arts in Natural Resource Management and Development program important in Cambodia?",
+    "answer": "The program is important because Cambodia’s economy and livelihoods largely depend on natural resources such as forests, fisheries, minerals, and gases. However, these resources are facing degradation due to unsustainable practices. The program addresses the shortage of qualified human resources to manage and sustain natural resources effectively."
+  },
+  "Q3": {
+    "question": "What types of careers can graduates of the Bachelor of Arts in Natural Resource Management and Development program pursue?",
+    "answer": "Graduates can work as resource managers, conservationists, environmental planners, project officers in governmental and non-governmental organizations, researchers, and development practitioners in areas related to sustainable natural resource use and environmental protection."
+  },
+  "Q4": {
+    "question": "How does the Department of Natural Resource Management and Development ensure practical experience in the Bachelor of Arts in Natural Resource Management and Development program?",
+    "answer": "The program includes many courses that are linked to field practices. Students work on real issues in collaboration with communities and professionals, allowing them to gain hands-on experience and understand challenges in natural resource management and development."
+  },
+  "Q5": {
+    "question": "What are some key topics covered in the Bachelor of Arts in Natural Resource Management and Development program?",
+    "answer": "Key topics include natural resource management, biodiversity conservation, development planning, environmental governance, community engagement, and policy development. These subjects are designed to provide a holistic understanding of natural and social dimensions of resource use and sustainability."
+  },
+  "Q6": {
+    "question": "How does the Department of Natural Resource Management and Development contribute to sustainable development in Cambodia?",
+    "answer": "The department contributes by training professionals who understand and can address the environmental, economic, and social challenges facing natural resources. Its graduates are equipped to lead sustainable development initiatives and promote responsible resource management in both rural and urban areas."
+  },
+   "Q7": {
+    "question": "What is the background and foundation of the Department of Natural Resource Management and Development (DNRMD)?",
+    "answer": "The Department of Natural Resource Management and Development (DNRMD) was established to meet the growing demand for qualified human resources with contextual knowledge and skills in natural resource management, development, conservation, and environmental management. The department is supported by faculty members actively involved in instruction, research, consultancy, and community services, collaborating with academic institutions, donors, NGOs, government agencies, the private sector, and community-based organizations. DNRMD emphasizes development perspectives and interdisciplinary approaches to address natural resource issues."
+  },
+   "Q8": {
+    "question": "What are the courses offered in Year Two of the Department of Natural Resource Management and Development Bachelor Degree program?",
+    "answer": [
+      {
+        "number": 1,
+        "english_name": "English Language III",
+        "code": "",
+        "credits": "22 (6-0)"
+      },
+      {
+        "number": 2,
+        "english_name": "Social Problem in Environment and Agriculture",
+        "code": "FDS201",
+        "credits": "3"
+      },
+      {
+        "number": 3,
+        "english_name": "Applied Statistics I",
+        "code": "FDS202",
+        "credits": "3"
+      },
+      {
+        "number": 4,
+        "english_name": "Understanding Human Rights / Introduction to Natural Resource Management and Development",
+        "code": "FDS203",
+        "credits": "3"
+      },
+      {
+        "number": 5,
+        "english_name": "Natural Resource Development and Inventory",
+        "code": "NRM20",
+        "credits": "3"
+      },
+      {
+        "number": 6,
+        "english_name": "Water and Climate Change",
+        "code": "NRM20",
+        "credits": "3"
+      },
+      {
+        "number": 7,
+        "english_name": "English Language IV",
+        "code": "",
+        "credits": "22 (6-0)"
+      },
+      {
+        "number": 8,
+        "english_name": "Principles of Economics",
+        "code": "FDS207",
+        "credits": "3"
+      },
+      {
+        "number": 9,
+        "english_name": "Social Problem II: Education and Health",
+        "code": "FDS208",
+        "credits": "3"
+      },
+      {
+        "number": 10,
+        "english_name": "Applied Statistics II",
+        "code": "FDS209",
+        "credits": "3"
+      },
+      {
+        "number": 11,
+        "english_name": "Marine Resource Management",
+        "code": "NRM20",
+        "credits": "3"
+      },
+      {
+        "number": 12,
+        "english_name": "Forestry and Forest Management",
+        "code": "NRM20",
+        "credits": "3"
+      },
+      {
+        "number": 13,
+        "english_name": "Sustainable Land Management",
+        "code": "NRM20",
+        "credits": "3"
+      }
+    ]
+  },
+  "Q9": {
+    "question": "What are the courses offered in Year Three of the Department of Natural Resource Management and Development Bachelor Degree program?",
+    "answer": [
+      {
+        "number": 1,
+        "english_name": "English Language V",
+        "code": "",
+        "credits": "22 (6-0)"
+      },
+      {
+        "number": 2,
+        "english_name": "Social Problem III: Youth and Gender",
+        "code": "FDS301",
+        "credits": "3"
+      },
+      {
+        "number": 3,
+        "english_name": "Citizens and Development",
+        "code": "FDS302",
+        "credits": "3"
+      },
+      {
+        "number": 4,
+        "english_name": "Aquatic Resource Management",
+        "code": "NRM30",
+        "credits": "3"
+      },
+      {
+        "number": 5,
+        "english_name": "GIS/RS for Natural Resource Management",
+        "code": "NRM30",
+        "credits": "3"
+      },
+      {
+        "number": 6,
+        "english_name": "Integrated Water Resource Management",
+        "code": "NRM30",
+        "credits": "3"
+      },
+      {
+        "number": 7,
+        "english_name": "Geography of Resource Use and Governance",
+        "code": "NRM30",
+        "credits": "4"
+      },
+      {
+        "number": 8,
+        "english_name": "English Language VI",
+        "code": "",
+        "credits": "24 (6-0)"
+      },
+      {
+        "number": 9,
+        "english_name": "Local Economic Development: Analysis, Practice and Organization",
+        "code": "FDS307",
+        "credits": "3"
+      },
+      {
+        "number": 10,
+        "english_name": "Water and Livelihoods",
+        "code": "NRM30",
+        "credits": "3"
+      },
+      {
+        "number": 11,
+        "english_name": "Biodiversity and Conservation",
+        "code": "NRM30",
+        "credits": "3"
+      },
+      {
+        "number": 12,
+        "english_name": "Gender, Development and Natural Resource Management",
+        "code": "NRM30",
+        "credits": "3"
+      },
+      {
+        "number": 13,
+        "english_name": "Natural Resource Economics and Evaluation",
+        "code": "NRM30",
+        "credits": "3"
+      },
+      {
+        "number": 14,
+        "english_name": "Environment and Social Impact Assessment",
+        "code": "NRM30",
+        "credits": "3"
+      },
+      {
+        "number": 15,
+        "english_name": "Internship (during the break)",
+        "code": "NRM31",
+        "credits": "2"
+      }
+    ]
+  },
+  "Q10": {
+    "question": "What are the courses offered in Year Four of the Department of Natural Resource Management and Development Bachelor Degree program?",
+    "answer": [
+      {
+        "number": 1,
+        "english_name": "Natural Resource Policy Analysis",
+        "code": "NRM40",
+        "credits": "3"
+      },
+      {
+        "number": 2,
+        "english_name": "Conflict Management in Natural Resources",
+        "code": "NRM40",
+        "credits": "3"
+      },
+      {
+        "number": 3,
+        "english_name": "Livelihood Analysis in Natural Resources",
+        "code": "NRM40",
+        "credits": "3"
+      },
+      {
+        "number": 4,
+        "english_name": "Payment of Ecosystem Services (REDD, CDM)",
+        "code": "NRM40",
+        "credits": "3"
+      },
+      {
+        "number": 5,
+        "english_name": "Research Method in Natural Resource Management",
+        "code": "NRM40",
+        "credits": "3"
+      },
+      {
+        "number": 6,
+        "english_name": "Applied Statistics and SPSS Application",
+        "code": "NRM40",
+        "credits": "3"
+      },
+      {
+        "number": 7,
+        "english_name": "Project Cycle Management",
+        "code": "NRM40",
+        "credits": "3"
+      },
+      {
+        "number": 8,
+        "english_name": "Protected Area Management",
+        "code": "NRM40",
+        "credits": "3"
+      },
+      {
+        "number": 9,
+        "english_name": "Participatory Land Use Planning",
+        "code": "NRM40",
+        "credits": "3"
+      },
+      {
+        "number": 10,
+        "english_name": "Group Research Report",
+        "code": "NRM41",
+        "credits": "9"
+      },
+      {
+        "number": 11,
+        "english_name": "Thesis (Outstanding students)",
+        "code": "NRM41",
+        "credits": "18"
+      }
+    ]
+  },
+  "Q11": {
+    "question": "What research projects have been conducted by the Department of Natural Resource Management and Development (DNRMD)?",
+    "answer": [
+      {
+        "title": "Water-related Risks of Rural Livelihood and Biodiversity: An Assessment of Transboundary Impacts Caused by Floods and Droughts in 3S River Basin under Dam Development and Climate Change",
+        "funded_by": "UNESCO-IHE",
+        "duration": "Jan 2013 to Dec 2014"
+      },
+      {
+        "title": "Assessing the Status and Distribution of Eld’s Deer in Western Siem Pang Dry Dipterocarp Forest, Stung Treng Province, Cambodia",
+        "funded_by": "Birdlife International",
+        "duration": "Feb-Dec 2013"
+      },
+      {
+        "title": "Harmonizing Nature and Human Society for Sustainable Development: An Integrated Approach for Improved Environmental Governance and Community Livelihood Strategies in Northeastern Cambodia",
+        "funded_by": "World Bank through Royal Government of Cambodia’s Ministry of Education Youth and Sports",
+        "duration": "Jan 2013-Dec 2014"
+      },
+      {
+        "title": "Community based conservation and monitoring of globally endangered bird biodiversity in Sekong and Sesan River IBA sites in Stung Treng and Ratanakiri provinces, Cambodia",
+        "funded_by": "McArthur Foundation",
+        "duration": "Jan 2013-Aug 2015"
+      },
+      {
+        "title": "Partnership for Environmental Action and Community Empowerment (PEACE)— Building the Space of Engagement for Environmental Governance in Cambodia",
+        "funded_by": "ICCO, the Netherlands (Holland)",
+        "duration": "Jan 2012 - Dec 2014"
+      },
+      {
+        "title": "Communicating water-related climate change risks to improve local adaptation in the deltas of the Mekong Region",
+        "funded_by": "Sumernet (Sustainable Mekong Research Network, Stockholm Environmental Institute)",
+        "duration": "May 2011 to Dec 2012"
+      },
+      {
+        "title": "Community based protection and monitoring of threatened bird biodiversity in Sekong River IBA",
+        "funded_by": "BirdLife International",
+        "duration": "May 2011-Sep 2012"
+      },
+      {
+        "title": "Vulnerability assessment of livelihoods in Lower Mekong Basin: Adaptation options for enhancing capacity of people living in the most vulnerable flood-prone areas in Cambodia and Vietnam",
+        "funded_by": "Sumernet (Sustainable Mekong Research Network, Stockholm Environmental Institute)",
+        "duration": "Jan 2011 to June 2012"
+      }
+    ]
+  }
+}

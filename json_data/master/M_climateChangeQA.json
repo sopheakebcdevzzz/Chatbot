@@ -1,0 +1,205 @@
+{
+  "Q1": {
+    "question": "What is the vision of the Master of Science in Climate Change program?",
+    "answer": "The program aims to support Cambodia's climate change adaptation and resilience initiatives by building strong capacity in both the public and private sectors, providing a professional learning environment with a commitment to excellence."
+  },
+  "Q2": {
+    "question": "Who is the Master of Science in Climate Change program designed for?",
+    "answer": "It is designed for mid-level government agency staff lacking capacity in climate adaptation and mitigation, new science graduates, graduates from any discipline, and qualified professionals working in climate-related fields in both public and private sectors."
+  },
+  "Q3": {
+    "question": "What are the admission requirements for the Master of Science in Climate Change program?",
+    "answer": "Applicants must hold a bachelor degree or equivalent in natural or social sciences or any discipline from a recognized university and pass an Entrance Examination. Non-science background applicants must pass a three-course Bridging Program before enrollment."
+  },
+  "Q4": {
+    "question": "What documents are required to apply for the Master of Science in Climate Change program?",
+    "answer": "Applicants need to submit an application form (in Khmer and English for Cambodians, English only for foreigners), a certified copy of their Bachelor’s degree, a copy of their transcript, a completed Research Plan, and recent photos (3 of size 4x6 cm and 2 of size 3x4 cm)."
+  },
+  "Q5": {
+    "question": "What does the Entrance Examination for the Master of Science in Climate Change program consist of?",
+    "answer": "The exam tests general basic science knowledge for 120 minutes and English proficiency via a 20-minute interview."
+  },
+  "Q6": {
+    "question": "What is the tuition fee for the Master of Science in Climate Change program?",
+    "answer": "The tuition fee is US$ 2,000 for Cambodians and US$ 4,000 for foreign students, payable in installments either by semester or by academic year."
+  },
+  "Q7": {
+    "question": "What are the class schedules for the Master of Science in Climate Change program?",
+    "answer": "Classes run Monday to Friday from 8:00 to 20:00, with additional sessions on Saturdays from 08:30 to 11:30 and 14:00 to 17:00, and Sundays from 08:30 to 11:30."
+  },
+  "Q8": {
+    "question": "What are the key academic calendar dates for the Master of Science in Climate Change program?",
+    "answer": "The registration deadline is February 16 or October 16, examinations are held on February 27 or October 27, and classes start in March or November."
+  },
+  
+  "Q9": {
+    "question": "What is the duration and credit requirement for the Master of Science in Climate Change program?",
+    "answer": "The program lasts 2 years (4 semesters) full-time or part-time equivalent, requiring a minimum of 48 credit points including coursework and thesis."
+  },
+  "Q10": {
+    "question": "What delivery modes are available for the Master of Science in Climate Change program?",
+    "answer": "The program offers flexible delivery modes including weekday, weekend, and intensive classes."
+  },
+  "Q11": {
+    "question": "What are the main components of the Master of Science in Climate Change curriculum?",
+    "answer": "The curriculum includes a preparatory bridging program of 3 courses (9 credits) for non-science graduates, 4 core courses, 6 major courses, and 8 elective courses."
+  },
+  "Q12": {
+    "question": "What must non-science graduates do before fully enrolling in the Master of Science in Climate Change program?",
+    "answer": "They must pass all three bridging courses, which cover General Statistics for Climate Change, Climate and Weather, and English for Climate Change."
+  },
+  "Q13": {
+    "question": "Can credits from the bridging program count towards the Master's degree?",
+    "answer": "Yes, successful completion of the bridging courses can be used as credit towards the Master's degree."
+  },
+  "Q14": {
+    "question": "What options do students have after passing the final examination in the Master of Science in Climate Change program?",
+    "answer": "They can choose to complete a research thesis with a limit of up to 100 pages."
+  },
+  "Q15": {
+    "question": "How many credits are required for students who opt to complete a thesis project?",
+    "answer": "Students opting for the thesis take 36 credits of coursework plus the thesis."
+  },
+  "Q16": {
+    "question": "How many credits of coursework are completed each semester in the Master of Science in Climate Change program?",
+    "answer": "Students complete 15 credits in each of the first three semesters and 9 credits in the fourth semester, totaling 48 credits including the thesis."
+  },
+  "Q17": {
+    "question": "What are some core courses offered in Semester 1?",
+    "answer": "Core courses in Semester 1 include Basic Science of Climate Change, Tropical Meteorology and Climate Projection, Issues in Climate Change and Development in Southeast Asia, among others."
+  },
+  "Q18": {
+    "question": "Which courses in the Master of Science in Climate Change program focus on applied topics like GIS and vulnerability assessment?",
+    "answer": "Courses like GIS and Remote Sensing in Climate Change (Semester 1) and Integrated Vulnerability Assessment and Adaptation Planning (Semester 2) focus on applied topics."
+  },
+  "Q19": {
+    "question": "What is the credit value of the thesis in the program?",
+    "answer": "The thesis is worth 12 credits."
+  },
+  "Q20": {
+    "question": "Are elective courses offered in the later semesters of the Master of Science in Climate Change program?",
+    "answer": "Yes, elective courses such as Economics of Climate Change, Ecosystem Services and Climate Change, Energy and Climate Change, and others are offered throughout the program."
+  },
+  "Q21": {
+    "question": "What courses are offered in Semester 1 of the Master of Science in Climate Change program?",
+    "answer": "Semester 1 courses include Basic Science of Climate Change, Tropical Meteorology and Climate Projection, GIS and Remote Sensing in Climate Change, Issues in Climate Change and Development in Southeast Asia, and Economics of Climate Change."
+  },
+  "Q22": {
+    "question": "What courses are offered in Semester 2 of the Master of Science in Climate Change program?",
+    "answer": "Semester 2 courses include Research Methods in Climate Change, Integrated Vulnerability Assessment and Adaptation Planning, Climate Change and Agriculture, Ecosystem Services and Climate Change, and Climate Change Mitigation (REDD+ and CDM)."
+  },
+  "Q23": {
+    "question": "What courses are offered in Semester 3 of the Master of Science in Climate Change program?",
+    "answer": "Semester 3 courses include Climate Modeling and GHG Inventory, Climate Change and Water Resources, Energy and Climate Change, Climate Change: Politics and Governance, and Low Emission Land Use Planning."
+  },
+  "Q24": {
+    "question": "What courses are offered in Semester 4 of the Master of Science in Climate Change program?",
+    "answer": "Semester 4 courses include Climate Change and Disaster Management, Terrestrial Carbon: Modeling and Monitoring, Community Based Disaster Risk Management, and the Thesis."
+  },
+   "Q25": {
+    "question": "What is the focus of the Bridging Program course BCC001 - Applied Statistics for Climate Change?",
+    "answer": "BCC001 is an introductory course for students without a scientific research background, focusing on collecting, summarizing, interpreting data, and using research evidence for policy development, particularly in climate change and disaster management."
+  },
+  "Q26": {
+    "question": "What topics are covered in the Bridging Program course BCC002 - Climate and Weather?",
+    "answer": "BCC002 provides a fundamental understanding of meteorology, covering atmospheric structure, energy transfer, water balance, wind systems, air pollution, and climate, with practical discussions on live weather and severe weather events."
+  },
+  "Q27": {
+    "question": "What does the Bridging Program course BCC003 - English for Climate Change aim to teach?",
+    "answer": "BCC003 helps students understand concepts of climate change, adaptation, and mitigation, familiarizes them with international climate terminology, and provides insight into the science and impacts of climate change on environmental, social, and economic aspects."
+  },
+  "Q28": {
+    "question": "What is covered in the course CC2001 - Basic Science of Climate Change?",
+    "answer": "CC2001 explores how the climate system works, factors causing climate change across different time scales, past climate changes, and future climate predictions using models and observations. It also covers the evidence for changes like ocean temperature and sea level rise due to global warming, the link between human activities and warming, and potential social, economic, and environmental impacts."
+  },
+  "Q29": {
+    "question": "What topics are taught in CC2002 - Tropical Meteorology and Climate Projection?",
+    "answer": "CC2002 covers the theory and practice related to tropical climate and meteorology, including moist air thermodynamics, convection theories, monsoon meteorology, tropical waves, air-sea interactions like El Niño, climate prediction methods, and various statistical techniques such as factor analysis, PCA, and multiple regression applied to meteorological data."
+  },
+  "Q30": {
+    "question": "What does the course CC2004 - Issues of Climate Change and Development in South East Asia focus on?",
+    "answer": "CC2004 examines climate change challenges and sustainable growth opportunities in Southeast Asia, focusing on the impact of climate change on the region’s economic and social development. It investigates globalization effects, trade, technology adoption, and climate adaptation strategies relevant to the early 21st century."
+  },
+  "Q31": {
+    "question": "What skills does the research methodology course (CC2006) provide to climate change students?",
+    "answer": "This course trains students to use web-based tools for accessing and analyzing climate data, including observed data and model projections. It enhances research methodology knowledge specific to climate change by involving students in case studies that quantify future climate trends, climate risks for extreme events, and sector-specific climate impacts such as on agriculture and water resources."
+  },
+  
+  "Q32": {
+    "question": "What is taught in CC2003 - Geographic Information System and Remote Sensing for Climate Change?",
+    "answer": "CC2003 introduces GIS and remote sensing as tools for investigating and monitoring natural resource management and climate change. Students gain practical experience with ArcGIS Desktop for managing, processing, and analyzing geographic data related to climate issues."
+  },
+  "Q33": {
+    "question": "What does CC2007 - Integrated Vulnerability Assessment and Adaptation for Climate Change cover?",
+    "answer": "CC2007 focuses on the risks climate change poses to ecosystems, agriculture, health, and local economies. Students learn to use climate projections and the DPSIR framework to assess vulnerabilities and plan sustainable development strategies to enhance ecosystem resilience."
+  },
+  "Q34": {
+    "question": "What topics are discussed in CC2008 - Agriculture and Climate Change?",
+    "answer": "CC2008 addresses Cambodia’s agricultural sector vulnerabilities to climate change. It covers challenges like limited infrastructure and market access, explores agricultural sustainability, and discusses mitigation strategies to build resilient agricultural livelihoods."
+  },
+  "Q35": {
+    "question": "What is the focus of CC2010 - Climate Change Mitigation?",
+    "answer": "CC2010 examines the impacts of climate change on natural and human systems and societies' capacity to adapt. It covers anthropogenic greenhouse gas sources, strategies to reduce emissions, carbon sequestration, and evaluates policy frameworks and climate remediation options."
+  },
+  "Q36": {
+    "question": "What do students learn in CC2011 - Climate Modelling and GHG Inventory?",
+    "answer": "CC2011 teaches students about greenhouse gas inventories, including types of GHGs, emission calculation methods, quality assurance/control, and compilation methodology. Students practice using the IPCC GHG Inventory Software to support climate change planning."
+  },
+  "Q37": {
+    "question": "What is covered in CC2012 - Climate Change and Water Resources?",
+    "answer": "CC2012 highlights the critical role of water in development and the effects of climate change on the Mekong River system, fisheries, ecosystems, and human health. The course prepares students to plan mitigation strategies for climate impacts on water resources in Cambodia."
+  },
+  "Q38": {
+    "question": "What is covered in CC2005 - Economics of Climate Change?",
+    "answer": "CC2005 focuses on economic impacts of climate change and policy design to reduce or adapt to climate change. It covers benefits of mitigation, costs under market imperfections, policy choices under uncertainty, and international/domestic climate policy mechanisms."
+  },
+  "Q39": {
+    "question": "What topics are included in CC2009 - Ecosystem Services and Climate Change?",
+    "answer": "CC2009 explores how global change factors like climate change, land-use, and pollution affect Earth's ecosystems. It studies interactions and feedbacks between ecosystems and climate and examines ecosystem services vital to human society."
+  },
+  "Q40": {
+    "question": "What does CC2013 - Energy and Climate Change teach?",
+    "answer": "CC2013 examines society's dependence on fossil fuels and their environmental costs including pollution and climate change. It explores alternatives like nuclear and renewables, energy efficiency, and frameworks for improving future energy systems."
+  },
+  "Q41": {
+    "question": "What is the focus of CC2014 - Climate Change: Politics and Governance?",
+    "answer": "CC2014 discusses the political and governance challenges of energy use and climate change. It covers societal and environmental costs of fossil fuels, policy responses, and frameworks for sustainable energy and climate governance."
+  },
+  "Q42": {
+    "question": "What topics are covered in CC2015 - Low Emission Land Use Planning?",
+    "answer": "CC2015 covers land use change's impact on greenhouse gas emissions and introduces Low Emission Land Use Planning (LELUP). It integrates ecology, social science, and economics with technologies like GPS and GIS for sustainable land and resource management."
+  },
+  "Q43": {
+    "question": "What is taught in CC2016 - Climate Change and Disaster Management?",
+    "answer": "CC2016 links climate change with disaster risk management. It covers climate change science, trends in climate extremes, integrated climate risk management strategies, and tools, with case studies and project work."
+  },
+  "Q44": {
+    "question": "What is the content of CC2017 - Terrestrial Carbon: Modelling and Monitoring?",
+    "answer": "CC2017 focuses on climate change mitigation through reducing greenhouse gas emissions and enhancing carbon sinks. It covers low carbon technologies, energy efficiency, reforestation (e.g., REDD+), and related policies."
+  },
+  "Q45": {
+    "question": "What does CC2018 - Community Based Disaster Management cover?",
+    "answer": "CC2018 teaches strategies to empower vulnerable communities in disaster risk reduction and climate change resilience. It emphasizes bottom-up approaches, community participation, and planning to mitigate disaster impacts."
+  },
+  "Q46": {
+    "question": "When do students start their research dissertation in the Master of Science in Climate Change program?",
+    "answer": "Students are encouraged to begin their research dissertation in Semester 2 and complete the final defense by Semester 4. The dissertation can be up to 100 pages."
+  },
+  "Q47": {
+    "question": "What are the assessment methods used in the Master of Science in Climate Change courses?",
+    "answer": "Assessment methods generally include compulsory attendance, assignment submissions (such as case study analyses, proposal development, project-based assessments, and laboratory reports), critical reflection assignments, mid-term examinations, and final examinations."
+  },
+   "Q48": {
+    "question": "What types of learning activities are included in the Master of Science in Climate Change program?",
+    "answer": "The program includes group learning and group project tasks, laboratory-based practical workshops to develop research skills, case studies for exploring important concepts, field work in regional provinces, and opportunities to establish professional learning networks for ongoing development after graduation."
+  },
+   "Q49": {
+    "question": "What employment opportunities are available for graduates of the Master of Science in Climate Change program?",
+    "answer": "Graduates can work professionally in public, private, and NGO sectors both in Cambodia and internationally. Fields include water resources and management, public transport, public infrastructure, environmental management, sustainable development, rural development, engineering, climate change education, conservation and biodiversity management, agriculture, farming, animal husbandry, and fisheries."
+  },
+  "Q50": {
+    "question": "What student support options are available for Master of Science in Climate Change students?",
+    "answer": "Various scholarships are available from local and international donors such as the IPCC Scholarship Programme, Civil Society Leadership Awards, and Urban Climate Resilience in Southeast Asia. Students should contact these organizations directly for details. Additionally, student loans are available from Canadia Bank, with contact via phone at 071 333 4957 or 071 333 0009, or email kemleang.sao@canadiabank.com.kh."
+  }
+}
+

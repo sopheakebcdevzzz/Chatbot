@@ -1,0 +1,37 @@
+{
+  "Q1": {
+    "question": "What are the three main academic activities of the Center for Educational Research and Training (CERT)?",
+    "answer": "The three main academic activities of CERT are research, consultancy, and training."
+  },
+  "Q2": {
+    "question": "What types of research projects does the Center for Educational Research and Training (CERT) engage in?",
+    "answer": "CERT engages in research projects ranging from basic to higher education, case studies to comparative research, and educational planning to policy studies."
+  },
+  "Q3": {
+    "question": "What consultancy services does the Center for Educational Research and Training (CERT) provide?",
+    "answer": "CERT provides consultancy services including mentoring graduate and post-graduate students, curriculum development, program development and assessment, textbook analysis, educational planning, and policy studies."
+  },
+  "Q4": {
+    "question": "Who are the typical recipients of the training provided by the Center for Educational Research and Training (CERT)?",
+    "answer": "Training is provided to individuals or organizations seeking to enhance their capacities to work more efficiently."
+  },
+  "Q5": {
+    "question": "What are the three main aims of the Center for Educational Research and Training (CERT)?",
+    "answer": "The three main aims of CERT are to promote active academic engagement in research, disseminate theoretical and empirical knowledge to graduate students and partners, and promote quality lifelong learning to equip Cambodian professionals with up-to-date skills."
+  },
+  "Q6": {
+    "question": "What career paths are associated with involvement in the Center for Educational Research and Training (CERT)?",
+    "answer": [
+      "Educational researcher",
+      "Graduate student mentor",
+      "Curriculum developer",
+      "Program assessor",
+      "Policy analyst in education",
+      "Educational consultant",
+      "Training coordinator",
+      "Capacity-building specialist",
+      "Lifelong learning facilitator",
+      "Education project manager"
+    ]
+  }
+}

@@ -1,0 +1,256 @@
+{
+    "Q1": {
+      "question": "faculty and department that offer the degrees in biology?",
+      "answer": "The degrees are offered by the Faculty of Science, specifically the Department of Biology."
+    },
+    "Q2": {
+      "question": "degrees are offered by the department of biology?",
+      "answer": [
+        "Bachelor of Science in Biology",
+        "Master of Science in Biodiversity Conservation"
+      ]
+    },
+    "Q3": {
+      "question": "the overview of the department of biology?",
+      "answer": "The Department of Biology provides students with knowledge about plants, animals, and microorganisms, along with laboratory research and fieldwork skills. The curriculum includes a Foundation Studies course in the first year, followed by specialized biology studies."
+    },
+    "Q4_1": {
+        "question": "what fundamental biological principles do students learn in a biology program? (skills do students acquire)",
+        "answer": [
+            "Understand biological systems at molecular, cellular, and ecosystem levels",
+            "Analyze biodiversity and conservation strategies",
+            "Apply scientific methods in biological research"
+        ]
+    },
+    "Q4_2": {
+        "question": "how do biology students develop laboratory skills during their studies? (skills do students acquire)",
+        "answer": [
+            "Perform microbiological, genetic, and ecological experiments",
+            "Use laboratory equipment for biological analysis",
+            "Apply statistical tools in biological research"
+        ]
+    },
+    "Q4_3": {
+        "question": "what fieldwork skills do biology students acquire? (skills do students acquire)",
+        "answer": [
+            "Conduct ecological surveys and environmental assessments",
+            "Identify plant and animal species in natural habitats",
+            "Utilize GIS and remote sensing for biodiversity mapping"
+        ]
+    },
+    "Q5": {
+      "question": "career opportunities or job prospect for biology bachelor graduates?",
+      "answer": [
+        "Medical laboratories and healthcare research",
+        "Wildlife conservation and environmental protection",
+        "Plant breeding and agricultural industries",
+        "Food and beverage production",
+        "Teaching and academia"
+      ]
+    },
+    "Q6": {
+      "question": "history and background of the department of biology?",
+      "answer": {
+        "established_year": 1960,
+        "history": "The Department of Biology has played a key role in biological education and research in Cambodia. It was restructured in the 1980s to focus on applied biological sciences.",
+        "international_collaborations": [
+          "Maryknoll (Staff development and student resources)",
+          "Australian Volunteers International (Curriculum development)",
+          "Osaka University (Microbial research projects)"
+        ]
+      }
+    },
+    "Q7_1": {
+        "question": "who oversees the admission process for the biology department? (admission process and requirements)",
+        "answer": "The admission process is managed by the Ministry of Education, Youth, and Sport."
+    },
+    "Q7_2": {
+        "question": "what degree programs are available in the biology department? (admission process and requirements)",
+        "answer": [
+            "Bachelor of Science in Biology",
+            "Master of Science in Biodiversity Conservation"
+        ]
+    },
+    "Q7_3": {
+        "question": "what subjects are required to test for admission to bachelor of science in biology? (admission process and requirements)",
+        "answer": ["Biology", "Chemistry"]
+    },
+    "Q7_4": {
+        "question": "what is the basis for admission to the biology department? (admission process and requirements)",
+        "answer": "Admission is based on High School Certificate results."
+    },
+    "Q7_5": {
+        "question": "how are students selected for admission to the biology department? (admission process and requirements)",
+        "answer": "A limited number of students are selected each year based on their Grade 12 national exam results."
+    },
+    "Q8": {
+      "question": "assessment methods how to pass in department of biology?  ",
+      "answer": [
+        "Written examinations",
+        "Research projects",
+        "Laboratory reports",
+        "Fieldwork assessments"
+      ]
+    },
+    "Q8_11": {
+      "question": "courses in year 1 (foundation year), semester 1 of biology bachelor program?  or subjects for first year, semester one of biology bachelor program?",
+      "answer": [
+        "English Language I",
+        "General Physics",
+        "General Chemistry",
+        "General Biology I",
+        "Biology Lab I", 
+        "General Mathematics",
+        "General Psychology",
+        "Khmer Culture & Civilization"
+
+      ]
+    },
+    "Q8_12": {
+      "question": "courses in year 1(foundation year), semester 2 of biology bachelor program? or subjects for first year, semester two of biology bachelor program?",
+      "answer": [
+        "English Language II",
+        "General Biology II",
+        "Biology Lab II",
+        "Demography",
+        "Introduction to Philosophy",
+        "Statistics",
+        "Computer Applications",
+        "Fundamentals of Sociology"
+      ]
+    },
+    "Q8_1": {
+      "question": "courses in year 2, semester 1 of biology bachelor program?  or subjects for second year, semester one of  biology bachelor program?",
+      "answer": [
+        { "name": "English Language III*", "code": "General Education", "credits_total": 2, "lecture_hours": 6, "lab_hours": 0 },
+        { "name": "Organic Chemistry", "code": "SBI201", "credits_total": 3, "lecture_hours": 3, "lab_hours": 0 },
+        { "name": "Organic Chemistry Lab", "code": "SBI202", "credits_total": 1, "lecture_hours": 0, "lab_hours": 3 },
+        { "name": "Cytology", "code": "SBI203", "credits_total": 2, "lecture_hours": 2, "lab_hours": 0 },
+        { "name": "Invertebrate Zoology", "code": "SBI204", "credits_total": 3, "lecture_hours": 3, "lab_hours": 0 },
+        { "name": "Invertebrate Zoology Lab", "code": "SBI205", "credits_total": 1, "lecture_hours": 0, "lab_hours": 3 },
+        { "name": "Human Anatomy", "code": "SBI206", "credits_total": 3, "lecture_hours": 3, "lab_hours": 0 },
+        { "name": "General Ecology", "code": "SBI207", "credits_total": 2, "lecture_hours": 2, "lab_hours": 0 },
+        { "name": "Freshwater Ecology", "code": "SBI208", "credits_total": 3, "lecture_hours": 2, "lab_hours": 3 },
+        { "name": "Freshwater Ecology Lab", "code": "SBI209", "credits_total": 1, "lecture_hours": 0, "lab_hours": 3 }
+      ]
+    },
+    "Q8_2": {
+      "question": "courses in year 2, semester 2 of biology bachelor program? or subjects for second year, semester two of biology bachelor program?",
+      "answer": [
+        { "name": "English Language IV*", "code": "General Education", "credits_total": 2, "lecture_hours": 6, "lab_hours": 0 },
+        { "name": "Plant Anatomy", "code": "SBI211", "credits_total": 4, "lecture_hours": 4, "lab_hours": 0 },
+        { "name": "Plant Anatomy Lab", "code": "SBI212", "credits_total": 1, "lecture_hours": 0, "lab_hours": 3 },
+        { "name": "Biochemistry I", "code": "SBI213", "credits_total": 3, "lecture_hours": 3, "lab_hours": 0 },
+        { "name": "Biochemistry Lab", "code": "SBI214", "credits_total": 1, "lecture_hours": 0, "lab_hours": 3 },
+        { "name": "Immunology", "code": "SBI215", "credits_total": 2, "lecture_hours": 2, "lab_hours": 0 },
+        { "name": "General Genetics", "code": "SBI216", "credits_total": 4, "lecture_hours": 4, "lab_hours": 0 },
+        { "name": "General Genetics Lab", "code": "SBI217", "credits_total": 1, "lecture_hours": 0, "lab_hours": 3 },
+        { "name": "Marine Ecology", "code": "SBI218", "credits_total": 2, "lecture_hours": 2, "lab_hours": 0 },
+        { "name": "General Taxonomy", "code": "SBI219", "credits_total": 3, "lecture_hours": 2, "lab_hours": 3 }
+      ]
+    },
+    "Q9_1": {
+      "question": "courses in year 3, semester 1 of biology bachelor program?  or subjects for third year, semester one of biology bachelor program?",
+      "answer": [
+        "Cell Biology",
+        "Genetics",
+        "Plant Physiology",
+        "Animal Physiology",
+        "Microbiology"
+      ]
+    },
+    "Q9_2": {
+      "question": "courses in year 3, semester 2 of biology bachelor program? or subjects for third year, semester two of biology bachelor program?",
+      "answer": [
+        "Biochemistry",
+        "Molecular Biology",
+        "Ecology",
+        "Botany",
+        "Vertebrate Zoology"
+      ]
+    },
+    "Q9_3": {
+      "question": "courses in year 4, semester 1 of the bachelor of science in biology program? or subjects for final year, semester one of  biology bachelor program?",
+      "answer": [
+        "Evolutionary Biology",
+        "Bioinformatics",
+        "Environmental Science",
+        "Invertebrate Zoology",
+        "Research Methods in Biology"
+      ]
+    },
+    "Q9_4": {
+      "question": "courses in year 4, semester 2 of the bachelor of science inbiology program? or subjects for final year, semester two of biology  bachelor program?",
+      "answer": [
+        "Conservation Biology",
+        "Marine Biology",
+        "Animal Behavior",
+        "Thesis Research",
+        "Seminar in Biology"
+      ]
+    },
+
+    "Q10": {
+      "question": "research opportunities are available for department of biology students?",
+      "answer": [
+        "Microbiology and genetic research",
+        "Biodiversity conservation projects",
+        "Environmental impact assessments",
+        "Fieldwork in Cambodia's national parks",
+        "Collaboration with international research institutions"
+      ]
+    },
+    "Q11": {
+      "question": "the centre for biodiversity conservation?",
+      "answer": "The Centre for Biodiversity Conservation provides resources for research, including a museum, library, and field equipment. It also manages the Master of Science in Biodiversity Conservation program."
+    },
+    "Q12": {
+      "question": "facilities and resources in the department of biology?",
+      "answer": [
+        "Botany, zoology, and microbiology laboratories",
+        "Animal genetics research laboratory",
+        "Herbarium with plant specimens",
+        "Field station for plant cultivation and animal studies"
+      ]
+    },
+    "Q13": {
+      "question": "the purpose of the field station at RUPP?",
+      "answer": "The field station provides hands-on training in plant cultivation, small animal raising, and ecological studies."
+    },
+    "Q14": {
+      "question": "international organizations have supported the department of biology?",
+      "answer": [
+        "Maryknoll (Staff development and student resources)",
+        "AUPELF (Financial support for laboratory improvements)",
+        "Sud Expert Plantes (Support for the herbarium project)"
+      ]
+    },
+    "Q15": {
+      "question": "the purpose of the annual field trip for 4th-year biology and food technology students ?",
+      "answer": "The field trip allows students to apply their biological knowledge in real-world settings and observe biodiversity in Cambodia's ecosystems."
+    },
+    "Q16": {
+      "question": "student activities in the department of biology?",
+      "answer": [
+        "Annual field trips for research and exploration",
+        "Participation in biodiversity conservation projects",
+        "Khmer New Year celebration for community building"
+      ]
+    },
+    "Q17": {
+      "question": "general biology I?",
+      "answer": "General Biology I covers fundamental concepts in microbiology, including the classification, structure, and function of microorganisms."
+    },
+    "Q18": {
+      "question": "general biology II?",
+      "answer": "General Biology II introduces students to plant and animal biology, focusing on physiology, reproduction, and ecological interactions."
+    },
+    "Q19": {
+      "question": "molecular biology?",
+      "answer": "Molecular Biology explores the structure and function of nucleic acids, gene regulation, and biotechnology applications."
+    },
+    "Q20": {
+      "question": "conservation biology?",
+      "answer": "Conservation Biology examines strategies for protecting biodiversity, restoring ecosystems, and mitigating environmental threats."
+    }
+  }

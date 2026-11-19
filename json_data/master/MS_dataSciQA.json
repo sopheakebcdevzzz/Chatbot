@@ -1,0 +1,97 @@
+{
+  "Q1": {
+    "question": "Why was the Master of Science in Data Science and Engineering program established at RUPP?",
+    "answer": "Due to the rapid advancement of ICT and the substantial growth of businesses in Cambodia, there is a dramatic increase in demand for specialists in information technologies and telecommunications, but the supply of qualified professionals is still limited."
+  },
+  "Q2": {
+    "question": "What is the vision of the Master of Science in Data Science and Engineering program?",
+    "answer": "To produce high quality engineers competent and ready to work in the 21st century by developing soft skills such as creativity, communication, teamwork, engineering reasoning and problem solving, along with knowledge in Data Science, Engineering, and Artificial Intelligence."
+  },
+  "Q3": {
+    "question": "What are the main objectives of the Master of Science in Data Science and Engineering program?",
+    "answer": [
+      "Competency in principles of Data Science, Engineering, and Artificial Intelligence",
+      "Ability to integrate theoretical, practical, and professional experience in classroom and real-world setups",
+      "Development of 21st century skills (CDIO): creativity, communication, and collaboration",
+      "Ability for continuous self-development with moral and ethical professional practice"
+    ]
+  },
+   "Q4": {
+    "question": "What technical knowledge and reasoning skills will students gain after Master of S cience in Data Science and Engineering program graduation?",
+    "answer": [
+      "Understand fundamental theory to explain technical skills in computational processes or models",
+      "Explain the process or flow of system operations"
+    ]
+  },
+  "Q5": {
+    "question": "What engineering reasoning and problem-solving skills will Master of Science in Data Science and Engineering program students develop?",
+    "answer": [
+      "Select appropriate datasets and data representation methods for analysis",
+      "Develop scalable data pipelines to store, extract, transform, load, and integrate unstructured data from various sources",
+      "Test data pipelines for scalability and reliability to handle high volume, variety, and velocity",
+      "Develop code to package AI/ML models for scaling",
+      "Implement and monitor data security and privacy measures on existing data solutions",
+      "Develop prototypes and Proof-of-Concepts for data solutions",
+      "Identify bugs during deployment and create bug fixes",
+      "Develop tools to improve data flows between systems and automate data collection, analysis, and reporting"
+    ]
+  },
+  "Q6": {
+    "question": "What personal skills and attitudes will the program foster in Master of Science in Data Science and Engineering program students?",
+    "answer": [
+      "Creative thinking to generate innovative ideas to solve real-world problems using data and AI technologies",
+      "Commitment to lifelong learning",
+      "Interpersonal skills including teamwork and communication",
+      "Ability to form and operate effectively in cross-specialist teams",
+      "Proficiency in oral presentation and interpersonal communication",
+      "Competence in English language skills: reading, writing, listening, and speaking"
+    ]
+  },
+  "Q7": {
+    "question": "Who should enroll in the Master of Science in Data Science and Engineering program?",
+    "answer": [
+      "Those currently working in ICT-related industry or government sector seeking to advance their careers with a higher degree.",
+      "Those enjoying their careers in ICT and wanting to enhance and upgrade their knowledge to a higher specialist level.",
+      "Fresh graduates looking for a higher degree to advance knowledge and increase career opportunities."
+    ]
+  },
+  "Q8": {
+    "question": "What are the program requirements for Master of Science in Data Science and Engineering program admission?",
+    "answer": [
+      "Hold a Bachelor Degree in Computer Science, Information Technology, Management Information Systems, Electrical and Electronic Engineering or equivalent in relevant fields approved by the academic board.",
+      "Pass an English Test prepared by the Program.",
+      "Complete an application form.",
+      "Present a certified copy of their Bachelor’s Degree or equivalent, transcript, three recent 4 x 6 photographs, and a valid ID card or copy of family book."
+    ]
+  },
+  "Q9": {
+    "question": "What are the Master of Science in Data Science and Engineering program details regarding class schedule, language of instruction, duration, and location?",
+    "answer": [
+      "Class schedules available: Morning, Afternoon, Evening, or Weekend.",
+      "Language of Instruction: English/Khmer.",
+      "Duration: 4 semesters.",
+      "Location: Royal University of Phnom Penh (RUPP) main campus."
+    ]
+  },
+  "Q10": {
+  "question": "What courses are included in Year I Semester I of the Master of Science in Data Science & Engineering program?",
+  "answer": "Year I Semester I includes the following courses:\n- Maths for Data Science (3 credits)\n- Introduction to Data Science and Engineering (3 credits)\n- Research Methodology (3 credits)\n- Advanced Programming Language (3 credits)\n- Research Project (Weekend - 12 Hours) (4 credits)\nTotal Credit: 16"
+    },
+    "Q11": {
+    "question": "What courses are included in Year I Semester II of the Master of Science in Data Science & Engineering program?",
+    "answer": "Year I Semester II includes the following courses:\n- Statistics (3 credits)\n- Artificial Intelligence (3 credits)\n- Introduction to Distributed Computing (3 credits)\n- Database Design and Management (3 credits)\n- Research Project (Weekend - 12 Hours) (4 credits)\nTotal Credit: 16"
+    },
+    "Q12": {
+    "question": "What courses are included in Year II Semester I of the Master of Science in Data Science & Engineering program?",
+    "answer": "Year II Semester I includes the following courses:\n- Introduction to Big Data and Web Mining (3 credits)\n- Optimization and Process Analytics (3 credits)\n- Data Visualization (3 credits)\n- Data Mining (3 credits)\n- Research Project (Weekend - 12 Hours) (4 credits)\nTotal Credit: 16"
+    },
+    "Q13": {
+    "question": "What courses are included in Year II Semester II of the Master of Science in Data Science & Engineering program?",
+    "answer": "Year II Semester II includes the following courses:\n- Data Analytics and Machine Learning (3 credits)\n- Deep Learning and Application (3 credits)\n- Introduction to Cryptography (3 credits)\n- Students select one of the two: thesis (13 credits) or report (4 credits)\nTotal Credit: 13"
+    },
+    "Q14": {
+  "question": "What is the tuition fee structure for the Master of Science in Data Science & Engineering program?",
+  "answer": "The tuition fee for the entire 24-month program is US$ 3,000 for Cambodian students and US$ 6,500 for foreign students. The fee can be paid in installments: US$ 750 (Cambodians) or US$ 1,500 (foreigners) at the beginning of each semester, or US$ 1,500 (Cambodians) or US$ 3,000 (foreigners) at the start of each academic year."
+    }
+  
+}

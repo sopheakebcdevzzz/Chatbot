@@ -1,0 +1,57 @@
+{
+  "Q1": {
+    "question": "What is the primary focus of the Department of Lifelong Learning at Royal University of Phnom Penh?",
+    "answer": "The Department of Lifelong Learning focuses on institutionalizing lifelong learning as a major of study to serve diversified education and training needs across workplace and community settings, maximizing human capital for economic growth."
+  },
+  "Q2": {
+    "question": "What key understanding should students gain about lifelong education after completing the Department of Lifelong Learning program?",
+    "answer": "Students should be able to describe the theoretical and practical importance of lifelong education."
+  },
+  "Q3": {
+    "question": "How are students expected to engage with the philosophy and theory of lifelong education in the Department of Lifelong Learning program?",
+    "answer": "Students critically analyze the concepts, philosophy, and theories that govern the process and implementation of lifelong education."
+  },
+  "Q4": {
+    "question": "What skills do students develop regarding course development in the Department of Lifelong Learning program?",
+    "answer": "Students learn to apply principles and guidance to develop courses specifically for lifelong education."
+  },
+  "Q5": {
+    "question": "How does the Department of Lifelong Learning program prepare students to compare lifelong learning globally?",
+    "answer": "Students compare the status of adult and lifelong learning across different contexts."
+  },
+  "Q6": {
+    "question": "What management competencies are students expected to acquire in the Department of Lifelong Learning program?",
+    "answer": "Students are able to plan, manage, monitor, and evaluate lifelong learning courses and programs at various levels."
+  },
+  "Q7": {
+    "question": "How does the Department of Lifelong Learning program train students in assessment techniques?",
+    "answer": "Students identify and apply different data collection tools to assess needs for lifelong education and select appropriate techniques to evaluate program effectiveness."
+  },
+  "Q8": {
+    "question": "What communication and coordination skills are developed in the Department of Lifelong Learning program?",
+    "answer": "Students learn to coordinate and communicate effectively with various stakeholders to support lifelong education initiatives."
+  },
+  "Q9": {
+    "question": "How do students assess the alignment between education programs and job market demands in the Department of Lifelong Learning program?",
+    "answer": "Students analyze the match or mismatch between the knowledge and skills provided by education programs and those required by the job market."
+  },
+  "Q10": {
+    "question": "What personal and professional qualities does the Department of Lifelong Learning program aim to foster in its students?",
+    "answer": "The program aims to build character and moral performance to enable students to work professionally, creatively, and collaboratively."
+  },
+  "Q11": {
+    "question": "What career opportunities are available for graduates of the Department of Lifelong Learning at Royal University of Phnom Penh?",
+    "answer": [
+      "Lifelong learning program coordinator",
+      "Adult education specialist",
+      "Community education manager",
+      "Workplace learning and development officer",
+      "Training and development consultant",
+      "Education policy analyst specializing in adult education",
+      "Curriculum developer for adult and continuing education",
+      "Researcher in lifelong learning",
+      "Education program evaluator",
+      "Stakeholder engagement officer in education and training sectors"
+    ]
+  }
+}

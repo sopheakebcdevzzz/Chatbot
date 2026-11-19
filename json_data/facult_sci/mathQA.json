@@ -1,0 +1,172 @@
+{
+  "Q1": {
+    "question": "what faculty and department offer the degrees in mathematics?",
+    "answer": "The degrees are offered by the Faculty of Science, specifically the Department of Mathematics."
+  },
+  "Q2": {
+    "question": "what degrees are offered by the department of mathematics?",
+    "answer": [
+      "Bachelor of Science in Mathematics"
+    ]
+  },
+  "Q3": {
+    "question": "what is the overview of the department of mathematics?",
+    "answer": "The Department of Mathematics offers a Bachelor of Science in Mathematics degree, equipping Cambodian students with skills in mathematical analysis, programming, and statistical methods for careers in teaching, research, and industry."
+  },
+  "Q4": {
+    "question": "what skills do students acquire upon completion of their studies in mathematics?",
+    "answer": "Students gain a solid foundation in mathematical theory, problem-solving, analytical thinking, and programming. They also develop communication and research skills, enabling them to pursue diverse career paths."
+  },
+  "Q5": {
+    "question": "what career opportunities or Job Prospects are available for graduates with a b.sc. in mathematics?",
+    "answer": "Graduates can pursue careers as teachers, statisticians, scientific managers, actuaries, system analysts, and other professionals in various sectors like business, government, industry, and NGOs."
+  },
+  "Q6": {
+    "question": "what is the history and background of the department of mathematics?",
+    "answer": "Initially, the department focused on training secondary school teachers after the Khmer Rouge regime. With Cambodia's economic development, the focus shifted to preparing students for broader career opportunities in business and industry by incorporating modern applied mathematics into the curriculum."
+  },
+  "Q7": {
+    "question": "what is the admission process for the bachelor of science in mathematics program?",
+    "answer": "Admission is handled by the Ministry of Education, Youth and Sport and requires good results in the High School Certificate examinations, specifically in Mathematics and Physics."
+  },
+  "Q8": {
+    "question": "what assessment methods are used in the mathematics program?",
+    "answer": "Students are assessed through continuous formal and informal examinations throughout their degree program."
+  },
+  "Q9": {
+    "question": "what is the total number of credits required for the bachelor of science in mathematics?",
+    "answer": "The minimum credit requirement for the B.Sc. in Mathematics is 140 credits."
+  },
+  "Q10_11": {
+    "question": "what courses are included in year 1 (foundation year), semester 1 of the bachelor of science in mathematics?",
+    "answer": "Year 1, Semester 1 includes: English Language I, Algebra I, General Analysis , General Mathematic ,General Chemistry, General Physics, General Psycology  "
+  },
+  "Q10_12": {
+    "question": "what courses are included in year 1 (foudation years), semester 2 of the bachelor of science in mathematics?",
+    "answer": "Year 1, Semester 2 includes: English Language II,Algebra II, Statistics, General Analysis, Demography, Computer Lab, General Biology, Introduction to Philosophy."
+  },
+  "Q10": {
+    "question": "what courses are included in year 2, semester 1 of the bachelor of science in mathematics?",
+    "answer": "Year 2, Semester 1 includes: English Language III, C Programming Language I (SMA201), General Analysis II (SMA202), General Algebra II (SMA203), General Mechanics I (SMA204), and Analytical Geometry (SMA205)."
+  },
+  "Q11": {
+    "question": "what courses are included in year 2, semester 2 of the bachelor of science in mathematics?",
+    "answer": "Year 2, Semester 2 includes: English Language IV, C Programming Language II (SMA206), General Analysis III (SMA207), General Algebra III (SMA208), General Mechanics II (SMA209), and Differential Geometry (SMA210)."
+  },
+  "Q12": {
+    "question": "what courses are included in year 3, semester 1 of the bachelor of science in mathematics?",
+    "answer": "Year 3, Semester 1 includes: English Language V, Topology I (SMA301), Advanced Analysis (SMA302), Linear Algebra I (SMA303), Probability I (SMA304), and Operation Research I (SMA305)."
+  },
+  "Q13": {
+    "question": "what courses are included in year 3, semester 2 of the bachelor of science in mathematics?",
+    "answer": "Year 3, Semester 2 includes: English VI, Topology II (SMA306), Complex Variable (SMA307), Linear Algebra II (SMA308), Probability II (SMA309), and Operation Research II (SMA310)."
+  },
+  "Q14": {
+    "question": "what courses are included in year 4, semester 1 of the bachelor of science in mathematics?",
+    "answer": "Year 4, Semester 1 includes: Mathematical Analysis (SMA401), Measure Theory I (SMA402), Differentials in Banach Space I (SMA403), Group Theory (SMA404), and Numerical Analysis I (SMA405)."
+  },
+  "Q15": {
+    "question": "what courses are included in year 4, semester 2 of the bachelor of science in mathematics?",
+    "answer": "Year 4, Semester 2 includes: Mathematical Statistics II (SMA406), Measure Theory II (SMA407), Differentials in Banach Space II (SMA408), Module Theory (SMA409), and Numerical Analysis II (SMA410)."
+  },
+  "Q16": {
+    "question": "what is the course description for english language iii-vi?",
+    "answer": "These courses focus on developing English language proficiency to enable students to access textbooks and research materials, which are predominantly in English or French."
+  },
+  "Q17": {
+    "question": "what is the course description for c programming language i & ii?",
+    "answer": "These courses provide practical programming skills in C, covering data types, operators, control flow, functions, pointers, arrays, and file I/O."
+  },
+  "Q18": {
+    "question": "what is the course description for general analysis ii & iii?",
+    "answer": "These courses cover fundamental concepts in mathematical analysis, including derivatives, integrals, multivariable functions, sequences, and series."
+  },
+  "Q19": {
+    "question": "what is the course description for topology i & ii?",
+    "answer": "These courses introduce the fundamentals of topology, covering topics like topological spaces, metric spaces, compactness, connectedness, and functional spaces."
+  },
+  "Q20": {
+    "question": "what is the course description for numerical analysis i & ii?",
+    "answer": "These courses focus on using numerical methods to approximate solutions to complex analytical problems, including topics like Taylor series, interpolation, numerical differentiation and integration, and solving differential equations."
+  },
+  "Q21": {
+    "question": "what mathematical software is available in the department's computer laboratory?",
+    "answer": "The department's computer laboratory provides access to appropriate mathematical software for students to use."
+  },
+  "Q22": {
+    "question": "does the department offer any translated mathematical texts for students?",
+    "answer": "Yes, the Department of Mathematics has translated twenty important mathematical texts into Khmer to make them more accessible to students."
+  },
+  "Q23": {
+    "question": "where can students find advanced mathematics textbooks?",
+    "answer": "Students can find advanced Mathematics textbooks in English and French at the Hun Sen library."
+  },
+  "Q24": {
+    "question": "what is the focus of the 'mathematical statistics' courses?",
+    "answer": "The 'Mathematical Statistics' courses cover topics like moment generating functions, probability distributions, correlation, regression analysis, sampling theory, and the use of statistical software such as SPSS."
+  },
+  "Q25": {
+    "question": "what does the 'group theory' course cover?",
+    "answer": "The 'Group Theory' course explores theorems concerning homomorphism, isomorphism of groups, permutation groups, subgroups, normal subgroups, quotient groups, and Sylow Theorems."
+  },
+  "Q26": {
+    "question": "what is the purpose of the 'module theory' course?",
+    "answer": "The 'Module Theory' course examines modules, submodules, homomorphisms, isomorphisms, quotient modules, and related concepts."
+  },
+  "Q27": {
+    "question": "what is covered in the 'complex variables' course?",
+    "answer": "The 'Complex Variables' course covers complex variables, limits, derivatives, analytic functions, Cauchy-Riemann equations, complex integrals, and series."
+  },
+  "Q28": {
+    "question": "what is the focus of the 'linear algebra' courses?",
+    "answer": "The 'Linear Algebra' courses cover vector spaces, linear transformations, matrix representations, determinants, eigenvalues, eigenvectors, and related concepts."
+  },
+  "Q29": {
+    "question": "what topics are covered in the 'general mechanics' courses?",
+    "answer": "The 'General Mechanics' courses cover the application of mathematical skills to physics, including topics like vectors, motion, Newton's laws, work, energy, statics, and dynamics."
+  },
+  "Q30": {
+    "question": "what is the purpose of the conferences organized by the department?",
+    "answer": "The conferences, such as the Symposium on the History of Mathematics, aim to bring together researchers, scientists, and scholars to share knowledge, foster mathematics education, and promote research in Cambodia."
+  },
+  "Q31": {
+    "question": "what are the 'general education' requirements in the mathematics program?",
+    "answer": "The 'General Education' component of the program includes English language courses (English III - VI) to improve students' language proficiency."
+  },
+  "Q32": {
+    "question": "what is the 'basic requirement' component of the mathematics program?",
+    "answer": "The 'Basic Requirement' component includes courses like 'C Programming Language' and 'General Analysis' to provide foundational skills in programming and analysis."
+  },
+  "Q33": {
+    "question": "what are the 'major courses' in the mathematics program?",
+    "answer": "The 'Major Courses' are specialized courses in mathematics, including 'Topology', 'Linear Algebra', 'Mathematical Analysis', 'Measure Theory', and others, providing in-depth knowledge in specific areas of mathematics."
+  },
+  "Q34": {
+    "question": "what is the code system used for courses in the mathematics program?",
+    "answer": "The code system uses a format like 'SMA201', where 'SMA' represents the subject area (Mathematics), and the numbers indicate the level and sequence of the course."
+  },
+  "Q35": {
+    "question": "what do the numbers in the course codes represent (e.g., '2(2-1)' in 'SMA201')?",
+    "answer": "The numbers in the course codes indicate the study load and credits. For example, in '2(2-1)': '2' is the number of credits, '2' is the number of lecture hours, and '1' is the number of tutorial or practical hours."
+  },
+  "Q36": {
+    "question": "what is the role of the english language support unit (elsu) in the mathematics program?",
+    "answer": "ELSU provides the English language courses (ENG101-ENG410 or ENG001-ENG412) to help students develop the necessary English proficiency for academic purposes."
+  },
+  "Q37": {
+    "question": "what is the study load for a typical semester in the mathematics program?",
+    "answer": "A typical semester has a study load of 26 hours per week."
+  },
+  "Q38": {
+    "question": "what is the minimum number of credits required for each year of study in the mathematics program?",
+    "answer": "While the overall minimum is 140 credits, the yearly breakdown isn't explicitly stated. However, based on the provided curriculum, it can be inferred that Year 2 and Year 3 require a minimum of 32 credits each, while Year 4 requires 36 credits."
+  },
+  "Q39": {
+    "question": "what is the course description for analytical geometry?",
+    "answer": "Analytical Geometry examines two-dimensional and three-dimensional geometry using analytical methods, covering topics like vectors, coordinate systems, conic sections, lines, planes, and transformations."
+  },
+  "Q40": {
+    "question": "what is the course description for differential geometry?",
+    "answer": "Differential Geometry explores the differential geometry of lines, curves, and surfaces, including topics like line elements, arc lengths, curvature, torsion, tangent vectors, and surface integrals."
+  }
+  }

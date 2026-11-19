@@ -1,0 +1,499 @@
+{
+    "Q1": {
+        "question": "What is the URL for the Introduction page of the Department of Economic Development (DED) at RUPP?",
+        "answer": "https://rupp.edu.kh/fds/ded/?page=Introduction"
+    },
+ 
+
+    "Q6": {
+        "question": "How is the term 'Development' described on the DED Introduction page?",
+        "answer": "The word 'Development' is heard from grassroots to top levels, but it is understood vaguely by many people and the knowhow is centered only among a handful of professionals. The global perspective of development is to ensure that it meets the needs of the present without compromising the ability of future generations to meet their own needs."
+    },
+    "Q7": {
+        "question": "What is the common view on poverty reduction mentioned on the DED Introduction page?",
+        "answer": "To many, poverty reduction largely depends on economic growth: 'The rise of water will raise all of the boats.'"
+    },
+    "Q8": {
+        "question": "What critique is provided about economic growth on the DED Introduction page?",
+        "answer": "A school of thought of this path of growth is that it is at the expense of the environment and that it even pushes the poor into a poverty trap. There is lots of evidence that demonstrates, especially in developing countries, that albeit the improvement in economic performance, the poverty rate does not decline that much and it even makes some poor."
+    },
+    "Q9": {
+        "question": "What is the role of the Department of Economic Development according to the Introduction page?",
+        "answer": "It is the role of the Department of Economic Development to share and exchange knowledge and skills about inclusive or equitable economic growth with students, lecturers, researchers, and practitioners in the field of development."
+    },
+    "Q10": {
+        "question": "What is the URL for the Curriculum page of the Department of Economic Development (DED) at RUPP?",
+        "answer": "https://rupp.edu.kh/fds/ded/?page=Curriculum"
+    },
+   
+    "Q13": {
+        "question": "What does the code 'a(b-c)' signify in the DED Curriculum?",
+        "answer": "The code a(b-c) indicates the number of credits and weekly study load. ‘a’: number of credits, ‘b’: number of lecture hours, and ‘c’: number of tutorial or practical hours."
+    },
+    "Q14": {
+        "question": "What is the note about English language courses in the DED Curriculum?",
+        "answer": "English language, by ELSU, is run on variable course codes, depending on students' English level when they are in Foundation Year."
+    },
+    "Q15": {
+        "question": "What is the note about courses in grey in the DED Curriculum?",
+        "answer": "Courses in grey are common cross-departmental courses. For thesis-writing students, the total number of credits in Semester Two of Year Four is 27 credits."
+    },
+    "Q16": {
+        "question": "What is the minimum credit requirement for the Bachelor Degree in Economic Development, excluding thesis and research report credits?",
+        "answer": "132 credits"
+    },
+    "Q17": {
+        "question": "How many additional credits are required for a BA thesis in the DED program?",
+        "answer": "15 credits"
+    },
+    "Q18": {
+        "question": "How many additional credits are required for a research report in the Economic Development-DED program?",
+        "answer": "9 credits"
+    },
+    "Q19": {
+        "question": "What is the academic year for the list of courses in the Economic Development-DED Curriculum?",
+        "answer": "2021-2022"
+    },
+    "Q20": {
+        "question": "How many courses are offered in Year I of the Economic Development-DED Bachelor Degree program?",
+        "answer": "11 courses"
+    },
+    "Q21": {
+        "question": "What are the courses offered in Year I of the Economic Development-DED program?",
+        "answer": [
+            {
+                "number": 1,
+                "khmer_name": "មូលដ្ឋានគ្រឹះនៃការអភិវឌ្ឍន៍សហគមន៍",
+                "english_name": "Introduction to Community Development"
+            },
+            {
+                "number": 2,
+                "khmer_name": "កុំព្យូទ័រអនុវត្តន៍",
+                "english_name": "Computer Application"
+            },
+            {
+                "number": 3,
+                "khmer_name": "គណិតវិទ្យាអនុវត្តន៍",
+                "english_name": "Applied Mathematics"
+            },
+            {
+                "number": 4,
+                "khmer_name": "គោលការណ៍ទូទៅនៃសេដ្ឋកិច្ច",
+                "english_name": "Principle of Economics"
+            },
+            {
+                "number": 5,
+                "khmer_name": "បំណិនសិក្សា",
+                "english_name": "Study Skills"
+            },
+            {
+                "number": 6,
+                "khmer_name": "មូលដ្ឋានគ្រឹះនៃសិក្សាអភិវឌ្ឍន៍",
+                "english_name": "Introduction to the Development Studies"
+            },
+            {
+                "number": 7,
+                "khmer_name": "មូលដ្ឋានគ្រឹះនៃបរិស្ថាន",
+                "english_name": "Fundamental of Environment"
+            },
+            {
+                "number": 8,
+                "khmer_name": "ប្រវត្តិនៃការអភិវឌ្ឍន៍នៅកម្ពុជា",
+                "english_name": "History of Development"
+            },
+            {
+                "number": 9,
+                "khmer_name": "សង្គមវិទ្យាអភិវឌ្ឍន៍",
+                "english_name": "Sociology"
+            },
+            {
+                "number": 10,
+                "khmer_name": "មូលដ្ឋានគ្រឹះនៃអភិបាលកិច្ច",
+                "english_name": "Introduction to Governance"
+            },
+            {
+                "number": 11,
+                "khmer_name": "ភាសាអង់គ្លេស (ELSU), I, II",
+                "english_name": "English Language I, II"
+            }
+        ]
+    },
+    "Q22": {
+        "question": "How many courses are offered in Year II of the Economic Development-DED Bachelor Degree program?",
+        "answer": "11 courses"
+    },
+    "Q23": {
+        "question": "What are the courses offered in Year II of the Economic Development-DED program?",
+        "answer": [
+            {
+                "number": 12,
+                "khmer_name": "ម៉ាក្រូសេដ្ឋកិច្ច I",
+                "english_name": "Macroeconomics I"
+            },
+            {
+                "number": 13,
+                "khmer_name": "មីក្រូសេដ្ឋកិច្ច I",
+                "english_name": "Microeconomics I"
+            },
+            {
+                "number": 14,
+                "khmer_name": "មូលដ្ឋានគ្រឹះនៃស្ថិតិវិទ្យា",
+                "english_name": "Introduction to Statistics"
+            },
+            {
+                "number": 15,
+                "khmer_name": "អង់គ្លេសសម្រាប់ពាណិជ្ជកម្ម និងសេដ្ឋកិច្ច",
+                "english_name": "English for Business and Economics"
+            },
+            {
+                "number": 16,
+                "khmer_name": "គណិតវិទ្យាសម្រាប់សេដ្ឋកិច្ច",
+                "english_name": "Mathematics for Economists"
+            },
+            {
+                "number": 17,
+                "khmer_name": "ម៉ាក្រូសេដ្ឋកិច្ច II",
+                "english_name": "Macroeconomics II"
+            },
+            {
+                "number": 18,
+                "khmer_name": "មីក្រូសេដ្ឋកិច្ច II",
+                "english_name": "Microeconomics II"
+            },
+            {
+                "number": 19,
+                "khmer_name": "សេដ្ឋកិច្ចអភិវឌ្ឍន៍",
+                "english_name": "Development Economics"
+            },
+            {
+                "number": 20,
+                "khmer_name": "ប្រធានបទពិសេស៖សិក្សាអភិវឌ្ឍន៍",
+                "english_name": "Special Topics in Development Studies"
+            },
+            {
+                "number": 21,
+                "khmer_name": "មូលដ្ឋានគ្រឹះនៃ Econometrics",
+                "english_name": "Introduction to Econometrics"
+            },
+            {
+                "number": 22,
+                "khmer_name": "ភាសាអង់គ្លេស (ELSU) III, IV",
+                "english_name": "English Language II, IV"
+            }
+        ]
+    },
+    "Q24": {
+        "question": "How many courses are offered in Year III of the Economic Development-DED Bachelor Degree program?",
+        "answer": "11 courses"
+    },
+    "Q25": {
+        "question": "What are the courses offered in Year III of the Economic Development-DED program?",
+        "answer": [
+            {
+                "number": 23,
+                "khmer_name": "សេដ្ឋកិច្ចអន្តរជាតិ",
+                "english_name": "International Economics"
+            },
+            {
+                "number": 24,
+                "khmer_name": "ប្រវត្តិនៃគំនិតសេដ្ឋកិច្ច",
+                "english_name": "History of Economic Thoughts"
+            },
+            {
+                "number": 25,
+                "khmer_name": "វិធីសាស្ត្រស្រាវជ្រាវបែបបរិមាណវិស័យ",
+                "english_name": "Quantitative Research Methods"
+            },
+            {
+                "number": 26,
+                "khmer_name": "មូលដ្ឋានគ្រឹះនៃគណនេយ្យហិរញ្ញវត្ថុ",
+                "english_name": "Introduction to Financial Accounting"
+            },
+            {
+                "number": 27,
+                "khmer_name": "សេដ្ឋកិច្ចបរិស្ថាន",
+                "english_name": "Environmental Economics"
+            },
+            {
+                "number": 28,
+                "khmer_name": "សេដ្ឋកិច្ចកសិកម្ម",
+                "english_name": "Agricultural Economics"
+            },
+            {
+                "number": 29,
+                "khmer_name": "ការគ្រប់គ្រងវដ្តគម្រោង",
+                "english_name": "Project Cycle Management"
+            },
+            {
+                "number": 30,
+                "khmer_name": "ហិរញ្ញវត្ថុ និងសេដ្ឋកិច្ចរូបិយវត្ថុ",
+                "english_name": "Finance and Monetary Economics"
+            },
+            {
+                "number": 31,
+                "khmer_name": "ការវិភាគចំនេញ និង ចំនាយ",
+                "english_name": "Applied Cost and Benefit Analysis"
+            },
+            {
+                "number": 32,
+                "khmer_name": "វិធីសាស្ត្រស្រាវជ្រាវបែបគុណភាពវិស័យ",
+                "english_name": "Qualitative Research Methods"
+            },
+            {
+                "number": 33,
+                "khmer_name": "ភាសាអង់គ្លេស (ELSU) V, VI",
+                "english_name": "English Language V, VI"
+            }
+        ]
+    },
+    "Q26": {
+        "question": "How many courses are offered in Year IV of the Economic Development-DED Bachelor Degree program?",
+        "answer": "9 courses"
+    },
+    "Q27": {
+        "question": "What are the courses offered in Year IV of the Economic Development-DED program?",
+        "answer": [
+            {
+                "number": 34,
+                "khmer_name": "ស្រាវជ្រាវអនុវត្តន៍",
+                "english_name": "Research Practice"
+            },
+            {
+                "number": 35,
+                "khmer_name": "សេដ្ឋកិច្ចឥរិយាបថ",
+                "english_name": "Behavioral Economics"
+            },
+            {
+                "number": 36,
+                "khmer_name": "ការអភិវឌ្ឍន៍សេដ្ឋកិច្ចនៅកម្ពុជា",
+                "english_name": "Cambodian Economic Development"
+            },
+            {
+                "number": 37,
+                "khmer_name": "សេដ្ឋកិច្ចស្ថាប័ន",
+                "english_name": "Institutional Economics"
+            },
+            {
+                "number": 38,
+                "khmer_name": "ហិរញ្ញវត្ថុសាធារណៈ",
+                "english_name": "Public Finance"
+            },
+            {
+                "number": 39,
+                "khmer_name": "ភាពជាអ្នកដឹកនាំ និង",
+                "english_name": "Entrepreneurship and management"
+            },
+            {
+                "number": 40,
+                "khmer_name": "សេដ្ឋកិច្ចទីប្រជុំជន",
+                "english_name": "Urban Economics and Planning"
+            },
+            {
+                "number": 41,
+                "khmer_name": "ការសរសេររបាយការស្រាវជ្រាវ",
+                "english_name": "Reserch Report Writing"
+            },
+            {
+                "number": 42,
+                "khmer_name": "របាយការណ៍ស្រាវជ្រាវជាក្រុម និងនិក្ខេបទស្រាវជ្រាវរបស់និស្សិត",
+                "english_name": "Student thesis and group research report writing"
+            }
+        ]
+    },
+    "Q28": {
+        "question": "What is the English name of the course with Khmer name 'ម៉ាក្រូសេដ្ឋកិច្ច I' in Year II?",
+        "answer": "Macroeconomics I"
+    },
+    "Q29": {
+        "question": "What is the Khmer name of the course 'Environmental Economics' in Year III?",
+        "answer": "សេដ្ឋកិច្ចបរិស្ថាន"
+    },
+    "Q30": {
+        "question": "What is the URL for the Staff page of the Department of Economic Development (DED) at RUPP?",
+        "answer": "https://rupp.edu.kh/fds/ded/?page=Staff"
+    },
+  
+    "Q33": {
+        "question": "What does the number in brackets indicate on the DED Staff page?",
+        "answer": "The year the staff member began teaching at RUPP"
+    },
+    "Q34": {
+        "question": "Who are the members of the Department Management for the DED?",
+        "answer": [
+            "Dr. Spoann Vin",
+            "Dr. Nop Sothun"
+        ]
+    },
+    "Q35": {
+        "question": "What degrees does Dr. Spoann Vin hold?",
+        "answer": [
+            {
+                "Degree": "PhD",
+                "Field": "Environmental Science",
+                "Institution": "Okayama University",
+                "Country": "Japan",
+                "Year": 2019
+            },
+            {
+                "Degree": "Doctoral course",
+                "Field": "Environmental Studies",
+                "Institution": "University of Warsaw",
+                "Country": "Poland",
+                "Year": 2013
+            },
+            {
+                "Degree": "M.Sc",
+                "Field": "Urban Environmental Management",
+                "Institution": "AIT",
+                "Country": "Thailand",
+                "Year": 2005
+            },
+            {
+                "Degree": "B.Sc",
+                "Field": "Geography",
+                "Institution": "RUPP",
+                "Country": "Cambodia",
+                "Year": 2000
+            }
+        ]
+    },
+    "Q36": {
+        "question": "When did Dr. Nop Sothun begin teaching at RUPP?",
+        "answer": "2011"
+    },
+    "Q37": {
+        "question": "How many faculty members are listed for the DED?",
+        "answer": "8 faculty members"
+    },
+    "Q38": {
+        "question": "What are the degrees of Dr. Ly Kimlong?",
+        "answer": [
+            {
+                "Degree": "PhD",
+                "Field": "Economic Development",
+                "Institution": "Montpellier SupAgro (France) and Copenhagen University (Denmark)",
+                "Year": 2017
+            },
+            {
+                "Degree": "M.Sc",
+                "Field": "Agricultural Development",
+                "Institution": "Montpellier SupAgro (France) and Copenhagen University (Denmark)",
+                "Year": 2009
+            },
+            {
+                "Degree": "B.Sc",
+                "Field": "Agricultural Economics and Rural Development",
+                "Institution": "RUA",
+                "Country": "Cambodia",
+                "Year": 2005
+            }
+        ]
+    },
+    "Q39": {
+        "question": "Who is the only PhD candidate among the DED faculty members?",
+        "answer": "Mr. Yi Rosa"
+    },
+    "Q40": {
+        "question": "How many adjunct lecturers are listed for the DED?",
+        "answer": "2 adjunct lecturers"
+    },
+    "Q41": {
+        "question": "What degrees does Dr. Sok Serey, an adjunct lecturer, hold?",
+        "answer": [
+            {
+                "Degree": "PhD",
+                "Field": "Human Geography",
+                "Institution": "Hong Kong Baptist University",
+                "Country": "Hong Kong, China",
+                "Year": 2013
+            },
+            {
+                "Degree": "M.Sc",
+                "Field": "Regional and Rural Development Planning",
+                "Institution": "AIT",
+                "Country": "Thailand",
+                "Year": 2007
+            },
+            {
+                "Degree": "B.Sc",
+                "Field": "Physics",
+                "Institution": "RUPP",
+                "Country": "Cambodia",
+                "Year": 2001
+            }
+        ]
+    },
+    "Q42": {
+        "question": "What is the highest degree of Ms. Sok Pagna?",
+        "answer": "MA in Public Economics from the National Graduate Institute for Policy Studies, Japan"
+    },
+    "Q43": {
+        "question": "What is the URL for the Course Description page of the Department of Economic Development (DED) at RUPP?",
+        "answer": "https://rupp.edu.kh/fds/ded/?page=Course Description"
+    },
+  
+
+    "Q46": {
+        "question": "How many courses are described in the Course Description section of the DED?",
+        "answer": "3 courses"
+    },
+    "Q47": {
+        "question": "What is the description of the course 'Social Problem I: Environment and Agriculture' (FDS201)?",
+        "answer": "Our contemporary world has been experiencing unprecedented economic and technological developments. However, its consequential effects on human beings are considerable and cannot be taken for granted. The courses on social problems are designed to examine some of the most relevant effects of such development from different perspectives. In this course, the topics include the problem of environment and agriculture that affects the lives of the people. The course focuses on causes, effects and solutions to the practical issues identified in the community by the learners. The topics include but not limited to water pollution, air pollution, rain forest destruction, global warming, irrigation and unsafe use of chemical means for production."
+    },
+    "Q48": {
+        "question": "What year and semester is 'Social Problem I: Environment and Agriculture' (FDS201) offered in?",
+        "answer": "Year 2, Semester I"
+    },
+    "Q49": {
+        "question": "What are the learning outcomes of 'Applied Statistics I' (FDS202)?",
+        "answer": "By the end of the course, students should be able to use tables to organize and summarize data, use graphics to present statistical information, and conduct basic empirical investigation on certain issues in the development studies."
+    },
+    "Q50": {
+        "question": "What statistical topics are covered in 'Applied Statistics I' (FDS202)?",
+        "answer": "Normal and binomial distributions, sampling distributions, inference from small and large samples, confidence intervals, hypothesis testing, and linear regression models"
+    },
+    "Q51": {
+        "question": "What is the course code for 'Thesis' in the DED program?",
+        "answer": "DED411"
+    },
+    "Q52": {
+        "question": "Who is allowed to write a thesis in the DED program (DED411)?",
+        "answer": "Outstanding students"
+    },
+    "Q53": {
+        "question": "What are the requirements for completing the 'Thesis' course (DED411)?",
+        "answer": "Students are required to consult their academic supervisor about the topical theme of their thesis at the inception of Semester III. This consultation process takes place throughout the rest of the program. The supervisor approves students’ thesis topic and outline. Students are required to attend bi-weekly consultation with their supervisor to discuss progress of their thesis."
+    },
+    "Q54": {
+        "question": "What is the URL for the Outreach Practicum page of the Department of Economic Development (DED) at RUPP?",
+        "answer": "https://rupp.edu.kh/fds/ded/?page=Outreach Practicum"
+    },
+    "Q55": {
+        "question": "What is the title of the Outreach Practicum page for the DED?",
+        "answer": "Outreach Practicum"
+    },
+  
+ 
+    "Q58": {
+        "question": "What is the URL for the Research page of the Department of Economic Development (DED) at RUPP?",
+        "answer": "https://rupp.edu.kh/fds/ded/?page=Research"
+    },
+    "Q2": {
+    "question": "What are the career paths or job prospects for graduates of the Bachelor of Economic Development program under the Department of Economic Development, Faculty of Development Studies at RUPP?",
+    "answer": [
+      "Economic Development graduates can pursue a variety of professional careers in both the public and private sectors, including:",
+      "- Policy analyst in government or development agencies",
+      "- Economic researcher in think tanks or international organizations",
+      "- Program or project officer for NGOs and INGOs",
+      "- Monitoring and evaluation (M&E) specialist",
+      "- Financial analyst or planner in development finance institutions",
+      "- Economist or assistant economist in ministries such as the Ministry of Economy and Finance or Ministry of Planning",
+      "- Data analyst or statistician for development projects",
+      "- Consultant in economic development and public policy",
+      "- Entrepreneur in social or economic development-related enterprises",
+      "- Academic or lecturer (with further study)"
+    ]
+  }
+   
+}

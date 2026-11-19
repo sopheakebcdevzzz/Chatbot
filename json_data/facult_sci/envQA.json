@@ -1,0 +1,346 @@
+{
+    "Q1": {
+       "question": "what faculty and department offer the degrees in environmental science?",
+       "answer": "The degrees are offered by the Faculty of Science, specifically the Department of Environmental Science."
+   },
+   "Q2": {
+       "question": "what degrees are offered by the Department of Environmental Science?",
+       "answer": [
+           "Bachelor of Science in Environmental Science (PUES)",
+           "Bachelor of Science in Environmental Science (NRM)"
+       ]
+   },
+   "Q3": {
+       "question": "what is the overview of the Department of Environmental Science?",
+       "answer": "The Department of Environmental Science offers two undergraduate degrees. Students complete a Foundation Year before specializing. The programs provide both theoretical knowledge and practical skills, focusing on environmental issues, sustainability, and management."
+   },
+   "Q4": {
+       "question": "what skills do students acquire upon completion of their studies in environmental science?",
+       "answer": {
+           "environmental_science": [
+               "Understand the structure and functions of ecosystems",
+               "Analyze environmental policies and regulations",
+               "Conduct environmental impact assessments",
+               "Apply principles of environmental chemistry and economics"
+           ],
+           "research_and_development": [
+               "Design and execute independent research projects",
+               "Utilize advanced analytical tools for environmental monitoring",
+               "Develop skills in system dynamics modeling"
+           ],
+           "sustainability": [
+               "Implement strategies for sustainable resource management",
+               "Evaluate the impacts of climate change on ecosystems",
+               "Develop preventive measures for environmental protection"
+           ]
+       }
+   },
+   "Q5": {
+       "question": "what career opportunities are available for graduates?",
+       "answer": [
+           "Environmental Consultants",
+           "Researchers and Academics",
+           "Environmental Policy Analysts",
+           "Conservation Scientists",
+           "Sustainability Coordinators"
+       ]
+   },
+   "Q6": {
+       "question": "what is the history and background of the Department of Environmental Science?",
+       "answer": [
+           "established_year: 2003",
+           "history: The Department of Environmental Science was established to address the growing environmental challenges in Cambodia. It has since evolved to include comprehensive programs focusing on environmental management and sustainability.",
+           "government_initiative_name: International Science Programme (ISP)",
+           "government_initiative_objective: Promote research in basic sciences in the least developed countries.",
+           "impact_nationa: Strengthened environmental education and research in Cambodia.",
+           "impact_international: Established partnerships with universities and organizations globally."
+       ]
+   },
+   
+   "Q8": {
+       "question": "what assessment methods are used in the department?",
+       "answer": [
+           "Examinations",
+           "Assignments",
+           "Laboratory reports",
+           "Attendance"
+       ]
+   },
+   "q9_21": {
+       "question": "what courses are included in year 1, semester 1 of the bachelor of science in environmental science program?",
+       "answer": [
+           "English Language I (credits 2)",
+           "general Chemistry (credits 3)",
+           "General Psychology (credits 3)",
+           "General Mathematics (credits 3)",
+           "General Physics",
+           "Biology Lab",
+           "Khmer Culture and Civilization"
+       ]
+   },
+   "q8_11": {
+       "question": "what courses are included in year 1, semester 2 of the bachelor of science in environmental science  program?",
+       "answer": [
+           "English Language II (credits 2)",
+           "General Biology",
+           "Environmental Economics (credits 3)",
+           "Environmental Chemistry I (credits 3)",
+           "Environmental Impact AssessmentEnvironment and Sustainable Development (credits 3)",
+           "Statistics I and SPSS Applications (credits 3)",
+           "Urban Infrastructure and Services",
+           "Urban Environment"
+
+       ]
+   },
+   "q8_12": {
+       "question": "what courses are included in year 2, semester 1 of the bachelor of science in environmental science (PUES:Pollution and Urban Environmental Studies stream) program?",
+       "answer": [
+           "English Language III (credits 2)",
+           "Introduction to the Environment (credits 3)",
+           "Environmental Chemistry I (credits 3)",
+           "Economics and Market Economy (credits 3)",
+           "Statistics I (credits 3)",
+           "Ecosystems: Structures and Functions (credits 3)",
+           "Urban Geography (credits 3)"
+       ]
+   },
+   "q9_22": {
+       "question": "what courses are included in year 2, semester 2 of the bachelor of science in environmental science (PUES:Pollution and Urban Environmental Studies stream) program?",
+       "answer": [
+           "English Language IV (credits 2)",
+           "Environmental Economics (credits 3)",
+           "Environmental Chemistry II (credits 3)",
+           "Environmental Impact AssessmentEnvironment and Sustainable Development (credits 3)",
+           "Statistics II and SPSS Applications (credits 3)",
+           "Urban Infrastructure and Services",
+           "Urban Environment"
+
+       ]
+   },
+     "q9_31": {
+       "question": "what courses are included in year 3, semester 1 of the bachelor of science in environmental science (PUES:Pollution and Urban Environmental Studies stream) program?",
+       "answer": [
+           "English Language V (credits 2)",
+           "Fundamentals of GIS (credits 3)",
+           "Environmental Ethics (credits 3)",
+           "Environmental Policy and Regulation",
+           "Fundamentals of Air Pollution",
+           "Solid Waste Management (credits 3)",
+           "Environmental Quality Management"
+       ]
+   },
+   "q9_32": {
+       "question": "what courses are included in year 3, semester 2 of the bachelor of science in environmental science (PUES:Pollution and Urban Environmental Studies stream) program?",
+       "answer": [
+           "English Language VI",
+           "Research Methodology",
+           "System Dynamics Modeling",
+           "Environmental Impact Assessment",
+           "Environmental Pollution & Public Health",
+           "Energy and Environment",
+           "Wastewater Pollution Controls",
+           "Water Quality Management",
+           "Vacation Internship Program"
+       ]
+   },
+   "q9_3": {
+       "question": "what courses are included in year 4, semester 1 of the bachelor of science in environmental science (PUES:Pollution and Urban Environmental Studies stream) program?",
+       "answer": [
+           "Problem Based Learning",
+           "Gender, Development and Environment",
+           "Project Management, Planning and Implementation with Environmental Considerations",
+           "Thesis/ Research Proposal Development",
+           "Waste Economy",
+           "Introduction to Cleaner Production"
+       ]
+   },
+   "q9_4": {
+       "question": "what courses are included in year 4, semester 2 of the bachelor of science in environmental science (PUES:Pollution and Urban Environmental Studies stream) program?",
+       "answer": [
+           "Population, Environment and Development",
+           "Water Resource Systems and Management",
+           "Group Research",
+           "or",
+           "Thesis (Outstanding Students) "
+       ]
+   },
+   "q9_211": {
+       "question": "what courses are included in year 2, semester 1 of the bachelor of science in environmental science (NRM: Natural Resources Management stream) program?",
+       "answer": [
+           "English Language III (credits 2)",
+           "Introduction to the Environment (credits 3)",
+           "Environmental Chemistry I (credits 3)",
+           "Economics and Market Economy (credits 3)",
+           "Statistics I (credits 3)",
+           "Ecosystems: Structures and Functions (credits 3)",
+           "Biogeography (credits 3)"
+       ]
+   },
+   "q9_222": {
+       "question": "what courses are included in year 2, semester 2 of the bachelor of science in environmental science (NRM: Natural Resources Management stream) program?",
+       "answer": [
+           "English Language IV (credits 2)",
+           "Environmental Economics (credits 3)",
+           "Environmental Chemistry II (credits 3)",
+           "Environmental Impact AssessmentEnvironment and Sustainable Development (credits 3)",
+           "Statistics II and SPSS Applications (credits 3)",
+           "Marine Ecology",
+           "Agricultural Environment"
+
+       ]
+   },
+     "q9_311": {
+       "question": "what courses are included in year 3, semester 1 of the bachelor of science in environmental science (NRM: Natural Resources Management stream) program?",
+       "answer": [
+           "English Language V (credits 2)",
+           "Fundamentals of GIS (credits 3)",
+           "Environmental Ethics (credits 3)",
+           "Environmental Policy and Regulation",
+           "Aquatic Resource Management",
+           "Sustainable Land Managemen (credits 3)",
+           "NRM Global Issues and Challenges"
+       ]
+   },
+   "q9_322": {
+       "question": "what courses are included in year 3, semester 2 of the bachelor of science in environmental science (NRM: Natural Resources Management stream) program?",
+       "answer": [
+           "English Language VI",
+           "Research Methodology",
+           "System Dynamics: An Introduction to Models of Complex Systems",
+           "Environmental Impact Assessment",
+           "Marine Resource Management",
+           "Concepts of Sustainable Forest Management",
+           "Biodiversity Conservation",
+           "Water Quality Management",
+           "Special Study (Summer Internship Program)"
+       ]
+   },
+   "q9_333": {
+       "question": "what courses are included in year 4, semester 1 of the bachelor of science in environmental science (NRM: Natural Resources Management stream) program?",
+       "answer": [
+           "Problem Based Learning",
+           "Gender, Development and Environment",
+           "Project Management, Planning and Implementation with Environmental Considerations",
+           "Thesis/ Research Proposal Development",
+           "Integrated Natural Resources Management & Planning",
+           "Protected Area Management"
+       ]
+   },
+   "q9_411": {
+       "question": "what courses are included in year 4, semester 2 of the bachelor of science in environmental science (NRM: Natural Resources Management stream) program?",
+       "answer": [
+           "Population, Environment and Development",
+           "Water Resource Systems and Management",
+           "Group Research",
+           "or",
+           "Thesis (Outstanding Students) "
+       ]
+   },
+   "q10": {
+       "question": "what is the total number of credits required for the bachelor of science in environmental science?",
+       "answer": "The total number of credits required for the Bachelor of Science in Environmental Science is 153 for PUES and 151 for NRM."
+   },
+     "q21": {
+         "question": "what is the course description for environmental ethics?",
+         "answer": "Environmental Ethics instills students with a deep respect for the role of ethics in environmental issues and their resolutions. The course covers both Western and Buddhist conceptions of environmental ethics, which are influential in Cambodia. Students discuss responsibilities to future generations, the natural world, and animals, and explore non-anthropocentric and holistic systems of environmental ethics."
+     },
+     "q22": {
+         "question": "what is the course description for environmental policy and regulation?",
+         "answer": "This course introduces students to environmental policies and regulations, focusing on tailoring policy programs to socio-economic and environmental conditions. Students explore different types of environmental management, policy characteristics, instruments, laws, and regulations, with a specific focus on Cambodian environmental policy and law. International laws and conventions are also briefly discussed."
+     },
+     "q23": {
+         "question": "what is the course description for research methodology?",
+         "answer": "Research Methodology teaches students scientific research methods and proposal writing skills. Students learn to develop research questions, literature reviews, conceptual frameworks, and understand various research designs. They are guided through structuring research proposals, collecting data, sampling, calculating sample size, and analyzing data."
+     },
+     "q24": {
+         "question": "what is the course description for system dynamics: an introduction to models of complex systems?",
+         "answer": "This course focuses on understanding the complex interrelations between environment and natural resource management systems. It introduces system dynamics (SD) as a set of conceptual tools to understand and model complex systems. Students gain skills in developing technical computer-based models to address social and environmental problems at various levels."
+     },
+     "q25": {
+         "question": "what is the course description for environmental impact assessment?",
+         "answer": "This course introduces students to the fundamental concepts of Environmental Impact Assessments (EIA), the EIA process, and stakeholder roles. Students learn practical assessment methodologies, monitoring standards, and are guided through researching, preparing, and presenting an EIA."
+     },
+     "q26": {
+         "question": "what is the course description for vacation internship program?",
+         "answer": "The Vacation Internship Program provides students with practical working experience and networking opportunities. Students are placed with Ministries or NGOs based on their interests and make a presentation outlining their work and lessons learned during the placement."
+     },
+     "q27": {
+         "question": "what is the course description for problem based learning?",
+         "answer": "Problem Based Learning (PBL) introduces students to this student-centered teaching method. Students learn to formulate problems, translate social or environmental issues into knowledge problems, and build teamwork skills through group work and feedback."
+     },
+     "q28": {
+         "question": "what is the course description for fundamentals of air pollution?",
+         "answer": "This course provides students with fundamental knowledge of air pollution and technological interventions. Students learn about air pollution on global and regional scales, types and sources of pollutants, and air quality management systems, including laws and effective management tools."
+     },
+     "q29": {
+         "question": "what is the course description for solid waste management?",
+         "answer": "Solid Waste Management addresses the increasing threat of solid waste to human health and environmental quality. Students learn detailed knowledge of managing solid waste safely, including waste characteristics, collection, transportation, disposal, and related laws and regulations."
+     },
+      "q30": {
+   "question": "What is the admission process for the Environmental Science Department?",
+   "answer": [
+    "Admission authority: Ministry of Education, Youth and Sport",
+    "Admission degree options: Bachelor of Science in Environmental Science (PUES), Bachelor of Science in Environmental Science (NRM)",
+    "Admission required subjects: Biology, Chemistry",
+    "Admission basis: High School Certificate results",
+    "Admission selection process: Approximately 40 students are chosen each year based on their national Grade 12 exam results."
+   ]
+
+   },
+   "q31": {
+       "question": "What is the Subterranean Arsenic Removal (SAR) Technology?",
+       "answer": "The Subterranean Arsenic Removal (SAR) Technology was developed by a consortium of European and Indian scientists led by Dr. Bhaskar Sengupta from Queen's University Belfast, UK. It was first demonstrated near Kolkata during 2005-06 and later replicated successfully in arsenic-affected areas in West Bengal through the World Bank Development Marketplace 2006 program."
+   },
+   "q32": {
+       "question": "What are the limitations of the SAR Technology?",
+       "answer": "The SAR Technology requires groundwater to contain a high concentration of iron (As:Fe = 1:10 ratio). The spray system must work properly and efficiently. Small hand-pumps cannot be used; submersible pumps powered by electricity are necessary. Additionally, villagers may need time to adapt to the taste of arsenic- and iron-free water, and the absence of iron can cause loose motions initially."
+   },
+   "q33": {
+       "question": "What is the goal of the project related to climate-informed decision-making?",
+       "answer": "The overall goal of the project is to facilitate the government's commitment to providing full rural water supply and sanitation coverage by 2025 by introducing climate-informed decision-making and planning, thus minimizing climate risks and vulnerabilities on infrastructure."
+   },
+   "q34": {
+       "question": "What are the primary objectives of the climate adaptation project?",
+       "answer": [
+           "To enable provincial-level officials to develop sound climate-informed planning for rural water supply and sanitation infrastructure.",
+           "To improve understanding among provincial government officials about climate variability and its impacts on water and health sectors.",
+           "To involve departments such as Health, Women Affairs, and Social Affairs in understanding climate threats and health co-benefits."
+       ]
+   },
+   "q35": {
+       "question": "What activities were conducted during the arsenic removal project?",
+       "answer": [
+           "Initial Site Assessment (Nov-Dec 2010)",
+           "Field Visit to Arsenic Affected Areas (11 February 2011)",
+           "Technical Project Meeting (06-11 June 2011)",
+           "Training on Arsenic Removal Technology (11 July 2011)",
+           "Arsenic Treatment Plant Construction (August 2011)"
+       ]
+   },
+   "q36": {
+       "question": "What are the benefits of using SAR Technology in rural communities?",
+       "answer": [
+           "Reduces arsenic levels in drinking water to less than 10 µg/L (WHO guideline value).",
+           "Prevents soil pollution by reducing the spread of arsenic from untreated groundwater.",
+           "Supports subsistence agriculture by producing arsenic-free crops, fruits, and vegetables.",
+           "Boosts cash crop production and income for marginal farmers."
+       ]
+   },
+   "q37": {
+       "question": "What is the origin of arsenic contamination in groundwater?",
+       "answer": "Arsenic contamination in groundwater is caused by biochemical activity of soil bacteria that use arsenic-bearing minerals as a source of oxygen. Intensive agriculture with high fertilizer use accelerates this bacterial action, leading to the dissolution of arsenic into groundwater."
+   },
+   "q38": {
+       "question": "What is the role of women in environmental management?",
+       "answer": "Women play a crucial role in environmental management due to their involvement in subsistence agriculture, domestic chores, and hired work, all of which directly impact the environment. Women also tend to bear the brunt of environmental degradation, making it essential for them to participate in environmental decision-making and management."
+   },
+   "q39": {
+       "question": "What are the challenges posed by air pollution in Cambodia?",
+       "answer": "Public understanding of the causes and effects of air pollution is still limited in Cambodian society, despite increasing energy consumption, transport, and agricultural production leading to higher emissions. Air pollution poses significant health risks and environmental degradation."
+   },
+   "q40": {
+       "question": "What is the importance of solid waste management in developing countries like Cambodia?",
+       "answer": "Solid waste management is critical in developing countries like Cambodia due to the increasing amount and complexity of waste threatening human health and environmental quality. Proper management includes understanding waste characteristics, sources, collection, transportation, disposal methods, and related laws and regulations."
+   }
+
+ }

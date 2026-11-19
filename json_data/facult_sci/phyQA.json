@@ -1,0 +1,109 @@
+{
+    "Q1": {
+      "question": "what degrees are offered by the department of physics?",
+      "answer": [
+        "Bachelor of Science in Physics",
+        "Master of Science in Physics"
+      ]
+    },
+    "Q2": {
+      "question": "what is the overview of the department of physics?",
+      "answer": "The Department of Physics at the Royal University of Phnom Penh offers Bachelor and Master of Science degrees in Physics, providing theoretical knowledge and practical skills in Physics. Graduates can pursue careers as high school teachers, lecturers, and researchers."
+    },
+    "Q3": {
+      "question": "what skills do students acquire upon completion of their studies in physics?",
+      "answer": "Students gain theoretical knowledge and practical skills related to Physics, including laboratory work, research, and the ability to apply Physics concepts to daily life."
+    },
+    "Q4": {
+      "question": "what career opportunities or job prospects are available for graduates with a B.Sc. in physics?",
+      "answer": "Graduates can continue their studies at the National Institute of Education (NIE) to become high school teachers or pursue academic careers as lecturers and researchers in pure or applied Physics."
+    },
+    "Q5": {
+      "question": "what is the admission process for the bachelor of science in physics program?",
+      "answer": "Approximately 45 students are selected through the national Grade 12 exam (scholarship class), and around 200 students are chosen through an internal examination (private class). Admission is administered by the Ministry of Education, Youth and Sport, based on results in Physics and Mathematics."
+    },
+    "Q6": {
+      "question": "what is the admission process for the master of science in physics program?",
+      "answer": "Approximately 20 students are selected through an internal examination administered by the Ministry of Education, Youth and Sport."
+    },
+    "Q7": {
+      "question": "what assessment methods are used in the physics program?",
+      "answer": "Students are assessed through class attendance and participation, assignments, laboratory work, and formal end-of-semester examinations. The top 10% of students in their final year can complete an original thesis instead of sitting for an examination."
+    },
+    "Q8": {
+      "question": "what faculty and department offer the degrees in physics?",
+      "answer": "The degrees are offered by the Faculty of Science, specifically the Department of Physics."
+    },
+    "Q9": {
+      "question": "what is the total number of credits required for the bachelor of science in physics program?",
+      "answer": "The document doesn't explicitly state the total credits, but it details the credits per semester and year, allowing for calculation."
+    },
+    "Q10_11": {
+      "question": "what courses are included in year 1(foundation year), semester 1 of the bachelor of science in physics program? or subjects for first year, semester one of the bachelor of science in physics program?",
+      "answer": "Year 1, Semester 1 includes: English Language I, General Physics, Physics Lab, Mechanics I, General Chemistry, General Psycology, General Mathematics Khmer Civilization and Culture"
+    },
+    "Q10_12": {
+      "question": "what courses are included in year 1(foundation year), semester 2 of the bachelor of science in physics program? or subjects for first year, semester two of the bachelor of science in physics program?",
+      "answer": "Year 1, Semester 2 includes: English Language II, Electricity and Magnetic, Mechanics II,Physics Lab, Computer Lab, Demography, General Biology II, Introduction into Philosophy, Statistic,"
+    },
+    "Q10": {
+      "question": "what courses are included in year 2, semester 1 of the bachelor of science in physics program? or subjects for second year, semester one of the bachelor of science in physics program?",
+      "answer": "Year 2, Semester 1 includes: English Language III, Mathematics for Physics I (SPH201), Electrodynamics I (SPH202), Geometrical Optics I (SPH203), Thermodynamics I (SPH204), Modern Physics I (SPH205), Theoretical Mechanics I (SPH206), Electricity Circuit Analysis I (SPH207), and Physics Lab. II-I (SPH208)."
+    },
+    "Q11": {
+      "question": "what courses are included in year 2, semester 2 of the bachelor of science in physics program? or subjects for second year, semester two of the bachelor of science in physics program?",
+      "answer": "Year 2, Semester 2 includes: English Language IV, Mathematics for Physics II (SPH209), Electrodynamics II (SPH210), Geometrical Optics II (SPH211), Thermodynamics II (SPH212), Modern Physics II (SPH213), Theoretical Mechanics II (SPH214), Electricity Circuit Analysis II (SPH215), and Physics Lab. II-II (SPH216)."
+    },
+    "Q12": {
+      "question": "what courses are included in year 3, semester 1 of the bachelor of science in physics program? or subjects for third year, semester one of the bachelor of science in physics program?",
+      "answer": "Year 3, Semester 1 includes: English Language V, Oscillation and Wave I (SPH301), Advanced Mathematics for Physics I (SPH302), Fluid Mechanics I (SPH303), Statistical Physics I (SPH304), Quantum Mechanics I (SPH305), Atomics and Molecular Physics I (SPH306), Renewable Energy and Electricity Generation (SPH307), Electronic Devices I (SPH308), and Physics Lab III-I (SPH309)."
+    },
+    "Q13": {
+      "question": "what courses are included in year 3, semester 2 of the bachelor of science in physics program? or subjects for third year, semester two of the bachelor of science in physics program?",
+      "answer": "Year 3, Semester 2 includes: English Language VI, Oscillation and Wave II (SPH310), Advanced Mathematics for Physics II (SPH311), Fluid Mechanics II (SPH312), Statistical Physics II (SPH313), Quantum Mechanics II (SPH314), Atomics and Molecular Physics II (SPH315), Renewable Energy Systems (SPH316), Electronic Devices II (SPH317), and Physics Lab III-II (SPH318)."
+    },
+    "Q14": {
+      "question": "what courses are included in year 4, semester 1 of the bachelor of science in physics program? or subjects for final year, semester one of the bachelor of science in physics program?",
+      "answer": "Year 4, Semester 1 includes: Astrophysics I (SPH401), Communication System I (SPH402), Solid State Physics I (SPH403), Nuclear Physics (SPH404), Photonic and laser Physics I (SPH405), Advanced Electronics and Designs I (SPH406), and Physics Lab. IV-I (SPH407)."
+    },
+    "Q15": {
+      "question": "what courses are included in Year 4, Semester 2 of the bachelor of science in physics program? or subjects for final year, semester two of the bachelor of science in physics program?",
+      "answer": "Year 4, Semester 2 includes: Astrophysics II (SPH408), Communication System II (SPH409), Solid State Physics II (SPH410), Particle Physics (SPH411), Photonic and laser Physics II (SPH412), Advanced Electronics and Designs II (SPH413), Renewable Energy Projects and Electrical Distribution (SPH414), Physics Lab. IV-II (SPH415), or Thesis (SPH416)."
+    },
+    "Q16": {
+      "question": "what is english language III-VI?",
+      "answer": "These courses focus on developing English language proficiency for students to access textbooks and research materials, which are predominantly in English or French."
+    },
+    "Q17": {
+      "question": "what is mathematics for physics I and II?",
+      "answer": "These courses cover mathematical groundwork required for the study and application of Physics, including topics like wave equations, coordinate systems, differential operators, Fourier series, and Tensor fields."
+    },
+    "Q18": {
+      "question": "what is electrodynamics I and II?",
+      "answer": "These courses build upon prior knowledge in electricity and magnetism, covering topics like magnetic fields, Lorentz force law, Ampere’s law, and the relationships between E, B, D, H."
+    },
+    "Q19": {
+      "question": "what is geometrical optics I and II?",
+      "answer": "These courses introduce optical science with elementary applications, covering topics like ray tracing, reflection, refraction, mirrors, lenses, interference, and diffraction."
+    },
+    "Q20": {
+      "question": "what is thermodynamics I and II?",
+      "answer": "These courses introduce thermal systems and principles of heat exchange, covering topics like temperature, ideal gases, thermodynamic systems, heat exchange, and the Laws of Thermodynamics."
+    },
+    "Q21": {
+      "question": "what mathematical software is available in the department's laboratory?",
+      "answer": "The text does not specify particular software, but laboratory work is emphasized throughout the program."
+    },
+    "Q22": {
+      "question": "what resources are available for physics students?",
+      "answer": "Students have access to an excellent collection of Physics reference texts in English and Khmer, and a database of online journals in the Hun Sen Library."
+    },
+    "Q23": {
+      "question": "where can students find advanced physics textbooks?",
+      "answer": "Students can find advanced Physics textbooks in the Hun Sen Library located on campus."
+    },
+    "Q24": {
+      "question": "what is the focus of the 'modern physics' courses?",
+      "answer": "These courses present fundamental concepts of modern physics, including special relativity, quantum theories, particle nature of radiation, and wave nature of particles."
+    }
+  }

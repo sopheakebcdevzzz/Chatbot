@@ -1,0 +1,106 @@
+{
+  "Q1": {
+    "question": "Why was the Master of Science in Chemistry program established at RUPP?",
+    "answer": "The program was established to address Cambodia’s shortage of chemists with analytical and research skills, support national development, and meet the growing need for scientists and technicians in higher education, ministries, and industry. RUPP, being the only university in Cambodia offering education in basic sciences like chemistry, is the logical institution to host this program."
+  },
+  "Q2": {
+    "question": "How did the Master of Science in Chemistry program at RUPP come into existence?",
+    "answer": "The program was initiated in 2004 when AMANEK, an association of Cambodian chemists and researchers in France, proposed a postgraduate course in analytical chemistry to meet Cambodia’s development needs. With their voluntary expertise and approval from the Ministry of Education Youth and Sport (Prakas No.1956), RUPP opened the Masters course. The first cohort graduated in 2011."
+  },
+  "Q3": {
+    "question": "What is the vision of the Master of Science in Chemistry program at RUPP?",
+    "answer": "The vision is for the Master of Science in Chemistry at RUPP to become the leading postgraduate program in Chemistry in Cambodia, producing skilled human resources for teaching and research in chemistry."
+  },
+  "Q4": {
+    "question": "What are the admission requirements for the Master of Science in Chemistry program?",
+    "answer": "Prospective students must have a recognized bachelor's degree in chemistry or a relevant field, pass the pre-master courses entrance examinations in Chemistry and English, and submit a completed application form along with a CV."
+  },
+  "Q5": {
+    "question": "What are the specific admission and application requirements for the Master of Science in Chemistry program?",
+    "answer": "Applicants must hold a certified Bachelor’s degree in Physics or a relevant field from a recognized university, pass an entrance examination organized by RUPP testing Chemistry (120 minutes) and English (60 minutes), have an intermediate or higher level of English proficiency, and submit a CV and cover letter. The application requires a completed form, certified copy of the Bachelor’s degree, recent photos (three 4x6 cm and two 3x4 cm), and a non-refundable application and examination fee of US$15."
+  },
+  "Q6": {
+    "question": "How are students assessed in the Master of Science in Chemistry program?",
+    "answer": "Students are assessed through examinations, assignments, laboratory reports, and attendance. They must pass all subjects and complete a research project report to be awarded the M.Sc. degree. Additionally, students must comply with RUPP's policies on examinations."
+  },
+   "Q7": {
+    "question": "Who are some of the academic staff involved in the Master of Science in Chemistry program at RUPP?",
+    "answer": "The academic staff includes Dr. Neth Barom (Royal Academy of Cambodia), Dr. Somreth Soth (CNRS, Dijon, France), Dr. Top Siden (CNRS, France), Dr. Chhor Y Sohay (University Paris 13, France), Dr. Ou Khan (Lab. Fournier, Daix, France), Mr. Ing Hok (UTAC, France), Dr. Khim Leang (RUPP), Dr. Heng Meng (NIE), Dr. Tieng Sitheng (RUPP), and several others from RUPP such as Mr. Chey Thavy, Mr. Meng Sovuthy, Mr. Kuch Hout, Mr. Heng Savoeun, Ms. Seng Samphors, Mr. Cheng Khley, and Ms. Long Solida."
+  },
+  "Q8": {
+    "question": "What does the curriculum for the Master of Science in Chemistry program at RUPP consist of?",
+    "answer": "The curriculum includes a pre-masters preparation course of 80 hours over 8 weeks covering English for Science, Organic Chemistry, Inorganic Chemistry, and Analytical Chemistry. The program requires a minimum of 54 credits. Year one consists of two semesters (14 credits each) with courses such as Quantum Mechanics, Advanced Inorganic Chemistry, Advanced Organic Chemistry, Separation Techniques, Molecular Structure, Advanced Biochemistry, Modern Instrumental Analysis, Synthetic Reactions, and Organometallic Chemistry. Year two also has two semesters (14 credits each) including Applied Analytical Chemistry, Chemistry of Macromolecules, Protein Structure and Mechanisms, Advanced Physical Organic Chemistry, Natural Products, Bio-molecular Science, Seminar Series, Research Project and Report, a Comprehensive Exam, and a Master's Thesis."
+  },
+  "Q9": {
+    "question": "What topics are covered in the Quantum Mechanics course (MCH511)?",
+    "answer": "The course covers foundations of quantum mechanics including linear motion and harmonic oscillator, angular momentum, group theory, approximation techniques, molecular structure, electronic structure calculations, molecular rotations and vibrations, electronic transitions, and electric and magnetic properties of molecules. Prerequisites are Calculus and General Physics."
+  },
+  "Q10": {
+    "question": "What does the Advanced Inorganic Chemistry course (MCH512) focus on?",
+    "answer": "It focuses on principles of bonding, structure, reaction mechanisms, and modern synthetic methods in inorganic chemistry. Topics include chemistry of representative and transition elements, ligand field theory, molecular orbital theory, catalysis, bioinorganic, and bio-organometallic chemistry."
+  },
+  "Q11": {
+    "question": "What are the main subjects of the Advanced Organic Chemistry course (MCH513)?",
+    "answer": "This course covers organic structure and mechanisms including nucleophilic substitution, addition and elimination reactions, carbanions, carbonyl chemistry, aromatic substitution, pericyclic reactions, free radical substitutions, photochemistry, stereochemistry, and conformation."
+  },
+  "Q12": {
+    "question": "What is taught in the Separation Techniques course (MCH514)?",
+    "answer": "It provides an overview of essential methods in organic synthesis such as distillation, crystallisation, liquid-liquid and liquid-solid extraction, and chromatographic techniques including GC, HPLC, SFC, SMB, ion exchange, and gel filtration."
+  },
+  "Q13": {
+    "question": "What topics are included in the Molecular Structure course (MCH515)?",
+    "answer": "The course reviews chemical bonding and structure, introduces qualitative molecular orbital theory (QMOT), group orbitals, bonding schemes from orbital mixing, and correlates structure with reactivity covering both stable structures and reactive intermediates. Prerequisite: MCH514."
+  },
+  "Q14": {
+    "question": "What does the Advanced Biochemistry course (MCH521) cover?",
+    "answer": "It covers proteins, enzyme mechanisms, nucleic acid structure and function, catabolic and anabolic metabolism, and bioinformation processes."
+  },
+  "Q15": {
+    "question": "What is the focus of Modern Instrumental Analysis I (MCH522)?",
+    "answer": "This course emphasizes spectroscopic methods used in chemical, food, pharmaceutical, and environmental analysis. It covers atomic spectroscopy, molecular spectroscopy (IR, Raman, UV-Visible), NMR, and mass spectrometry, focusing on both qualitative and quantitative analysis."
+  },
+  "Q16": {
+    "question": "What topics are addressed in Modern Synthetic Reactions (MCH523)?",
+    "answer": "The course covers strategies and methods in synthetic chemistry including framework construction, stereochemistry control, retrosynthesis, use of molecular modeling, organometallics for selective transformations, and ring formation."
+  },
+  "Q17": {
+    "question": "What does the Organometallic Chemistry course (MCH524) include?",
+    "answer": "It provides an overview of organometallic chemistry, types of metal-carbon bonds, classifications of organometallic compounds, electronic structures, ligands, catalysis, and bioorganometallic chemistry."
+  },
+  "Q18": {
+    "question": "What is taught in Modern Instrumental Analysis II (MCH525)?",
+    "answer": "It offers deeper understanding of modern chemical techniques including separation and purification (centrifugation, chromatography), detection methods (gel electrophoresis, scintillation counting), spectroscopic techniques (NMR, redox, crystallography), and introduces statistical methods for biochemical data."
+  },
+  "Q19": {
+    "question": "What topics are covered in Applied Analytical Chemistry (MCH631)?",
+    "answer": "This course covers analytical chemistry applications in food, drugs, and environmental chemistry with examples of compounds analyzed, methods used, and apparatus selection."
+  },
+  "Q20": {
+    "question": "What does the Chemistry of Macromolecules course (MCH632) focus on?",
+    "answer": "It focuses on physical chemistry and characterization of macromolecules, emphasizing biological macromolecules. Topics include thermodynamics, optical and transport properties of polymers, and physical characterization methods."
+  },
+  "Q21": {
+    "question": "What subjects are studied in Protein Structure and Mechanism (MCH633)?",
+    "answer": "It covers biochemistry of proteins including amino acids, protein structures, purification techniques, crystallization, enzymatic reactions, enzyme mechanisms, and introduction to bioinformatics for gene and protein sequence analysis."
+  },
+  "Q22": {
+    "question": "What does the Advanced Physical Organic course (MCH634) cover?",
+    "answer": "The course addresses molecular strain, stability, non-covalent forces, acid-base chemistry, energy surfaces, kinetics, thermodynamics, and catalysis."
+  },
+  "Q23": {
+    "question": "What is included in the Natural Products & Their Extraction course (MCH635)?",
+    "answer": "It provides theoretical background and experimental tools for studying natural products such as isoprenoids, alkaloids, phenylpropanoids, glucosinolates, phenolics, glycosides, and their biological functions."
+  },
+  "Q24": {
+    "question": "What are the objectives of the Biomolecular Sciences course (MCH641)?",
+    "answer": "This course aims to explain roles of biological molecules, cell components, molecular biology, genetic engineering, bacterial molecular biology, and principles of chemotherapy at molecular levels."
+  },
+  "Q25": {
+    "question": "What is the Seminar Series course (SC642) about?",
+    "answer": "The course provides opportunities to meet professionals from research and industry, particularly in food or pharmaceutical sectors, through seminars followed by reflective reports."
+  },
+  "Q26": {
+    "question": "What are the requirements for the Research Project and Report (MCH643)?",
+    "answer": "Students must conduct a supervised research project and write a report of approximately 30 pages."
+  }
+}

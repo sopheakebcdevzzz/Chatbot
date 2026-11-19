@@ -1,0 +1,359 @@
+{
+  "Q1": {
+    "question": "What is the purpose of the Master of Education (MEd) program at RUPP?",
+    "answer": "The MEd program is designed to support the government’s long-term educational goals, such as expanding skills training, improving educational quality and standards, and enhancing management and planning effectiveness in schools and educational institutions."
+  },
+  "Q2": {
+    "question": "Who is the Master of Education program specifically designed for?",
+    "answer": "It is designed for individuals who currently hold full-time employment in schools, non-profit organizations, government agencies, and private sector agencies related to education."
+  },
+  "Q3": {
+    "question": "When was the Master Program of Education at RUPP officially recognized?",
+    "answer": "The program was recognized by the Ministry of Education, Youth, and Sports under Brakas number 1190 on July 7, 2006."
+  },
+  "Q4": {
+    "question": "What is the vision of the Master of Education program at RUPP?",
+    "answer": "The vision is to be the leading institute in Cambodia committed to teaching and developing knowledge and skills for current and future educators and leaders, contributing to a theoretically informed and more equitable educational system nationally and regionally."
+  },
+  "Q5": {
+    "question": "What are the three main missions of the Master of Education program?",
+    "answer": "The missions are: 1) to provide high-quality teaching and learning to prepare educational leaders, 2) to engage in scholarly research addressing critical educational issues, and 3) to provide service to the education field through collaboration with agencies and institutions."
+  },
+  "Q6": {
+    "question": "What are the key objectives of the Master of Education program at RUPP?",
+    "answer": "The objectives include developing a relevant curriculum, providing high-quality instruction, supporting scholarly research on education issues, guiding students in research methodology, developing collaborations with educational agencies, and engaging regionally and internationally to improve education."
+  },
+  
+  "Q7": {
+    "question": "What is an academic term in the MEd degree?",
+    "answer": "An academic term is a formal study period of 15 weeks in the MEd degree."
+  },
+  "Q8": {
+    "question": "How is an academic year structured in the MEd program?",
+    "answer": "An academic year comprises three academic terms."
+  },
+  "Q9": {
+    "question": "Who is considered an MEd student?",
+    "answer": "An MEd student is someone who enrolls in the Master of Education degree."
+  },
+  "Q10": {
+    "question": "When does a student become an MEd candidate?",
+    "answer": "A student becomes an MEd candidate when they successfully defend their research proposal."
+  },
+  "Q11": {
+    "question": "What are contact hours in the MEd program?",
+    "answer": "Contact hours are the number of hours a student is involved in formal structured learning such as lectures, tutorials, workshops, and seminars."
+  },
+  "Q12": {
+    "question": "What does the degree 'Master of Education' refer to?",
+    "answer": "It refers to the named degree awarded upon successful completion of the Master of Education program."
+  },
+  "Q13": {
+    "question": "What does 'Master Program' refer to?",
+    "answer": "It refers to the resources involved in the degree, including faculty, materials, teaching components, research, consultancy, and service work."
+  },
+  "Q14": {
+    "question": "What does the term 'Major' mean in the MEd program?",
+    "answer": "A major describes a sequence of subjects with a specific focus, which will be included on the final degree, such as Education Studies, Higher Education Management and Development, or Lifelong Learning."
+  },
+  "Q15": {
+    "question": "What are non-contact hours in the MEd program?",
+    "answer": "Non-contact hours are hours a student is expected to study independently outside of class contact hours, typically three hours of personal study for each contact hour."
+  },
+  "Q16": {
+    "question": "What is a non-degree subject?",
+    "answer": "A non-degree subject is a single focused topic taught on a fee basis that is not part of the scheduled subjects for the MEd degree."
+  },
+  "Q17": {
+    "question": "What are outputs in the context of the MEd program?",
+    "answer": "Outputs are specific statements of learning that describe what a student will learn and are used to guide the content and assessment of a subject."
+  },
+  "Q18": {
+    "question": "What are pre-requisites in the MEd curriculum?",
+    "answer": "Pre-requisites are subjects that must be passed before enrolling in a sequential subject."
+  },
+  "Q19": {
+    "question": "What is a subject in the MEd program?",
+    "answer": "A subject is a single focused topic offered to students enrolled in the Master of Education degree."
+  },
+  "Q20": {
+    "question": "What ability will graduates have regarding educational theories and practices?",
+    "answer": "Graduates will be able to describe the development of educational theories and practices around the world."
+  },
+  "Q21": {
+    "question": "How will graduates demonstrate their understanding of educational development?",
+    "answer": "They will demonstrate conceptual and theoretical principles and practices as intervention alternatives for educational development."
+  },
+  "Q22": {
+    "question": "What skills will graduates have in analyzing education situations?",
+    "answer": "Graduates will be able to analyze education situations using conceptual and empirical evidence on inputs, processes, and outcomes."
+  },
+  "Q23": {
+    "question": "How will graduates apply concepts from different disciplines?",
+    "answer": "They will apply philosophical, sociological, and psychological concepts and theories of education to support arguments for educational development."
+  },
+  "Q24": {
+    "question": "What management skills will graduates gain?",
+    "answer": "Graduates will be able to plan, manage, and monitor educational institutions and education programs in different settings."
+  },
+  "Q25": {
+    "question": "How will graduates approach educational problems?",
+    "answer": "They will critically analyze educational problems and strategically propose policy options based on both theories and practices."
+  },
+  "Q26": {
+    "question": "What research capabilities will graduates possess?",
+    "answer": "Graduates will conduct educational research to monitor and improve practices at the classroom level and beyond."
+  },
+  "Q27": {
+    "question": "What personal qualities will graduates build?",
+    "answer": "Graduates will build character and moral performances to work professionally, creatively, and collaboratively."
+  },
+   "Q28": {
+    "question": "Who is the Dean of the Faculty of Education?",
+    "answer": "Mr. Sok Soth, Ph.D., is the Dean of the Faculty of Education."
+  },
+  "Q29": {
+    "question": "Who holds the position of Vice Dean at the Faculty of Education?",
+    "answer": "Ms. Tao Nary, PhD, and Mrs. Keng Chan Sopheak, PhD, are Vice Deans of the Faculty of Education."
+  },
+  "Q30": {
+    "question": "Who coordinates the Doctoral Program and Leadership Upgrading Program?",
+    "answer": "Mr. Mam Socheath, PhD, coordinates the Doctoral Program and Leadership Upgrading Program."
+  },
+  "Q31": {
+    "question": "Who is the Master of Education Program Coordinator?",
+    "answer": "Mr. Hor Youhan, MEd, is the Master of Education Program Coordinator."
+  },
+  "Q32": {
+    "question": "Who coordinates the Bachelor of Education Program and Teacher Upgrading Program?",
+    "answer": "Mr. Sot Visal, MEd, coordinates the Bachelor of Education Program and Teacher Upgrading Program."
+  },
+  "Q33": {
+    "question": "What is the total credit requirement for the Master of Education degree?",
+    "answer": "The total credit requirement is 48 credits."
+  },
+  "Q34": {
+    "question": "How are the 48 credits in the MEd program distributed?",
+    "answer": "They are distributed as 24 credits of Core subjects, 6 credits of Major, 6 credits of Seminar, and 12 credits of Thesis."
+  },
+  "Q35": {
+    "question": "How long does the full-time Master of Education program take to complete?",
+    "answer": "The full-time mode takes 6 terms, completed within 24 months."
+  },
+  "Q36": {
+    "question": "What is the maximum duration for part-time study in the MEd program?",
+    "answer": "The maximum duration for part-time study is 4 years."
+  },
+  "Q37": {
+    "question": "What are the majors available for the Master of Education degree?",
+    "answer": "Majors include Education Studies, Higher Education Management and Development, Lifelong Learning, and Curriculum and Instruction."
+  },
+  "Q38": {
+    "question": "What is the degree sequence for the full-time MEd program over the first four terms?",
+    "answer": "Terms 1 and 2 include 3 Core subjects each (9 credits per term). Term 3 includes 1 Core subject, Seminar 1, and 1 Major (9 credits). Term 4 includes 1 Core subject, Seminar 2, and 1 Major (9 credits). Terms 5 and 6 are for the Thesis (12 credits)."
+  },
+  "Q39": {
+    "question": "How many core subjects are required in the Master of Education program?",
+    "answer": "Students are required to take 10 core subjects."
+  },
+  "Q40": {
+    "question": "How many seminars must students complete in the MEd program?",
+    "answer": "Students must complete 2 seminars."
+  },
+  "Q41": {
+    "question": "How many major subjects must students take in the MEd program?",
+    "answer": "Students must take 2 subjects in their chosen major."
+  },
+  "Q42": {
+    "question": "What are the core subjects offered in Term 1?",
+    "answer": "The core subjects in Term 1 are Academic Skills for Graduate Studies (1) (ED2001), Academic Skills for Graduate Studies (2) (ED2002), and Foundations of Education (ED2005)."
+  },
+  "Q43": {
+    "question": "What core subjects are included in Term 2?",
+    "answer": "Term 2 includes Quantitative Research Method in Education (ED2003), Qualitative Research Method in Education (ED2004), and Philosophy of Education (ED2006)."
+  },
+  "Q44": {
+    "question": "Which core subjects and seminars are offered in Term 3?",
+    "answer": "Term 3 includes Educational Policy or Higher Education Management (ED2014/ED2019), SBM and School Community Strategies (ED2008), and Research Seminar 1 (ED2009)."
+  },
+  "Q45": {
+    "question": "What are the core subjects and seminar in Term 4?",
+    "answer": "Term 4 offers Educational Leadership or Higher Education Development (ED2013/ED2020), Critical Pedagogy and Adaptive Learning System (ED2007), and Research Seminar 2 (ED2012)."
+  },
+  "Q46": {
+    "question": "How many majors are offered in the Master of Education program?",
+    "answer": "The Master of Education program offers four majors: Education Studies, Higher Education Management and Development, Lifelong Learning, and Curriculum and Instruction."
+  },
+  "Q47": {
+    "question": "Which subjects do students study in the Education Studies major?",
+    "answer": "Students in the Education Studies major study Educational Leadership (ED2013 EL) and Educational Policy (ED2014 E1), both worth 3 credits each."
+  },
+  "Q48": {
+    "question": "What subjects are included in the Higher Education Management and Development major?",
+    "answer": "This major includes Higher Education Management (ED2019 HEM) and Higher Education Development (ED2020 HED), each carrying 3 credits."
+  },
+  "Q49": {
+    "question": "Which subjects make up the Lifelong Learning major?",
+    "answer": "The Lifelong Learning major consists of Training and Professional Development (ED2025) and Human Resource Development in the Organization (ED2026), both 3 credits each."
+  },
+  "Q50": {
+    "question": "What are the subjects for the Curriculum and Instruction major?",
+    "answer": "Students take Curriculum and Pedagogy (ED2029) and Educational Assessment (ED2028), each worth 3 credits."
+  },
+  "Q51": {
+    "question": "How many credits is the Thesis in the Master of Education program?",
+    "answer": "The Thesis (MEd-MT) is worth 12 credits and is taken in Term 6."
+  },
+  "Q52": {
+    "question": "What skills will students gain from the course ED2001: Academic Skills for Graduate Studies?",
+    "answer": "Students will learn to identify an author’s position, evaluate arguments for clarity and consistency, recognize assumptions, and evaluate sources of evidence, developing skills for academic writing and reading."
+  },
+  "Q53": {
+    "question": "What is the focus of ED2002: Academic Skills for Graduate Studies (2)?",
+    "answer": "It focuses on developing critical and analytical writing skills, self-evaluation of written work, and analyzing different academic writing tasks."
+  },
+  "Q54": {
+    "question": "What are the learning outcomes of ED2005: Foundations of Education?",
+    "answer": "Students will explain the importance of education, interpret educational theories from multiple perspectives, analyze contemporary educational issues, and formulate ideas to improve 21st-century education."
+  },
+  "Q55": {
+    "question": "What philosophical questions does ED2006: Philosophy of Education explore?",
+    "answer": "It explores questions about the purpose of education, authority over education content, and whether education should maintain traditions or drive societal change."
+  },
+  "Q56": {
+    "question": "What does ED2007: Critical Pedagogy and Adaptive Learning System cover?",
+    "answer": "It covers critical pedagogy theories, the influence of societal power structures on education, and adaptive learning strategies to meet diverse learner needs."
+  },
+  "Q57": {
+    "question": "What are the objectives of ED2008: SBM and School Community Strategies?",
+    "answer": "To understand School-Based Management (SBM) and School Community Strategies (SCS) and their roles in improving education quality and school performance."
+  },
+  "Q58": {
+    "question": "What will students learn in ED2003: Quantitative Research Method in Education?",
+    "answer": "They will learn research design, concepts like variables, data, validity, reliability, and develop a literature review for quantitative research."
+  },
+  "Q59": {
+    "question": "What are the learning goals of ED2004: Qualitative Research Method in Education?",
+    "answer": "Students will develop skills in qualitative research design, understand relevant terms, and write literature reviews for qualitative research."
+  },
+  "Q60": {
+    "question": "What is the purpose of ED2009: Research Seminar 1?",
+    "answer": "To apply research theory, explore research interests, and develop a research proposal under faculty supervision."
+  },
+  "Q61": {
+    "question": "What does ED2012: Research Seminar 2 enable students to do?",
+    "answer": "Students work under supervision to complete their thesis or research report, meeting academic standards acceptable to examiners."
+  },
+  "Q62": {
+    "question": "What are the expected learning outcomes for the Education Studies major?",
+    "answer": "Students will understand educational policy, leadership styles, governance, policy analysis tools, and evaluate policy implementation effectiveness."
+  },
+  "Q63": {
+    "question": "What knowledge and skills are gained from ED2013: Educational Leadership?",
+    "answer": "Students learn theories and practices of educational leadership and how to develop educational institutions."
+  },
+  "Q64": {
+    "question": "What does ED2014: Educational Policy cover?",
+    "answer": "It covers education policy development, implementation, evaluation, and how to develop policy briefs for educational issues."
+  },
+  "Q65": {
+    "question": "What are the expected outcomes for the Higher Education Management and Development major?",
+    "answer": "Students will analyze issues in higher education, apply research findings for institutional development, and identify strategic solutions."
+  },
+  "Q66": {
+    "question": "What are the learning outcomes for ED2019: Higher Education Management?",
+    "answer": "Students will understand management processes and practices in higher education and gain skills for leadership roles."
+  },
+  "Q67": {
+    "question": "What does ED2020: Higher Education Development focus on?",
+    "answer": "It covers historical development and contemporary issues in higher education and quality improvement approaches."
+  },
+  "Q68": {
+    "question": "What skills are developed in the Lifelong Learning major?",
+    "answer": "Students learn to develop and evaluate lifelong education programs, conduct needs assessments, and analyze alignment with job market needs."
+  },
+  "Q69": {
+    "question": "What will students learn in ED2025: Training and Professional Development?",
+    "answer": "They will identify employee learning needs and design training programs to enhance staff capacity."
+  },
+  "Q70": {
+    "question": "What topics are covered in ED2026: Human Resource Development in the Organization?",
+    "answer": "Theories and practices of recruitment, motivation, promotion, and staff management policies."
+  },
+  "Q71": {
+    "question": "What are the expected outcomes of the Curriculum and Instruction major?",
+    "answer": "Students will understand curriculum history, theory, instructional design, technological resources, and apply Universal Design for Learning."
+  },
+  "Q72": {
+    "question": "What skills does ED2028: Educational Assessment aim to develop?",
+    "answer": "Designing and analyzing tests and assignments, using technology for information evaluation, and working collaboratively to improve education quality."
+  },
+  "Q73": {
+    "question": "What does ED2029: Curriculum and Pedagogies focus on?",
+    "answer": "Basic concepts of curriculum and pedagogy, curriculum development and analysis, influences on curriculum, and planning learning sequences."
+  },
+  "Q74": {
+    "question": "What is the scope and requirement of the thesis (MEd-MT) subject?",
+    "answer": "A 12-credit minor thesis completed over terms 4 to 6 under supervision, requiring regular progress reviews and successful defense to graduate."
+  },
+   "Q75": {
+    "question": "What are the admission requirements for the Master of Education program?",
+    "answer": "Applicants must hold a bachelor's degree in any field or an equivalent and pass the written entrance examination."
+  },
+  "Q76": {
+    "question": "What documents are required for application to the Master of Education program?",
+    "answer": "Applicants must submit application forms (one in Khmer and one in English), a certified copy of the bachelor degree or equivalent, transcript, 4 recent 4x6 photos with blue background, 2 recent 3x4 photos with blue background, and pay a non-refundable entrance exam fee of US$ 20."
+  },
+  "Q77": {
+    "question": "What does the entrance examination for the Master of Education program consist of?",
+    "answer": "The exam has two 90-minute parts: Part 1 requires writing two short essays in English on education-related topics; Part 2 is an English proficiency test covering vocabulary, grammar, and reading."
+  },
+  "Q78": {
+    "question": "What is the tuition fee for the Master of Education program and the payment options?",
+    "answer": "The tuition fee is US$ 2,220 for the entire program, payable either in US$ 370 installments at the start of each term or US$ 1110 installments at the start of each academic year. Foreign students pay double this amount."
+  },
+   "Q79": {
+    "question": "How long is the Master of Education program and how is it scheduled?",
+    "answer": "The program runs for six terms, each lasting 15 weeks."
+  },
+  "Q80": {
+    "question": "What are the class days and times for the Master of Education program?",
+    "answer": "Classes are held on Saturdays from 08:00 to 11:00 and 14:00 to 17:00, and on Sundays from 08:00 to 11:00."
+  },
+  "Q81": {
+    "question": "What is the grading scale and meaning for the MEd program?",
+    "answer": "Grades range from A (85%-100%, Excellent) with a 4.00 grade point, to F (below 50%, Fail) with 0.00 grade point. Intermediate grades include B+ (80%-84%, Very Good), B (70%-79%, Good), C+ (65%-69%, Fairly Good), and C (50%-64%, Average)."
+  },
+  "Q82": {
+    "question": "What is the plagiarism policy for the MEd program?",
+    "answer": "Plagiarism, defined as copying others’ ideas or work without credit, will result in a failing grade on the assignment, proposal, or thesis. Students must write assignments in their own words and properly cite any sources."
+  },
+  "Q83": {
+    "question": "What are the attendance requirements and consequences in the MEd program?",
+    "answer": "Students must not be absent more than 4 times; exceeding this results in automatic failure of the course with no supplementary exam eligibility. Absences, lateness, and early leaving count as half or full absences as defined."
+  },
+  "Q84": {
+    "question": "What is the supplementary examination policy?",
+    "answer": "Students who fail a course with marks between 40-49% and meet attendance requirements may take a supplementary exam within 30 days. Failing this exam means repeating the course. Only grades C and F are awarded in supplementary exams."
+  },
+  "Q85": {
+    "question": "What are the tuition payment policies for the MEd program?",
+    "answer": "Tuition must be paid within 3 weeks of term start, or a $10 per week late fee applies. Non-payment by the 3rd week may result in refusal of enrollment and withheld assessment results recorded as FAIL."
+  },
+  "Q86": {
+    "question": "What is the suspension policy for students?",
+    "answer": "Students must notify the program director by the third week to suspend. Suspension for one term requires a written request to the director; suspension for one year requires a request to the Ministry of Education, Youth and Sports. Late requests are considered course failure or dropout."
+  },
+  "Q87": {
+    "question": "What are the thesis qualification criteria?",
+    "answer": "In Term 3, students must take Seminar 1, Qualitative Research, and Quantitative Research. Students with at least B in Seminar 1 and one research method can choose qualitative or quantitative thesis research accordingly. Students with B in all three may choose either thesis type."
+  },
+  "Q88": {
+    "question": "How many times can students request a proposal/thesis extension and under what conditions?",
+    "answer": "Students can request a ONE-TIME extension if agreed by their supervisor or for verified health reasons, and must apply within three weeks of the start date."
+  },
+  "Q89": {
+    "question": "When do students select their major, and what is required?",
+    "answer": "At the end of Term 3, students select a major and must pass the two subjects within that major."
+  }
+}

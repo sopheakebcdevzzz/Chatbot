@@ -1,0 +1,140 @@
+{
+    "q1":{
+        "question":"Program offered by the department of information technology engineering",
+        "answer":[
+            "Bachelor of Information Technology Engineering",
+            "Bachelor of Data Science and engineering",
+            "Master of Information Technology Engineering"
+        ]
+    },
+    "Q2": {
+    "question": "What is the main objective of the Bachelor of Information Technology Engineering program at the Faculty of Engineering, Royal University of Phnom Penh?",
+    "answer": "The Bachelor of Information Technology Engineering program aims to provide high-quality training in IT to meet current and future labor market demands, focusing on computer organization, software, and mathematics in both theoretical and practical aspects."
+  },
+  "Q3": {
+    "question": "What types of elective courses are offered in the Bachelor of Information Technology Engineering program?",
+    "answer": "Elective courses include Artificial Intelligence, Computer Graphics, Game Development, Data Mining, and Security."
+  },
+  "Q4": {
+    "question": "What is the purpose of the practicum in the Bachelor of Information Technology Engineering program?",
+    "answer": "The practicum is designed to train students through real-world problems from year 2 to year 4, helping them gain experience and skill sets needed to be work-ready after graduation."
+  },
+  "Q5": {
+    "question": "What are the focus areas during the first two years of the Bachelor of Information Technology Engineering program?",
+    "answer": "During the first two years, students focus on foundational theories in computer software and network engineering."
+  },
+  "Q6": {
+    "question": "What advanced courses are taught in the third and fourth year of the Bachelor of Information Technology Engineering program?",
+    "answer": "Advanced courses include Object-Oriented Analysis and Design, Product Design, Network Engineering, Database Design, Operating System, Mobile Application Development, Artificial Intelligence, Computer Graphics, and Practicum."
+  },
+  "Q7": {
+    "question": "What internship opportunities are available in the Bachelor of Information Technology Engineering program?",
+    "answer": "Students are required to complete a minimum 6-week internship during their third-year vacation or earlier, and must also intern at the end of their third year in a private or public organization."
+  },
+  "Q8": {
+    "question": "What are the optional tracks available in the final semester of the Bachelor of Information Technology Engineering program?",
+    "answer": "The optional tracks are: Coursework (with final project), Research Thesis (for outstanding students), and Extended Training (semester-long cooperative training with companies or organizations)."
+  },
+  "Q9": {
+    "question": "How does the Bachelor of Information Technology Engineering program improve students’ soft skills?",
+    "answer": "By requiring students to intern at standard companies or organizations, the program aims to enhance students’ communication, teamwork, and leadership skills."
+  },
+  "Q10": {
+    "question": "What research areas are supported by the Bachelor of Information Technology Engineering program?",
+    "answer": "Research areas include Artificial Intelligence, Data Mining, Image Processing and Analysis, Computer Vision, 3D Modeling and Computer Graphics, Natural Language Processing, and ICT for Education."
+  },
+  "Q11": {
+    "question": "What career opportunities are available for graduates of the Bachelor of Information Technology Engineering program?",
+    "answer": "Graduates can work as Agile Software Developer, Agile Web Developer, Agile Mobile Developer, Fullstack Developer, Game Developer, Network & Security Engineer, and Data Engineer."
+  },
+   "Q12": {
+    "question": "How is student performance evaluated in the Bachelor of Information Technology Engineering program?",
+    "answer": "Student performance is evaluated at the end of each semester using a Grade Point Average (GPA) system on a 4.00 scale, along with a Cumulative GPA (CGPA) on the same scale."
+  },
+  "Q13": {
+    "question": "What is the grading scale used in the Bachelor of Information Technology Engineering program?",
+    "answer": "The grading scale is as follows:\n- 85–100: GPA 4.0 (A = Excellent)\n- 80–84: GPA 3.5 (B+ = Very Good)\n- 70–79: GPA 3.0 (B = Good)\n- 65–69: GPA 2.5 (C+ = Fairly Good)\n- 50–64: GPA 2.0 (C = Fair)\n- 45–49: GPA 1.5 (D = Poor)\n- Below 40: GPA 0.0 (E = Fail)"
+  },
+  "Q14": {
+    "question": "What courses are offered in Semester I of the Foundation Year (Year 1) for the Bachelor of Information Technology Engineering program, and how many credits do they carry?",
+    "answer": "In Semester I of the Foundation Year, the Bachelor of Information Technology Engineering program offers the following courses:\n- Mathematics I (3.0 credits)\n- Computer Fundamental (3.0 credits)\n- Physics (3.0 credits)\n- Civilization (1.5 credits)\n- History (1.5 credits)\n- Critical Thinking & Personal Development (2.0 credits)\n- Academic Skill (2.0 credits)\n- General English I (4.0 credits)"
+  },
+  "Q15": {
+    "question": "What courses are offered in Semester II of the Foundation Year (Year 1) for the Bachelor of Information Technology Engineering program, and how many credits do they carry?",
+    "answer": "In Semester II of the Foundation Year, the Bachelor of Information Technology Engineering program offers the following courses:\n- Mathematics II (3.0 credits)\n- Technical Drawing (3.0 credits)\n- Basic Programming Language (3.0 credits)\n- Introduction to Statistics (3.0 credits)\n- Introduction to Electrical Engineering (3.0 credits)\n- Philosophy (1.5 credits)\n- Sociology (1.5 credits)\n- General English II (4.0 credits)"
+  },
+  "Q16": {
+    "question": "What courses are offered in Semester I of Year 2 in the Bachelor of Information Technology Engineering program, and how many credits do they carry?",
+    "answer": "In Semester I of Year 1, the Bachelor of Information Technology Engineering program offers the following courses:\n- Advanced Programming Language I (3.0 credits)\n- Data Structure and Algorithm I (3.0 credits)\n- Data Communication I (3.0 credits)\n- Probability and Statistics (3.0 credits)\n- Mathematic III (3.0 credits)\n- General English III (4.0 credits)\n- Project Practicum (1.0 credit)"
+  },
+  "Q17": {
+    "question": "What courses are offered in Semester II of Year 2 in the Bachelor of Information Technology Engineering program, and how many credits do they carry?",
+    "answer": "In Semester II of Year 1, the Bachelor of Information Technology Engineering program offers the following courses:\n- Advanced Programming Language II (3.0 credits)\n- Data Structure and Algorithm II (3.0 credits)\n- Data Communication II (3.0 credits)\n- Database I (3.0 credits)\n- Discrete Math (3.0 credits)\n- General English IV (4.0 credits)\n- Project Practicum (1.0 credit)"
+  },
+  "Q18": {
+    "question": "What courses are offered in Semester I of Year 3 in the Bachelor of Information Technology Engineering program, and how many credits do they carry?",
+    "answer": "In Semester I of Year 3, the Bachelor of Information Technology Engineering program offers the following courses:\n- Network Engineering I (3.0 credits)\n- Web Technologies and Cloud Computing I (3.0 credits)\n- Database II (3.0 credits)\n- Operating System (3.0 credits)\n- Object Oriented Analysis and Design (3.0 credits)\n- General English V (4.0 credits)\n- Project Practicum (1.0 credit)"
+  },
+  "Q19": {
+    "question": "What courses are offered in Semester II of Year 3 in the Bachelor of Information Technology Engineering program, and how many credits do they carry?",
+    "answer": "In Semester II of Year 3, the Bachelor of Information Technology Engineering program offers the following courses:\n- Network Engineering II (3.0 credits)\n- Web Technology & Cloud Computing II (3.0 credits)\n- Mobile Application Development I (3.0 credits)\n- Software Engineering (3.0 credits)\n- Introduction to Computer Graphic (3.0 credits)\n- General English VI (4.0 credits)\n- Project Practicum (1.0 credit)"
+  },
+  "Q20": {
+    "question": "What courses are offered in Semester I of Year 4 in the Bachelor of Information Technology Engineering program, and how many credits do they carry?",
+    "answer": "In Semester I of Year 4, the following courses are offered:\n- Mobile Application Development II (3.0 credits)\n- Management Information System (3.0 credits)\n- Introduction to Data Mining (3.0 credits)\n- UI/UX Design (3.0 credits)\n- Information Security (3.0 credits)\n- Entrepreneurship (3.0 credits)\n- Final Project (1.0 credit)"
+  },
+  "Q21": {
+    "question": "What are the two options for Semester II of Year 4 in the Bachelor of Information Technology Engineering program, and what do they include?",
+    "answer": "In Semester II of Year 4, students can choose between two options:\nOption 1:\n- Fin Tech (3.0 credits)\n- Artificial Intelligence (3.0 credits)\n- Introduction to Cryptography (3.0 credits)\n- Professionalism Computing & Ethics (3.0 credits)\n- Project Report (5.0 credits)\n\nOption 2:\n- Internship (Hard Skill) & Thesis for students with GPA > 3.5 (14.0 credits)"
+  },
+
+   "Q22": {
+    "question": "What is the main purpose of the Bachelor of Data Science and Engineering program at the Faculty of Engineering, Royal University of Phnom Penh?",
+    "answer": "The Bachelor of Data Science and Engineering program at the Faculty of Engineering, Royal University of Phnom Penh aims to provide students with a high-quality education in extracting value from data assets. This enables students to better understand the past, manage the present, and effectively plan for the future. The program prepares graduates to contribute to industry, commerce, governance, and research by equipping them with essential data science skills."
+  },
+  "Q23": {
+    "question": "What practical training requirements are included in the Bachelor of Data Science and Engineering program at the Faculty of Engineering, Royal University of Phnom Penh?",
+    "answer": "Students in the Bachelor of Data Science and Engineering program at the Faculty of Engineering, Royal University of Phnom Penh are required to participate in practicum activities from Year 2 to Year 4. These practicums involve solving real-world problems and play a key role in helping students acquire experience, develop required skill sets, and become job-ready after graduation."
+  },
+  "Q24": {
+    "question": "What are the optional tracks available for students in the last semester of the Bachelor of Data Science and Engineering program at the Faculty of Engineering, Royal University of Phnom Penh?",
+    "answer": "In the last semester of the Bachelor of Data Science and Engineering program at the Faculty of Engineering, Royal University of Phnom Penh, students can choose from the following tracks:\n- Coursework: for students who prefer to complete coursework and a final project.\n- Research Thesis: for outstanding students who wish to conduct research under the supervision of faculty members.\n- Extended Training: for students interested in a full-semester cooperative training program with companies or organizations."
+  },
+  "Q25": {
+    "question": "What internship requirement is there to improve soft skills for students in the Bachelor of Data Science and Engineering program at the Faculty of Engineering, Royal University of Phnom Penh?",
+    "answer": "To enhance soft skills such as communication, teamwork, and leadership, students in the Bachelor of Data Science and Engineering program at the Faculty of Engineering, Royal University of Phnom Penh are required to complete a minimum 6-week internship at a recognized company or organization during the vacation period of their third year or earlier."
+  },
+  "Q26": {
+    "question": "What research areas are covered by the Data Science and Engineering department at the Faculty of Engineering, Royal University of Phnom Penh?",
+    "answer": "The Data Science and Engineering department at the Faculty of Engineering, Royal University of Phnom Penh conducts research in the following areas:\n- Web and Cloud Technology\n- Artificial Intelligence or Machine Learning\n- Big Data\n- Business Intelligence"
+  },
+  "Q27": {
+    "question": "What are the career prospects for graduates of the Bachelor of Data Science and Engineering program at the Faculty of Engineering, Royal University of Phnom Penh?",
+    "answer": "Graduates of the Bachelor of Data Science and Engineering program at the Faculty of Engineering, Royal University of Phnom Penh can pursue careers such as:\n- Data Analyst\n- Business Intelligence Analyst\n- Associate Data Engineer\n- Data Engineer\n- AI/ML Engineer"
+  },
+
+  "Q28": {
+    "question": "How is student performance evaluated in the Bachelor of Data Science and Engineering program at the Faculty of Engineering, Royal University of Phnom Penh?",
+    "answer": "Student performance in the Bachelor of Data Science and Engineering program at the Faculty of Engineering, Royal University of Phnom Penh is evaluated at the end of each semester. The results are presented as the Grade Point Average (GPA) on a 4.00 scale and the Cumulative Grade Point Average (CGPA) also on a 4.00 scale."
+  },
+  "Q29": {
+    "question": "What is the grading scale used in the Bachelor of Data Science and Engineering program at the Faculty of Engineering, Royal University of Phnom Penh?",
+    "answer": "The grading scale for the Bachelor of Data Science and Engineering program at the Faculty of Engineering, Royal University of Phnom Penh is as follows:\n- 85–100: GPA 4.0, Grade A = Excellent\n- 80–84: GPA 3.5, Grade B+ = Very Good\n- 70–79: GPA 3.0, Grade B = Good\n- 65–69: GPA 2.5, Grade C+ = Fairly Good\n- 50–64: GPA 2.0, Grade C = Fair\n- 45–49: GPA 1.5, Grade D = Poor\n- Below 40: GPA 0.0, Grade E = Fail"
+  },
+  "Q30": {
+    "question": "What subjects are taught in the Foundation Year of the Bachelor of Data Science and Engineering program at the Faculty of Engineering, Royal University of Phnom Penh?",
+    "answer": "In the Foundation Year of the Bachelor of Data Science and Engineering program at the Faculty of Engineering, Royal University of Phnom Penh, students study the following subjects:\n\n**Semester I**:\n- English Composition\n- Mathematics I (Algebra)\n- Physics I\n- General Chemistry\n- Computer Fundamental and Programming\n- Introduction to Engineering\n- Personal Development and Management\n- Digital Skills and Problem Solving\n\n**Semester II**:\n- English: Introduction to Technical and Business Writing\n- Mathematics II (Calculus I)\n- Biological & Environmental Engineering\n- Engineering Graphics\n- Introduction to Data Science and Engineering\n- Computer Programming Language\n- Cambodia and World Cultures\n- Statistics for Engineers"
+  },
+  "Q31": {
+    "question": "What courses are offered in the second year of the Bachelor of Data Science and Engineering program at the Faculty of Engineering, Royal University of Phnom Penh?",
+    "answer": "The second year of the Bachelor of Data Science and Engineering program at the Faculty of Engineering, Royal University of Phnom Penh includes the following courses:\n\n**Semester I**:\n- Math III: Calculus II\n- Probability and Statistics\n- Data Structures and Algorithms\n- Object-Oriented Design and Programming\n- Computer Network and Telecommunications\n- Operating Systems\n- Project Practicum\n\n**Semester II**:\n- Discrete Math\n- Statistics\n- Database Design and Management\n- Software Engineering\n- Web and Cloud Technology\n- Introduction to Distributed Computing\n- Project Practicum"
+  },
+  "Q32": {
+    "question": "What subjects are included in the third year of the Bachelor of Data Science and Engineering program at the Faculty of Engineering, Royal University of Phnom Penh?",
+    "answer": "In the third year of the Bachelor of Data Science and Engineering program at the Faculty of Engineering, Royal University of Phnom Penh, students take the following subjects:\n\n**Semester I**:\n- Introduction to Big Data and Web Mining\n- Artificial Intelligence\n- Data Analytics and Machine Learning\n- Project Management\n- Mobile Application Technology\n- Project Practicum\n\n**Semester II**:\n- Optimization and Process Analytics\n- Cognitive Computing\n- Deep Learning and Application\n- Innovation and Entrepreneurship\n- Introduction to Cryptography\n- Project Practicum"
+  },
+  "Q33": {
+    "question": "What courses are offered in the fourth year of the Bachelor of Data Science and Engineering program at the Faculty of Engineering, Royal University of Phnom Penh?",
+    "answer": "In the fourth year of the Bachelor of Data Science and Engineering program at the Faculty of Engineering, Royal University of Phnom Penh, the following courses are offered:\n\nSemester I:\n- Professional Computing and Ethics\n- Marketing Analytics\n- Supply Chain Analytics\n- Information Security\n- Introduction to Enterprise Information Systems\n- Project Practicum\n\nSemester II:\n- Leadership Skill\n- Professional Internship\n- Final Project"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "q1" :{
+    "question": "RUPP contact information",
+    "answer": "Tel: 855-23-883-640 Fax: 855-23-880-116"
+  },
+  "q2" :{
+    "question": "RUPP contact information and online media",
+    "answer":[
+        "Tel: 855-23-883-640 Fax: 855-23-880-116",
+        "Facebook page: https://www.facebook.com/ruppedu.kh?",
+        "School Telegram: t.me/ruppnews",
+        "Webpage: www.rupp.edu.kh",
+        "International Relation Office Channel: t.me/iroffice_rupp",
+        "RUPP lost and found: t.me/rupp_lostandfound",
+        "Youth Federation in RUPP: t.me/ruppUyfcNews "
+    ] 
+    
+  }
+}

@@ -1,0 +1,189 @@
+{
+   "q1": {
+    "question": "what degrees are offered by the department of computer science?",
+    "answer": [
+      "Bachelor of Science in Computer Science",
+      "Bachelor of Science in Software Engineering",
+      "Master of Computer Science"
+    ]
+  },
+  "q2": {
+    "question": "what is the overview of the department of computer science?",
+    "answer": "The Department of Computer Science offers a comprehensive range of undergraduate and postgraduate degrees that provide both theoretical knowledge and practical skills in software development, systems architecture, and computer networks."
+  },
+  "q3": {
+    "question": "what skills will i have upon completion of a computer science degree?",
+    "answer": [
+      "Understand algorithms and data structures",
+      "Develop software applications using various programming languages",
+      "Design and implement databases",
+      "Apply principles of computer architecture and operating systems"
+    ]
+  },
+  "q4": {
+    "question": "what skills will i have upon completion of a software engineering degree?",
+    "answer": [
+      "Design and manage software development projects",
+      "Apply principles of software testing and debugging",
+      "Utilize agile methodologies for team collaboration",
+      "Develop user interfaces and user experiences"
+    ]
+  },
+  "q5": {
+    "question": "what skills will i have upon completion of a networking and security degree?",
+    "answer": [
+      "Configure and manage network systems",
+      "Implement security protocols and encryption",
+      "Develop secure software and systems",
+      "Analyze and mitigate cybersecurity risks"
+    ]
+  },
+  "q6": {
+    "question": "what are some career opportunities or job prospects for graduates of the department of computer science?",
+    "answer": [
+      "Software Developer",
+      "Systems Architect",
+      "Database Administrator",
+      "Cybersecurity Analyst",
+      "IT Project Manager",
+      "Teaching (after additional training at the National Institute of Education)"
+    ]
+  },
+  "q7": {
+    "question": "what is the history of the department of computer science?",
+    "answer": "The Department of Computer Science was established to meet the growing demand for computer science professionals. It has since expanded its offerings to include both undergraduate and postgraduate programs."
+  },
+  "q8": {
+    "question": "what is the government initiative associated with the department of computer science?",
+    "answer": "ICT for Development (ICT4D) - Promoting the use of information and communication technologies for national development."
+  },
+  "q9": {
+    "question": "what is the national and international impact of the department of computer science?",
+    "answer": {
+      "national": "Strengthened Cambodia's IT industry through research and professional training.",
+      "international": "Established collaborations with leading global technology companies and academic institutions."
+    }
+  },
+  "q10_1": {
+    "question": "who is responsible for the admission process for the bachelor of science in computer science? (admission requirements)",
+    "answer": "Ministry of Education, Youth and Sport"
+  },
+  "q10_2": {
+    "question": "what are subjects for admission test to the bachelor of science in computer science? (admission requirements)",
+    "answer": [
+      "Mathematics",
+      "Physics",
+      "Computer Science (optional)"
+    ]
+  },
+  "q10_3": {
+    "question": "what is the basis for admission to the bachelor of science in computer science? (admission requirements)",
+    "answer": "High School Certificate results"
+  },
+  "q10_4": {
+    "question": "how are students selected for admission to the bachelor of science in computer science? (admission requirements)",
+    "answer": "Approximately 50 students are selected each year based on their national Grade 12 exam results."
+  },
+  "q11": {
+    "question": "what are the assessment methods in the department of computer science?",
+    "answer": [
+      "Examinations",
+      "Assignments",
+      "Software Development Projects",
+      "Attendance"
+    ]
+  },
+  "q11_11": {
+    "question": "courses in year 1, semester 1 of in computer science bachelor program?",
+    "answer": [
+      "English Language I",
+      "General Chemistry",
+      "Khmer Culture and Civilization",
+      "General Mathematics",
+      "Computer Fundamentals",
+      "General Psychology ", 
+      "General Physics "
+      
+    ]
+  },
+  "q11_12": {
+    "question": "courses in year 1, semester 2 of in computer science bachelor program?",
+    "answer": [
+      "English Language II",
+      "Computer Fundamentals",
+      "Mathematics II",
+      "Philosophy",
+      "Demography",
+      "General Biology",
+      "Computer Lab",
+      "Statistics"
+    ]
+  },
+  "q11_21": {
+    "question": "courses in year 2, semester 1 of in computer science bachelor program?",
+    "answer": [
+      "English Language III (credits 2)",
+      "Computers for Accounting I (credits 3)",
+      "Data Communications I (credits 3)",
+      "Data Structures & Algorithms I (credits 3)",
+      "Database Systems I (credits 3)",
+      "C++ Programming Language I (credits 3)",
+      "Operating Systems I (credits 3)",
+      "Microprocessors I (credits 3)"
+    ]
+  },
+  "q11_22": {
+    "question": "courses in year 2, semester 2 of in computer science bachelor program?",
+    "answer": [
+      "English Language IV (credits 2)",
+      "Computers for Accounting II (credits 3)",
+      "Data Communications II (credits 3)",
+      "Data Structures & Algorithms II (credits 3)",
+      "Database Systems II (credits 3)",
+      "C++ Programming Language II (credits 3)",
+      "Operating Systems II (credits 3)",
+      "Microprocessors II (credits 3)"
+    ]
+  },
+    "Q12_1": {
+    "question": "courses in year 3, semester 1 of in computer science bachelor program?",
+    "answer": [
+      "English Language V (credits 2)",
+      "Data Structures and Algorithms (credits 4)",
+      "Operating Systems (credits 4)",
+      "Database Management Systems (credits 4)",
+      "Computer Networks (credits 4)"
+    ]
+  },
+  "Q12_2": {
+    "question": "courses in year 3, semester 2 of in computer science bachelor program?",
+    "answer": [
+      "English Language VI",
+      "Software Engineering (credits 4)",
+      "Discrete Mathematics (credits 3)",
+      "Programming in Java (credits 4)",
+      "Web Development (credits 4)",
+      "Computer Architecture (credits 4)"
+    ]
+  },
+  "Q12_3": {
+    "question": "courses in year 4, semester 1 of in computer science bachelor program?",
+    "answer": [
+      "Advanced Algorithms (credits 4)",
+      "Artificial Intelligence (credits 4)",
+      "Mobile Application Development (credits 4)",
+      "Cloud Computing (credits 4)",
+      "Information Security (credits 4)"
+    ]
+  },
+  "Q12_4": {
+    "question": "courses in year 4, semester 2 of in computer science bachelor program?",
+    "answer": [
+      "Software Testing (credits 4)",
+      "Data Science (credits 4)",
+      "Blockchain Technology (credits 4)",
+      "Computer Graphics (credits 4)",
+      "Capstone Project (credits 6)"
+    ]
+  }
+}

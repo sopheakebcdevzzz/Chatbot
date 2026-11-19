@@ -1,0 +1,157 @@
+{ 
+    
+"Q1": {
+    "question": "What are the typical admission requirements for the Master’s degree programs?",
+    "answer": "Applicants usually need a recognized bachelor's degree in a related field, meet an age limit (if applicable), and demonstrate proficiency in English. Some programs require passing entrance examinations in core subjects and English."
+  },
+  "Q2": {
+    "question": "Is there any preparatory or pre-master course before starting the Master’s degree?",
+    "answer": "Yes, some programs require candidates to complete and pass a pre-master preparation course to refresh and build foundational knowledge before starting the main Master’s coursework."
+  },
+  "Q3": {
+    "question": "How long is the Master’s program and how is it structured?",
+    "answer": "Typically, the Master’s degree lasts two years and is divided into multiple stages or semesters. Students complete coursework, practical training, and research components during this time."
+  },
+  "Q4": {
+    "question": "What types of courses do students take during the Master’s program?",
+    "answer": "Students take a mix of core courses, major/specialized courses, elective courses, and research-related courses designed to build theoretical knowledge, practical skills, and research capabilities."
+  },
+  "Q5": {
+    "question": "How are students assessed during the Master’s program?",
+    "answer": "Assessment is based on exams, assignments, lab reports, seminar participation, and final research projects or theses. Students must pass all required subjects and successfully complete a research thesis or project report."
+  },
+  "Q6": {
+    "question": "What is the role of research in the Master’s degree?",
+    "answer": "Research is a critical component where students undertake original research projects or theses under supervision, applying their knowledge to solve real-world problems or advance scientific understanding."
+  },
+  "Q7": {
+    "question": "Are there opportunities for practical experience or collaboration?",
+    "answer": "Yes, programs often provide opportunities for fieldwork, internships, collaborations with government agencies, NGOs, and partner universities, and attendance at seminars or workshops."
+  },
+  "Q8": {
+    "question": "What are the language(s) of instruction for these Master’s programs?",
+    "answer": "Instruction is typically delivered in English and/or the local language (e.g., Khmer), depending on the program."
+  },
+  "Q9": {
+    "question": "What are typical tuition fees and scholarship opportunities?",
+    "answer": "Tuition fees vary but can be around USD 1,500 per year. Scholarships and research grants may be available for outstanding students, often supported by partner organizations and international collaborations."
+  },
+  "Q10": {
+    "question": "What skills and outcomes can students expect after completing the Master’s degree?",
+    "answer": "Graduates gain advanced theoretical knowledge, practical skills in their field, research experience, and professional competencies that prepare them for careers in academia, industry, government, and research organizations."
+  },
+    "Q17": {
+      "question": "tuition fee for all graduate programs or master degree and Phd degree?",
+    "answer": {
+      "Master of Science in Biodiversity Conservation": "US$1000 per year + Admission fee USD $200",
+      "Master of Science in Biology skilled Applied Ecology and Management": "USD 1,500/year",
+      "Master of Science in Chemistry": "US$600 per year",
+      "Master of Climate Change": "US$ 2,000 per year for Cambodians or US$ 4,000 per year for foreigners",
+      "Master of Clinical Psychology and Counseling": "US$900 per year",
+      "Master of Arts in Development Studies": "US$ 1,000.00 per year for Cambodians or US$ 2,000.00 per year for foreigners.",
+      "Master of Education": "US$ 1,110.00 per year for Cambodians or US$ 2,220.00 per year for foreigners",
+      "Master of Science in Data Science and Engineering":"US$ 1500 per year for Cambodians or US$ 3250 per year for foreigners",
+      "Master of IT Engineering": "US$ 1000 per year for Cambodians or US$ 2250 per year for foreigners",
+      "Master of Arts in Linguistics": "US$800 per year for Cambodians or US$1600 per year for foreigners",
+      "Master of Philosophy": "US$800 per year  for Cambodians or US$1600 per year for foreigners",
+      "Master of Physics": "Application and Entrance Examination Fees: US$ 15.00 and Tuition Fees: US$ 600 per year",
+      "Master of Arts in Social Work": "Registration and entrance examination fee 20USD + 1000USD per year ",
+      "Master of Arts in Sociology": "US$900 per year for Cambodians or US$1800 per year for foreigners",
+      "Master of Arts in TESOL": "US$1200 per year",
+      "Master of Arts in Tourism and Resource Management": "registration fee:$20 USD + $1100 per year (for non-tourism candidates +100USD for elective foundation courses)",
+      "Master of Arts in Translation Science": "#no Information#",
+      "Master of Biotechnology and Food Technology": "US$1200 per year (English program)",
+      "Master Degree in Family Business Management (FAB)": "US$ 2,000.00 for Cambodians or US$ 4,000.00 for foreigners. This fee should be paid by US$ 500.00 or 1,000.00 installment at the beginning of each semester or by US$ 1,000.00 or 2,000.00 installment at the start of each academic year.",
+      "Doctor of Philosophy in Life Science skilled Applied Ecology and Management": "USD2,000/per year (Toal: 3000USD for 3 years)"
+    }
+    },
+
+    "Q17_1": {
+      "question": "tuition fee for Master of Biodiversity Conservation?",
+      "answer": "US$1000 per year + Admission fee USD $200"
+    },
+    "Q17_2": {
+      "question": "tuition fee for Master in Biology skilled Applied Ecology and Management?",
+      "answer": "USD 1,500/year"
+    },
+    "Q17_3": {
+      "question": "tuition fee for Master in Chemistry?",
+      "answer": "US$600 per year"
+    },
+    "Q17_4": {
+      "question": "tuition fee for Master of Climate Change?",
+      "answer": "US$ 2,000 per year for Cambodians or US$ 4,000 per year for foreigners"
+    },
+    "Q17_5": {
+      "question": "tuition fee for Master of Clinical Psychology and Counseling?",
+      "answer": "US$900 per year"
+    },
+    "Q17_6": {
+      "question": "tuition fee for Master in Development Studies?",
+      "answer": "US$ 1,000.00 per year for Cambodians or US$ 2,000.00 per year for foreigners."
+    },
+    "Q17_7": {
+      "question": "tuition fee for Master of Education?",
+      "answer": "US$ 1,110.00 per year for Cambodians or US$ 2,220.00 per year for foreigners"
+    },
+    "Q17_8": {
+      "question": "tuition fee for Master in Data Science and Engineering?",
+      "answer": "US$ 1500 per year for Cambodians or US$ 3250 per year for foreigners"
+    },
+    "Q17_9": {
+      "question": "tuition fee for Master of IT Engineering?",
+      "answer": "US$ 1000 per year for Cambodians or US$ 2250 per year for foreigners"
+    },
+    "Q17_10": {
+      "question": "tuition fee for Master in Linguistics?",
+      "answer": "US$800 per year for Cambodians or US$1600 per year for foreigners"
+    },
+    "Q17_11": {
+      "question": "tuition fee for Master of Philosophy?",
+      "answer": "US$800 per year for Cambodians or US$1600 per year for foreigners"
+    },
+    "Q17_12": {
+      "question": "tuition fee for Master of Physics?",
+      "answer": "Application and Entrance Examination Fees: US$ 15.00 and Tuition Fees: US$ 600 per year"
+    },
+    "Q17_13": {
+      "question": "tuition fee for Master in Social Work?",
+      "answer": "Registration and entrance examination fee 20USD + 1000USD per year"
+    },
+    "Q17_14": {
+      "question": "tuition fee for Master in Sociology?",
+      "answer": "US$900 per year for Cambodians or US$1800 per year for foreigners"
+    },
+    "Q17_15": {
+      "question": "tuition fee for Master in TESOL?",
+      "answer": "US$1200 per year"
+    },
+    "Q17_16": {
+      "question": "tuition fee for Master in Tourism and Resource Management?",
+      "answer": "registration fee:$20 USD + $1100 per year (for non-tourism candidates +100USD for elective foundation courses)"
+    },
+    "Q17_17": {
+      "question": "tuition fee for Master in Translation Science?",
+      "answer": "#no Information#"
+    },
+    "Q17_18": {
+      "question": "tuition fee for Master of Biotechnology and Food Technology?",
+      "answer": "US$1200 per year (English program)"
+    },
+    "Q17_19": {
+      "question": "tuition fee for Master Degree in Family Business Management (FAB)?",
+      "answer": "US$ 2,000.00 for Cambodians or US$ 4,000.00 for foreigners. This fee should be paid by US$ 500.00 or 1,000.00 installment at the beginning of each semester or by US$ 1,000.00 or 2,000.00 installment at the start of each academic year."
+    },
+    "Q17_20": {
+      "question": "tuition fee for Doctor of Philosophy in Life Science skilled Applied Ecology and Management?",
+      "answer": "USD2,000/per year (Total: 3000USD for 3 years)"
+    },
+      "Q18": {
+        "question": "what is the tuition fee for all graduate programs or Phd degree?",
+      "answer": [
+        "Doctor of Philosophy in Life Science skilled Applied Ecology and Management: USD2,000/per year (Toal: 3000USD for 3 years)",
+        "Doctor of Philosophy in Education: USD 3000/per year(Khmer) and USD 6000 per year(Foreigners)"
+        
+      ]
+    }
+}

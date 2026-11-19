@@ -1,0 +1,45 @@
+{
+    "Q1": {
+    "question": "What is the main focus of the Department of Educational Studies at Royal University of Phnom Penh?",
+    "answer": "The Department of Educational Studies focuses on providing students with knowledge and skills related to educational policies and practices in general education across countries, with an emphasis on Education for All and Cambodia's context."
+  },
+  "Q2": {
+    "question": "What are students expected to learn about education systems in the Department of Educational Studies program?",
+    "answer": "Students are expected to describe the structure of education systems from selected countries around the world."
+  },
+  "Q3": {
+    "question": "How does the Department of Educational Studies program train students to analyze education situations?",
+    "answer": "Students learn to analyze education situations based on both conceptual and empirical evidence, considering access, process, outcomes at different school levels, and educational sub-themes."
+  },
+  "Q4": {
+    "question": "What conceptual and theoretical knowledge do students gain in the Department of Educational Studies program?",
+    "answer": "Students gain knowledge of philosophical, sociological, and psychological concepts and theories to support arguments for educational development."
+  },
+  "Q5": {
+    "question": "What practical skills related to educational institutions are students expected to develop in the Department of Educational Studies program?",
+    "answer": "Students are expected to plan, manage, and monitor educational institutions or offices at the practice level."
+  },
+  "Q6": {
+    "question": "How does the Department of Educational Studies program prepare students to address educational problems?",
+    "answer": "Students learn to critically analyze educational problems and strategically propose policy options based on both theory and practice."
+  },
+  "Q7": {
+    "question": "What personal qualities does the Department of Educational Studies program aim to develop in students?",
+    "answer": "The program aims to build character and moral performance enabling students to work professionally, creatively, and collaboratively."
+  },
+  "Q8": {
+    "question": "What career paths are available for graduates of the Department of Educational Studies at Royal University of Phnom Penh?",
+    "answer": [
+      "Education policy analyst",
+      "School administrator or principal",
+      "Educational program coordinator",
+      "Curriculum developer",
+      "Educational consultant",
+      "Researcher in education",
+      "Teacher trainer",
+      "Education project manager in NGOs or government",
+      "Education officer in international organizations",
+      "Community education facilitator"
+    ]
+  }
+}

@@ -1,0 +1,166 @@
+{
+    "Q1": {
+        "question": "What is the Department of Sustainable Urban Planning and Development (DSUPD)?",
+        "answer": "The Department of Sustainable Urban Planning and Development (DSUPD) focuses on urban planning and development, offering programs to address urban issues such as traffic congestion, housing, infrastructure, and environmental sustainability."
+    },
+    "Q2": {
+        "question": "When was the Sustainable Urban Planning and Development DSUPD established?",
+        "answer": "The DSUPD was established on 25th May 2022, under MoEYS No.868, in collaboration with the Faculty of Development Studies (RUPP) and the International School of Urban Sciences (ISUS), University of Seoul, with support from the Korean government."
+    },
+    "Q3": {
+        "question": "What is the slogan of Sustainable Urban Planning and Development DSUPD?",
+        "answer": "The slogan of DSUPD is 'Shape Your City Smart, Shape Your Future Smarter.'"
+    },
+    "Q4": {
+        "question": "What are the learning outcomes of Sustainable Urban Planning and Development DSUPD?",
+        "answer": {
+            "knowledge": [
+                "Comprehensive urban planning capabilities",
+                "Global urban planning trends (smart cities, GIS, big data)"
+            ],
+            "skills": [
+                "Urban planning and administration",
+                "Transportation and infrastructure",
+                "Environmental planning",
+                "Urban economy and analysis"
+            ],
+            "attitude": "Positive approach to sustainable urban development for Cambodia's future"
+        }
+    },
+    "Q5": {
+        "question": "What are the career paths for graduates of Sustainable Urban Planning and Development DSUPD?",
+        "answer": [
+            "Public sector urban planning",
+            "Ministries dealing with urban issues",
+            "Development partners",
+            "Civil society organizations",
+            "Private sector real estate development"
+        ]
+    },
+    "Q6": {
+        "question": "What are the brochures available for DSUPD?",
+        "answer": {
+            "khmer": "https://rupp.edu.kh/fds/dsupd/documents/DSUPD_Leaflet-Khmer.pdf",
+            "english": "https://rupp.edu.kh/fds/dsupd/documents/DSUPD Leaflet English.pdf",
+            "bilingual": "https://rupp.edu.kh/fds/dsupd/documents/DSUPD Leaflet Khmer and English.pdf"
+        }
+    },
+    "Q7": {
+        "question": "What is the curriculum structure of DSUPD?",
+        "answer": {
+            "year_1": "Foundation skills and introduction to urban studies (30 credits)",
+            "year_2": "Fundamental theory and practice in urban planning (38 credits)",
+            "year_3": "Specialized urban planning areas (38 credits)",
+            "year_4": "Advanced theory, practice, and thesis (33 credits)"
+        }
+    },
+    "Q8": {
+        "question": "What courses are offered in Semester 1 of Year 1 in the Sustainable Urban Planning and Development program?",
+        "answer": "Semester 1 courses of Year 1 include English Language, Introduction to Sociology, Computer Application, Applied Mathematics, and Study Skills."
+    },
+    "Q8_1": {
+        "question": "What courses are offered in Semester 2 of Year 1 in the Sustainable Urban Planning and Development program?",
+          "answer": "Semester 2 courses of Year 1 include English Language, Introduction to Urban Studies, Introduction to Urban Sustainability, Principle of Economics, and History of Development."
+    },
+    "Q9": {
+        "question": "Who are the teaching staff in Sustainable Urban Planning and Development DSUPD?",
+        "answer": [
+            {
+                "name": "Rath Sethik",
+                "qualification": "PhD in Higher Education Management"
+            },
+            {
+                "name": "Lay Chanthy",
+                "qualification": "PhD in Environmental Management"
+            },
+            {
+                "name": "Heng Nareth",
+                "qualification": "PhD in Community Development"
+            },
+            {
+                "name": "Sphoann Vin",
+                "qualification": "PhD in Environmental and Life Science"
+            },
+            {
+                "name": "Nop Sothun",
+                "qualification": "PhD in Geography"
+            },
+            {
+                "name": "Chhinh Nyda",
+                "qualification": "PhD in Environmental Studies"
+            },
+            {
+                "name": "Hyoeng Park",
+                "qualification": "PhD in Planning (School of Urban planning and Development)"
+            },
+            {
+                "name": "Joon Park",
+                "qualification": "PhD, The Bartlett School of Planning"
+            },
+            {
+                "name": "Seo Juwon",
+                "qualification": "PhD in Civil, Urban and Geosystem Engineering"
+            },
+            {
+                "name": "Chhunho Yeom",
+                "qualification": "PhD in Construction Management, Road Safety, Traffic Operation"
+            },
+            {
+                "name": "Myounggu Kang",
+                "qualification": "PhD in Urban and Regional Planning"
+            },
+            {
+                "name": "Hwang Dong Hyun",
+                "qualification": "PhD in Urban Economy and Finance"
+            },
+            {
+                "name": "Man Hee Han",
+                "qualification": "PhD in Urban and Regional Planning"
+            },
+            {
+                "name": "Khan Lyna",
+                "qualification": "Master of Science in Urban Administration and Planning"
+            },
+            {
+                "name": "Ket Thyda",
+                "qualification": "Master of Science in Urban Infrastructure Development"
+            }
+        ]
+    },
+    "Q10": {
+        "question": "What is one of the activities conducted by Sustainable Urban Planning and Development DSUPD?",
+        "answer": {
+            "title": "Provision of 32 new laptops for students",
+            "description": "The department has provided 32 new laptops for the bachelor's program in sustainable urban planning and development. These will be used for GIS Lab, Urban Research Applications, and Studio Design (Basic Architectural design and AutoCAD) - fundamental tools for urban planners.",
+            "collaboration": "Collaboration between FDS and International School of Urban Science, University of Seoul (ISUS, UOS) with funding from National Research Foundation of South Korea"
+        }
+    },
+    "Q11": {
+        "question": "What is the website of Sustainable Urban Planning and Development DSUPD?",
+        "answer": "The website for the Department of Sustainable Urban Planning and Development (DSUPD) is [https://rupp.edu.kh/fds/dsupd/](https://rupp.edu.kh/fds/dsupd/)."
+    },
+    "Q12":{
+    "question": "What courses are offered in Semester 1 of Year 2 in the Sustainable Urban Planning and Development program?",
+    "answer": "Semester 1 courses of Year 2 include English Language, Urban Planning Theory, Urban Space Design, Urban History (Theory and Practice), Location Theory, and Urban Environmental Issues."
+  },
+  "Q13":{
+    "question": "What courses are offered in Semester 2 of Year 2 in the Sustainable Urban Planning and Development program?",
+    "answer": "Semester 2 courses of Year 2 include English Language, Land-use Planning, Basic Urban Design Practices, Regional Planning, and Introduction to Infrastructure Planning."
+  },
+   "Q14":{
+    "question": "What courses are offered in Semester 1 of Year 3 in the Sustainable Urban Planning and Development program?",
+    "answer": "Semester 1 courses of Year 3 include English Language, Sustainable Urban Transportation, Infrastructure Development and Planning, Urban and Regional Economics, Urban Administration and Finance, and Sustainable Disaster Management."
+  },
+  "Q15":{
+    "question": "What courses are offered in Semester 2 of Year 3 in the Sustainable Urban Planning and Development program?",
+    "answer": "Semester 2 courses of Year 3 include English Language, Housing and Land Policy, Urban Real Estate Development, Public-Private Partnership for Infrastructure, Urban Environment Analysis, and Spatial Analysis for Urban Planners."
+  },
+  "Q16":{
+    "question": "What courses are offered in Semester 1 of Year 4 in the Sustainable Urban Planning and Development program?",
+    "answer": "Semester 1 courses of Year 4 include Urban Planning Practices, Smart City Planning and Development, Site Planning, Urban Growth Management, Urban Research Methods, and Urban Tourism and Preservation."
+  },
+  "Q17":{
+    "question": "What are the main academic requirements for Semester 2 of Year 4 in the Sustainable Urban Planning and Development program?",
+    "answer": "Semester 2 requires submission of a Group Research Report and a Student Thesis, which together carry 15 credits and represent the culmination of academic achievements."
+  }
+}

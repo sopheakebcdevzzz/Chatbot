@@ -1,0 +1,259 @@
+{
+    "Q1": {
+      "question": "what are the enrollment requirements?",
+      "answer": "Requirements for enrollment."
+    },
+    "Q2": {
+      "question": "what are the course fees for various programs?",
+      "answer": "Details about course fees for various programs."
+    },
+    "Q3": {
+      "question": "what scholarships are available?",
+      "answer": "Information about scholarships."
+    },
+    "Q4": {
+      "question": "what information is available for international students?",
+      "answer": "Details for international students."
+    },
+    "Q5": {
+      "question": "what services and recreation facilities are available?",
+      "answer": "Information about service and recreation facilities."
+    },
+    "Q6": {
+      "question": "what is the registration fee for scholarship students?",
+      "answer": "10$ per year or 5$ per semester"
+    },
+    "Q7": {
+      "question": "are there exceptions to the registration fee for scholarship students?",
+      "answer": [
+        "Bachelor of Education in English (TEFL) - US$80 per year",
+        "Bachelor of Arts in Media Management - US$80 per year",
+        "Bachelor of Arts in Japanese - US$80 per year",
+        "Japanese non-degree public course - US$35 per year"
+      ]
+    },
+    "Q8": {
+      "question": "are there fees for non-degree courses?",
+      "answer": "Yes, fees apply for all non-degree courses. Please contact the course administrators for further information."
+    },
+    "Q9": {
+      "question": "what degrees are offered by the department of biology?",
+      "answer": [
+        "Bachelor of Science in Biology",
+        "Master of Science in Biodiversity Conservation"
+      ]
+    },
+    "Q10": {
+      "question": "What degrees are offered by the department of chemistry?",
+      "answer": [
+        "Bachelor of Science in Chemistry",
+        "Bachelor of Science in Biochemistry",
+        "Bachelor of Science in Food Technology",
+        "Master of Science in Chemistry"
+      ]
+    },
+    "Q11": {
+      "question": "What degrees are offered by the department of computer science?",
+      "answer": [
+        "Bachelor of Science in Computer Science",
+        "Master of Science in Information Technology"
+      ]
+    },
+    "Q12": {
+      "question": "What degrees are offered by the department of english, IFL?",
+      "answer": [
+        "Bachelor of Arts in English",
+        "Master of Arts in TESOL"
+      ]
+    },
+    "Q13": {
+      "question": "what degrees are offered by the department of french, IFL?",
+      "answer": [
+        "Bachelor of Arts in French",
+        "Master of Translation Science"
+      ]
+    },
+    "Q14": {
+      "question": "what degrees are offered by the department of mathematics?",
+      "answer": [
+        "Bachelor of Science in Mathematics",
+        "Master of Science in Mathematics"
+      ]
+    },
+    "Q15": {
+      "question": "what degrees are offered by the department of sociology?",
+      "answer": [
+        "Bachelor of Arts in Sociology",
+        "Master of Arts in Sociology-Anthropology"
+      ]
+    },
+
+      "Q16_1": {
+        "question": "Bio or Biology bachelor tuition fee?",
+        "answer": "US$350 per year"
+      },
+      "Q16_2": {
+        "question": "Chemistry bachelor tuition fee?",
+        "answer": "US$350 per year"
+      },
+      "Q16_3": {
+        "question": "Biochemistry bachelor tuition fee?",
+        "answer": "US$350 per year"
+      },
+      "Q16_4": {
+        "question": "Food Technology bachelor tuition fee?",
+        "answer": "US$350 per year"
+      },
+      "Q16_5": {
+        "question": "Computer Science bachelor tuition fee?",
+        "answer": "US$500 per year"
+      },
+      "Q16_6": {
+        "question": "Mathematics bachelor tuition fee?",
+        "answer": "US$300 per year"
+      },
+      "Q16_7": {
+        "question": "Physics bachelor tuition fee?",
+        "answer": "US$350 per year"
+      },
+      "Q16_8": {
+        "question": "English bachelor tuition fee?",
+        "answer": "US$590 per year"
+      },
+      "Q16_9": {
+        "question": "French bachelor tuition fee?",
+        "answer": "US$550 per year"
+      },
+      "Q16_10": {
+        "question": "Chinese bachelor tuition fee?",
+        "answer": "US$500 per year"
+      },
+      "Q16_11": {
+        "question": "Korean bachelor tuition fee?",
+        "answer": "US$500 per year"
+      },
+      "Q16_12": {
+        "question": "Japanese bachelor tuition fee?",
+        "answer": "US$500 per year"
+      },
+      "Q16_13": {
+        "question": "Thai bachelor tuition fee?",
+        "answer": "US$650 per year"
+      },
+      "Q16_14": {
+        "question": "Khmer bachelor tuition fee?",
+        "answer": "US$350 per year"
+      },
+      "Q16_15": {
+        "question": "Geography bachelor tuition fee?",
+        "answer": "US$300 per year"
+      },
+      "Q16_16": {
+        "question": "Psychology bachelor tuition fee?",
+        "answer": "US$300 per year"
+      },
+      "Q16_17": {
+        "question": "Sociology bachelor tuition fee?",
+        "answer": "US$300 per year"
+      },
+      "Q16_18": {
+        "question": "History bachelor tuition fee?",
+        "answer": "US$300 per year"
+      },
+      "Q16_19": {
+        "question": "Philosophy bachelor tuition fee?",
+        "answer": "US$300 per year"
+      },
+      "Q16_20": {
+        "question": "Social Work bachelor tuition fee?",
+        "answer": "US$600 per year"
+      },
+      "Q16_21": {
+        "question": "Media bachelor tuition fee?",
+        "answer": "US$1000 per year"
+      },
+      "Q16_22": {
+        "question": "Tourism bachelor tuition fee?",
+        "answer": "US$550 per year"
+      },
+      "Q16_23": {
+        "question": "Linguistics bachelor tuition fee?",
+        "answer": "US$350 per year"
+      },
+      "Q16_24": {
+        "question": "International Business bachelor tuition fee?",
+        "answer": "US$550 per year"
+      },
+      "Q16_25": {
+        "question": "Economic Development bachelor tuition fee?",
+        "answer": "US$500 per year"
+      },
+      "Q16_26": {
+        "question": "Community Development bachelor tuition fee?",
+        "answer": "US$500 per year"
+      },
+      "Q16_27": {
+        "question": "Natural Resource Management bachelor tuition fee?",
+        "answer": "US$500 per year"
+      },
+      "Q16_28": {
+        "question": "Urban Development bachelor tuition fee?",
+        "answer": "US$500 per year"
+      },
+      "Q16_29": {
+        "question": "Bioengineering bachelor tuition fee?",
+        "answer": "US$600 per year"
+      },
+      "Q16_30": {
+        "question": "IT Engineering bachelor tuition fee?",
+        "answer": "US$600 per year"
+      },
+      "Q16_31": {
+        "question": "Telecommunications bachelor tuition fee?",
+        "answer": "US$600 per year"
+      },
+      "Q16_32": {
+        "question": "Food Engineering bachelor tuition fee?",
+        "answer": "US$1000 per year"
+      },
+      "Q16_33": {
+        "question": "Data Science Engineering bachelor tuition fee?",
+        "answer": "US$2500 per year"
+      },
+      "Q16_34": {
+        "question": "Environmental Engineering bachelor tuition fee?",
+        "answer": "US$1000 per year"
+      },
+      "Q16_35": {
+        "question": "Automotive Engineering bachelor tuition fee?",
+        "answer": "US$1000 per year"
+      },
+      "Q16_36": {
+        "question": "Lifelong Learning bachelor tuition fee?",
+        "answer": "US$500 per year"
+      },
+      "Q16_37": {
+        "question": "Educational Studies bachelor tuition fee?",
+        "answer": "US$500 per year"
+      },
+      "Q16_38": {
+        "question": "Higher Education bachelor tuition fee?",
+        "answer": "US$500 per year"
+      },
+      "Q16_39": {
+        "question": "International Relations bachelor tuition fee?",
+        "answer": "US$1200 per year"
+      },
+      "Q16_40": {
+        "question": "International Economics bachelor tuition fee?",
+        "answer": "US$1200 per year"
+      },
+      "Q16_41": {
+        "question": "Political Science bachelor tuition fee?",
+        "answer": "US$1200 per year"
+      }
+    }
+    
+
+
+  

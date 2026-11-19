@@ -1,0 +1,634 @@
+{
+    "Q1": {
+        "question": "what is the url for the department of english at rupp?",
+        "answer": "https://rupp.edu.kh/ifl/english/"
+    },
+    "Q2": {
+        "question": "what are the main sections available on the department of english page?",
+        "answer": "background, introduction, vision and mission, educational philosophy, admission, assessment, academic staff, course description, activities, department of english"
+    },
+    "Q3": {
+        "question": "what does the department of english welcome message say?",
+        "answer": "the department of english, ifl would like to extend their very warm greetings and welcome to you to the royal university of phnom penh, institute of foreign languages and, particularly, the department of english for 2022-2023."
+    },
+    "Q4": {
+        "question": "what programs does the department of english offer?",
+        "answer": "the department offers programs such as: ma in tesol (teaching english to speakers of other languages), bachelor of education in teaching english as a foreign language (b.ed, tefl), bachelor of arts (ba) in english for work skills, certificate courses and professional english language training programs."
+    },
+    "Q5": {
+        "question": "what facilities does the department of english provide?",
+        "answer": "the department has two well-equipped japan-funded language laboratories and a well-resourced self-access centre."
+    },
+    "Q6": {
+        "question": "what are the goals of the department of english?",
+        "answer": "the department aims to prepare students to become well-rounded citizens, to be competent in english and to gain considerable world knowledge and work skills required in today's job market."
+    },
+    "Q7": {
+        "question": "what are the admission requirements for the department of english?",
+        "answer": "applicants must hold a high school certificate or a qualification deemed equivalent by the ministry of education, youth and sport (moeys). alternatively, they must have a b.a. or an associate degree in any field. they must also pass a 90-minute english entrance examination administered by ifl's admission committee."
+    },
+    "Q8": {
+        "question": "can students change their study shift once selected?",
+        "answer": "no, once a study shift is chosen, it cannot be changed."
+    },
+    "Q9": {
+        "question": "how are students assessed each semester?",
+        "answer": "students' academic performance is assessed each semester with ongoing assessment making up 60% based on class tests, homework, assignments, oral presentations, and class participation, and formal examinations making up 40% taken by all students at the end of the semester."
+    },
+    "Q10": {
+        "question": "what are the promotion criteria for students?",
+        "answer": "students must fulfill all academic and attendance requirements to be promoted to the next level. to pass a subject, students must achieve a score of at least 50%, which is considered a borderline pass."
+    },
+    "Q11": {
+        "question": "what resources are available at the self-access centre?",
+        "answer": "the sac houses an extensive collection of reading, listening, and video kits for language and vocabulary skills development. it also holds significant collections relating to general education subjects taken in the foundation year. students can borrow most materials for up to two weeks."
+    },
+    "Q12": {
+        "question": "what are the course fees for scholarship and fee-paying students?",
+        "answer": "scholarship students can enrol in the b.ed. (tefl) course and pay us$10 per year. fee-paying students can enrol in the b.a. (english for work skills) course and pay usd 590 for each academic year, or usd 295 per semester."
+    },
+    "Q13": {
+        "question": "what is the aim of the department's educational philosophy?",
+        "answer": "the department aims to develop proficient communicators who thrive in evolving workplaces in twenty-first-century contexts, emphasizing creating human capital with well-rounded and inquiring minds, moral and ethical principles, and socially responsible actions."
+    },
+    "Q14": {
+        "question": "what is the history of the department of english?",
+        "answer": "the department of english was established as part of cambodian english language training program (celt) in 1985 with financial and academic assistance from quaker service australia (qsa). it developed significantly between 1985 and 1993, with class intakes expanding from 15 to almost 150 students."
+    },
+    "Q15": {
+        "question": "what are some notable conferences organized by the department of english?",
+        "answer": "the department co-hosted the fifth international conference on language and development in 2001 and the 1st camtesol conference in 2005. since 2019, it has organized the annual cambodian elt conference."
+    },
+    "Q16": {
+        "question": "what clubs and programs are available for students at the department of english?",
+        "answer": "students can join clubs such as the ifl debate club, ifl dance club, and english department football club. programs like the extensive reading program and pre-departure training courses are also available."
+    },
+    "Q17": {
+        "question": "what are the core courses in the foundation year of the department of english?",
+        "answer": "core courses include ce101-102a: core english 1a (reading and writing), ce101-102b: core english 1b (listening and speaking), ws101: writing skills 1, ise101: introduction to sociology 1, kgc101: khmer grammar and communication, and tbll1: technology-based language learning 1."
+    },
+    "Q18": {
+        "question": "who is the head of the department of english?",
+        "answer": "prof. chan narith is the head of the department, starting from 1998, with qualifications including phd in linguistics from macquarie university, australia."
+    },
+    "Q19": {
+        "question": "what are the roles of the management team in the department of english?",
+        "answer": "the management team includes positions such as head of department, deputy head of department, quality assurance coordinator, research coordinator, and bachelor’s program coordinator, managing academic and administrative functions."
+    },
+    "Q20": {
+        "question": "what extracurricular activities are available to students at ifl?",
+        "answer": "activities include ifl's khmer new year celebration, fund-raising events, clean-up day, job fairs, and participation in conferences like the cambodian elt conference."
+    },
+    "Q21": {
+        "question": "what is the purpose of the ifl debate club?",
+        "answer": "the ifl debate club aims to develop skills in education, business, communication, and networking through participation in asean events and improve english language competence, reasoning, analytical, and critical thinking skills."
+    },
+    "Q22": {
+        "question": "what is the duration of the ifl dance club?",
+        "answer": "the ifl dance club has been active for seven years."
+    },
+    "Q23": {
+        "question": "what are the achievements of the english department football club?",
+        "answer": "the football club has participated in the annual rupp football cup, winning the cup three times, second place once, third place twice, and fourth place once."
+    },
+    "Q24": {
+        "question": "what is the aim of the extensive reading program?",
+        "answer": "the program aims to enhance students' english language proficiency, improve reading speed and comprehension, and broaden their world knowledge."
+    },
+    "Q25": {
+        "question": "what is the purpose of the ifl's khmer new year celebration?",
+        "answer": "the event showcases artistic, academic, and cultural performances, celebrating the khmer new year, summer break, and fostering unity within the ifl community."
+    },
+    "Q26": {
+        "question": "what is the purpose of the ifl's fund-raising event?",
+        "answer": "the event unites participants to raise funds for charity trips to orphanages outside phnom penh."
+    },
+    "Q27": {
+        "question": "what is the purpose of the ifl's clean-up day?",
+        "answer": "the event promotes environmental awareness and actions, attracting attendees to restore balance and sustainability to the environment."
+    },
+    "Q28": {
+        "question": "what is the aim of the department of english's job fair?",
+        "answer": "the job fair provides opportunities for students to meet representatives from potential workplaces and learn about job vacancies."
+    },
+    "Q29": {
+        "question": "what is the cambodian elt conference?",
+        "answer": "it is a national conference conducted annually to showcase best practices in english language teaching and learning, promote research, and create networks for elt professionals."
+    },
+    "Q30": {
+        "question": "what is the focus of ce101-102a: core english 1a?",
+        "answer": "the course focuses on reading and writing skills to reach b1 level of cefr."
+    },
+    "Q31": {
+        "question": "what is the focus of ce101-102b: core english 1b?",
+        "answer": "the course focuses on listening and speaking skills to reach b1 level of cefr."
+    },
+    "Q32": {
+        "question": "what is the purpose of ws101: writing skills 1?",
+        "answer": "the course enhances fundamental sentence skills for academic writing and introduces academic writing conventions."
+    },
+    "Q33": {
+        "question": "what is the purpose of ise101: introduction to sociology 1?",
+        "answer": "the course enriches students' knowledge of foundational sociological theories and contexts and applies sociology in personal life and the workplace."
+    },
+    "Q34": {
+        "question": "what is the purpose of kgc101: khmer grammar and communication?",
+        "answer": "the course explores khmer grammar, verbal and non-verbal communication, and analyzes sentence structures."
+    },
+    "Q35": {
+        "question": "what is the purpose of tbll1: technology-based language learning 1?",
+        "answer": "the course introduces computer skills and software such as microsoft word, excel, powerpoint, and canva to assist with year 1 courses."
+    },
+    "Q36": {
+        "question": "what is the focus of ce201-202a: core english 2a?",
+        "answer": "the course focuses on reading and writing skills to reach b2 level of cefr."
+    },
+    "Q37": {
+        "question": "what is the focus of ce201-202b: core english 2b?",
+        "answer": "the course enhances upper-intermediate listening and speaking skills."
+    },
+    "Q38": {
+        "question": "what is the purpose of ws201-202: writing skills 2?",
+        "answer": "the course equips students with academic writing skills, including describing and interpreting graphs and tables."
+    },
+    "Q39": {
+        "question": "what is the purpose of ls201-ls202: exploring literary genres-literary critical analysis?",
+        "answer": "the course teaches english through literary texts, developing macro skills, literacy types, and critical responses."
+    },
+    "Q40": {
+        "question": "what is the purpose of gs201-gs202: introduction to development issues-culture and society?",
+        "answer": "the course teaches english through a thematic approach, developing academic skills through discussions and projects."
+    },
+    "Q41": {
+        "question": "what is the purpose of tbll2: technology-based language learning 2?",
+        "answer": "the course equips students with referencing software skills (zotero) to enhance the accuracy and credibility of research assignments."
+    },
+    "Q42": {
+        "question": "what is the focus of ce301-302a: english 3a?",
+        "answer": "the course focuses on reading and writing skills to reach c1 level of cefr."
+    },
+    "Q43": {
+        "question": "what is the focus of ce301-302b: english 3b?",
+        "answer": "the course focuses on listening and speaking skills to reach c1 level of cefr."
+    },
+    "Q44": {
+        "question": "what is the purpose of rm301-302: introduction to research methods 3?",
+        "answer": "the course equips students with research concepts and skills, preparing them to conduct and present research projects."
+    },
+    "Q45": {
+        "question": "what is the purpose of ls301: creative and reasoning skills?",
+        "answer": "the course promotes literacy types through text analysis and critical responses, enhancing communication skills."
+    },
+    "Q46": {
+        "question": "what is the purpose of gs301-302: social issues-asean?",
+        "answer": "the course teaches english through a thematic approach, developing academic skills through discussions and projects."
+    },
+    "Q47": {
+        "question": "what is the purpose of ct302: critical thinking?",
+        "answer": "the course interprets, analyzes, and evaluates ideas and arguments, enhancing critical thinking skills."
+    },
+    "Q48": {
+        "question": "what is the purpose of tbll3: technology-based language learning 3?",
+        "answer": "the course equips students with research software skills (nvivo, jamovi) to enhance the depth and accuracy of research projects."
+    },
+    "Q49": {
+        "question": "what is the purpose of tm401: teaching methodology 401?",
+        "answer": "the course develops practical classroom skills and teaches methods and techniques for secondary and tertiary levels."
+    },
+    "Q50": {
+        "question": "what is the purpose of tls401: teaching language skills 401?",
+        "answer": "the course develops classroom management skills and teaches approaches and techniques."
+    },
+    "Q51": {
+        "question": "what is the purpose of am401: approaches and methods in language teaching 4?",
+        "answer": "the course provides knowledge of language teaching approaches and methods, justifying teaching practices."
+    },
+    "Q52": {
+        "question": "what is the purpose of tl401: theories of language and language learning 4?",
+        "answer": "the course informs students about language components and characteristics, preparing them for teaching practicum."
+    },
+    "Q53": {
+        "question": "what is the purpose of fe401: foundations of education 4?",
+        "answer": "the course builds ideological, historical, and philosophical foundations of education, analyzing influences on education."
+    },
+    "Q54": {
+        "question": "what is the purpose of la402: language assessment 402?",
+        "answer": "the course develops skills in assessing language learning and applying theoretical frameworks to teaching."
+    },
+    "Q55": {
+        "question": "what is the purpose of md402: material development 402?",
+        "answer": "the course develops skills in adapting, evaluating, and designing elt materials."
+    },
+    "Q56": {
+        "question": "what is the purpose of sl402: second language acquisition 4?",
+        "answer": "the course introduces second language acquisition theories and explores factors influencing language learning."
+    },
+    "Q57": {
+        "question": "what is the purpose of ep402: educational psychology 4?",
+        "answer": "the course explores concepts of educational psychology, evaluating teaching methods and learning outcomes."
+    },
+    "Q58": {
+        "question": "what is the purpose of ss402: school and society 4?",
+        "answer": "the course examines the relationship between schools and society, exploring social equity and educational practices."
+    },
+    "Q59": {
+        "question": "what is the purpose of tp402: practicum (teaching practice)?",
+        "answer": "the course applies teaching techniques in real classroom situations over six weeks."
+    },
+    "Q60": {
+        "question": "what is the purpose of th401-402: thesis proposal and thesis writing?",
+        "answer": "the course involves writing a thesis on english language learning/teaching, working with a supervisor, and publishing findings."
+    },
+    "Q61": {
+        "question": "what is the purpose of pw401: proposal writing 4?",
+        "answer": "the course teaches grant proposal elements and develops professional writing skills."
+    },
+    "Q62": {
+        "question": "what is the purpose of ae401-402: advanced english 4?",
+        "answer": "the course enhances proficiency in four macro-skills, pronunciation, vocabulary, and grammar."
+    },
+    "Q63": {
+        "question": "what is the purpose of ps401: people skills 4?",
+        "answer": "the course provides knowledge and abilities in handling people in professional settings."
+    },
+    "Q64": {
+        "question": "what is the purpose of ig401: introduction to globalization 4?",
+        "answer": "the course introduces facets of globalization and their impact on intercultural communication."
+    },
+    "Q65": {
+        "question": "what is the purpose of cm401-402: communication skills 4?",
+        "answer": "the course enriches communication knowledge for workplace settings, improving oral and written skills."
+    },
+    "Q66": {
+        "question": "what is the purpose of rw402: report writing 4?",
+        "answer": "the course teaches planning and writing professional reports tailored to specific needs."
+    },
+    "Q67": {
+        "question": "what is the purpose of ie402: introduction to ethics 4?",
+        "answer": "the course improves linguistic competence and awareness of ethics, evaluating ethical theories."
+    },
+    "Q68": {
+        "question": "what is the purpose of ic402: intercultural communication skills 4?",
+        "answer": "the course introduces communication between cultures, enhancing effectiveness in interactions."
+    },
+    "Q69": {
+        "question": "what is the purpose of ib401-402: international business 4?",
+        "answer": "the course provides knowledge of english in business contexts and practices real-life business tasks."
+    },
+    "Q70": {
+        "question": "what is the purpose of ti401: introduction to translation 4?",
+        "answer": "the course builds skills for quality written translation and explores translation theories."
+    },
+    "Q71": {
+        "question": "what is the purpose of ti402: introduction to interpreting 4?",
+        "answer": "the course introduces consecutive and simultaneous interpreting techniques, providing practice opportunities."
+    },
+    "Q72": {
+        "question": "what is the role of prof. chan narith?",
+        "answer": "prof. chan narith is the head of the department of english, starting from 1998, with qualifications including phd in linguistics from macquarie university, australia."
+    },
+    "Q73": {
+        "question": "what is the role of mr. chan sophal?",
+        "answer": "mr. chan sophal serves as the deputy head of department and quality assurance coordinator, starting from 1998, with qualifications including m.ed in educational psychology from the university of hawaii, usa."
+    },
+    "Q74": {
+        "question": "what is the role of asst. prof. monh sarina?",
+        "answer": "asst. prof. monh sarina serves as the m.a. (tesol) program coordinator, starting from 2005, with qualifications including ma in educational administration from hiroshima university, japan."
+    },
+    "Q75": {
+        "question": "what is the role of mr. lim chantha?",
+        "answer": "mr. lim chantha serves as the research coordinator, starting from 2012, with qualifications including ma in tesol from rupp."
+    },
+    "Q76": {
+        "question": "what is the role of mr. samleng phearun?",
+        "answer": "mr. samleng phearun serves as the bachelor’s program coordinator, starting from 2014, with qualifications including ma in tesol from victoria university of wellington, new zealand."
+    },
+    "Q77": {
+        "question": "who is dr. bounchan suksiri?",
+        "answer": "dr. bounchan suksiri is a full-time lecturer starting from 1995, with qualifications including phd in linguistics from macquarie university, australia."
+    },
+    "Q78": {
+        "question": "who is mr. chan sovanpheaktra?",
+        "answer": "mr. chan sovanpheaktra is a full-time lecturer starting from 2022, with qualifications including b.ed (tefl) from rupp."
+    },
+    "Q79": {
+        "question": "who is mr. chau samphas?",
+        "answer": "mr. chau samphas is a full-time lecturer starting from 1999, with qualifications including ma in tesol from the university of illinois at urbana-champaign, usa."
+    },
+    "Q80": {
+        "question": "who is ms. chenda soviphea?",
+        "answer": "ms. chenda soviphea is a full-time lecturer starting from 2014, with qualifications including ma in tesol from ifl."
+    },
+    "Q81": {
+        "question": "who is mr. cheat rotvitou?",
+        "answer": "mr. cheat rotvitou is a full-time lecturer starting from 2024, with qualifications including b.ed. (tefl) from rupp."
+    },
+    "Q82": {
+        "question": "who is mr. choeurt vansak?",
+        "answer": "mr. choeurt vansak is a full-time lecturer starting from 2022, with qualifications including b.ed. (tefl) from rupp."
+    },
+    "Q83": {
+        "question": "who is ms. duch layhouy?",
+        "answer": "ms. duch layhouy is a full-time lecturer starting from 2024, with qualifications including b.ed. (tefl) from rupp."
+    },
+    "Q84": {
+        "question": "who is mr. heng makara?",
+        "answer": "mr. heng makara is a full-time lecturer starting from 2022, with qualifications including ma in tesol from rupp."
+    },
+    "Q85": {
+        "question": "who is ms. hong ratanak omara?",
+        "answer": "ms. hong ratanak omara is a full-time lecturer starting from 2024, with qualifications including b.ed. (tefl) from rupp."
+    },
+    "Q86": {
+        "question": "who is mr. hun ratha?",
+        "answer": "mr. hun ratha is a full-time lecturer starting from 2021, with qualifications including b.ed. (tefl) from rupp."
+    },
+    "Q87": {
+        "question": "who is mr. hy soksan?",
+        "answer": "mr. hy soksan is a full-time lecturer starting from 2013, with qualifications including ma in tesol from rupp."
+    },
+    "Q88": {
+        "question": "who is mr. keo nakren?",
+        "answer": "mr. keo nakren is a full-time lecturer starting from 2022, with qualifications including b.ed. (tefl) from rupp."
+    },
+    "Q89": {
+        "question": "who is ms. it chanry?",
+        "answer": "ms. it chanry is a full-time lecturer starting from 2024, with qualifications including b.ed. (tefl) from rupp."
+    },
+    "Q90": {
+        "question": "who is mr. keo onn?",
+        "answer": "mr. keo onn is a full-time lecturer starting from 2001, with qualifications including med in school education from tokyo gakugei university, japan."
+    },
+    "Q91": {
+        "question": "who is dr. khan bophan?",
+        "answer": "dr. khan bophan is a full-time lecturer starting from 2001, with qualifications including phd in linguistics from macquarie university, australia."
+    },
+    "Q92": {
+        "question": "who is ms. kheng meyhor?",
+        "answer": "ms. kheng meyhor is a full-time lecturer starting from 2024, with qualifications including b.ed. (tefl) from rupp."
+    },
+    "Q93": {
+        "question": "who is mr. khorn phengheng?",
+        "answer": "mr. khorn phengheng is a full-time lecturer starting from 2018, with qualifications including b.ed (tefl) and bsc (computer science) from rupp."
+    },
+    "Q94": {
+        "question": "who is mr. kim lychelang?",
+        "answer": "mr. kim lychelang is a full-time lecturer starting from 2021, with qualifications including b.ed. (tefl) and ba (international relations) from rupp."
+    },
+    "Q95": {
+        "question": "who is mr. ky sokheng?",
+        "answer": "mr. ky sokheng is a full-time lecturer starting from 2009, with qualifications including mba from aeu and b.ed (tefl) from rupp."
+    },
+    "Q96": {
+        "question": "who is mr. mom pheng?",
+        "answer": "mr. mom pheng is a full-time lecturer starting from 2015, with qualifications including med from victoria university of wellington, new zealand."
+    },
+    "Q97": {
+        "question": "who is ms. muth chanveata?",
+        "answer": "ms. muth chanveata is a full-time lecturer starting from 2022, with qualifications including b.ed. (tefl) and ba in international business management from rupp."
+    },
+    "Q98": {
+        "question": "who is mr. na choung peng?",
+        "answer": "mr. na choung peng is a full-time lecturer starting from 2022, with qualifications including b.ed. (tefl) and ba (international relations) from uc."
+    },
+    "Q99": {
+        "question": "who is mr. nat panharith?",
+        "answer": "mr. nat panharith is a full-time lecturer starting from 2021, with qualifications including b.ed (tefl) from rupp."
+    },
+    "Q100": {
+        "question": "who is mr. nhem davut?",
+        "answer": "mr. nhem davut is a full-time lecturer starting from 2021, with qualifications including ma in tesol and b.ed (tefl) from rupp."
+    },
+    "Q101": {
+        "question": "who is ms. norng lina?",
+        "answer": "ms. norng lina is a full-time lecturer starting from 1999, with qualifications including med in leadership and management from flinders university, australia."
+    },
+    "Q102": {
+        "question": "who is mr. nov felix?",
+        "answer": "mr. nov felix is a full-time lecturer starting from 2019, with qualifications including b.ed (tefl) from rupp."
+    },
+    "Q103": {
+        "question": "who is ms. nou nuonchakriya?",
+        "answer": "ms. nou nuonchakriya is a full-time lecturer starting from 2024, with qualifications including b.ed. (tefl) from rupp."
+    },
+    "Q104": {
+        "question": "who is mr. pak vicheth?",
+        "answer": "mr. pak vicheth is a full-time lecturer starting from 2008, with qualifications including master of education from hku, hong kong."
+    },
+    "Q105": {
+        "question": "who is ms. pauv ampor?",
+        "answer": "ms. pauv ampor is a full-time lecturer starting from 1995, with qualifications including ma in high school education from tokyo gakugei university, japan."
+    },
+    "Q106": {
+        "question": "who is mr. pech kimleng?",
+        "answer": "mr. pech kimleng is a full-time lecturer starting from 2021, with qualifications including ma in tesol from victoria university of wellington, new zealand."
+    },
+    "Q107": {
+        "question": "who is mr. phay chanratana?",
+        "answer": "mr. phay chanratana is a full-time lecturer starting from 2020, with qualifications including b.ed (tefl) from rupp."
+    },
+    "Q108": {
+        "question": "who is mr. phok buntheoun?",
+        "answer": "mr. phok buntheoun is a full-time lecturer starting from 2006, with qualifications including ma in tesol from the university of canberra, australia."
+    },
+    "Q109": {
+        "question": "who is mr. pouy kheang?",
+        "answer": "mr. pouy kheang is a full-time lecturer starting from 1998, with qualifications including master of laws (llm) from the university of ghent, belgium."
+    },
+    "Q110": {
+        "question": "who is mr. prak lungdy?",
+        "answer": "mr. prak lungdy is a full-time lecturer starting from 2013, with qualifications including ma in tesol from rupp."
+    },
+    "Q111": {
+        "question": "who is mr. ran leanghay?",
+        "answer": "mr. ran leanghay is a full-time lecturer starting from 2022, with qualifications including b.ed. (tefl) from rupp."
+    },
+    "Q112": {
+        "question": "who is ms. ros sokunmollika?",
+        "answer": "ms. ros sokunmollika is a full-time lecturer starting from 2010, with qualifications including msc in international hospitality management and leadership from singapore."
+    },
+    "Q113": {
+        "question": "who is ms. saint metrey?",
+        "answer": "ms. saint metrey is a full-time lecturer starting from 1999, with qualifications including med in leadership and management from flinders university, australia."
+    },
+    "Q114": {
+        "question": "who is mr. sar channvisal?",
+        "answer": "mr. sar channvisal is a full-time lecturer starting from 2024, with qualifications including ma in tesol from rupp."
+    },
+    "Q115": {
+        "question": "who is ms. san sotheary?",
+        "answer": "ms. san sotheary is a full-time lecturer starting from 1997, with qualifications including med in school education from tokyo gakugei university, japan."
+    },
+    "Q116": {
+        "question": "who is mr. seng sivmeng?",
+        "answer": "mr. seng sivmeng is a full-time lecturer starting from 2022, with qualifications including b.ed. (tefl) and ba in environmental science from rupp."
+    },
+    "Q117": {
+        "question": "who is ms. sman norany?",
+        "answer": "ms. sman norany is a full-time lecturer starting from 2002, with qualifications including med in curriculum and instruction from simon fraser university, canada."
+    },
+    "Q118": {
+        "question": "who is mr. sok chengleang?",
+        "answer": "mr. sok chengleang is a full-time lecturer starting from 2022, with qualifications including b.ed. (tefl) and ba in international relations from uc."
+    },
+    "Q119": {
+        "question": "who is mr. song panha?",
+        "answer": "mr. song panha is a full-time lecturer starting from 2015, with qualifications including ma in tesol from the university of auckland, new zealand."
+    },
+    "Q120": {
+        "question": "who is ms. sok chanthou?",
+        "answer": "ms. sok chanthou is a full-time lecturer starting from 2006, with qualifications including ma in development studies from rupp."
+    },
+    "Q121": {
+        "question": "who is mr. sok phoumy?",
+        "answer": "mr. sok phoumy is a full-time lecturer starting from 2009, with qualifications including med in educational administration from the university of hawaii, usa."
+    },
+    "Q122": {
+        "question": "who is mr. song bunmean?",
+        "answer": "mr. song bunmean is a full-time lecturer starting from 2008, with qualifications including ma in tesol from rupp."
+    },
+    "Q123": {
+        "question": "who is mr. sou savat?",
+        "answer": "mr. sou savat is a full-time lecturer starting from 1998, with qualifications including med in curriculum and instruction from simon fraser university, canada."
+    },
+    "Q124": {
+        "question": "who is mr. srey norint?",
+        "answer": "mr. srey norint is a full-time lecturer starting from 2024, with qualifications including ma in tesol and b.ed. (tefl) from rupp."
+    },
+    "Q125": {
+        "question": "who is mr. tep samnangdarapheakdey?",
+        "answer": "mr. tep samnangdarapheakdey is a full-time lecturer starting from 2022, with qualifications including b.ed. (tefl) and ba in international relations from rupp."
+    },
+    "Q126": {
+        "question": "who is ms. te hengly?",
+        "answer": "ms. te hengly is a full-time lecturer starting from 2024, with qualifications including b.ed. (tefl) from rupp."
+    },
+    "Q127": {
+        "question": "who is mr. thou narong?",
+        "answer": "mr. thou narong is a full-time lecturer starting from 2010, with qualifications including med in educational administration from uc."
+    },
+    "Q128": {
+        "question": "who is mr. thon vithou?",
+        "answer": "mr. thon vithou is a full-time lecturer starting from 2004, with qualifications including master of education studies from the university of canberra, australia."
+    },
+    "Q129": {
+        "question": "who is mr. ung uy meng?",
+        "answer": "mr. ung uy meng is a full-time lecturer starting from 2017, with qualifications including ba in english for professional communication and certificate in tefl from rupp."
+    },
+    "Q130": {
+        "question": "who is ms. veng molika?",
+        "answer": "ms. veng molika is a full-time lecturer starting from 2014, with qualifications including med from victoria university of wellington, new zealand."
+    },
+    "Q131": {
+        "question": "who is dr. bounchan sumana?",
+        "answer": "dr. bounchan sumana is a part-time lecturer starting from 2001, with qualifications including phd in education from the university of newcastle, australia."
+    },
+    "Q132": {
+        "question": "who is mr. kan penhsong?",
+        "answer": "mr. kan penhsong is a part-time lecturer starting from 2012, with qualifications including ma in tesol from rupp."
+    },
+    "Q133": {
+        "question": "who is ms. heng somphospheak?",
+        "answer": "ms. heng somphospheak is a part-time lecturer starting from 2017, with qualifications including ma in creative writing and critical life from the university of leeds, united kingdom."
+    },
+    "Q134": {
+        "question": "who is mr. lim lady?",
+        "answer": "mr. lim lady is a part-time lecturer starting from 2013, with qualifications including ma in tesol from rupp."
+    },
+    "Q135": {
+        "question": "who is ms. matt naret?",
+        "answer": "ms. matt naret is a part-time lecturer starting from 2013, with qualifications including b.ed (tefl) from rupp."
+    },
+    "Q136": {
+        "question": "who is mr. mienh bunnaroth?",
+        "answer": "mr. mienh bunnaroth is a part-time lecturer starting from 2013, with qualifications including ma in tesol from rupp."
+    },
+    "Q137": {
+        "question": "who is ms. mao putheavy?",
+        "answer": "ms. mao putheavy is a part-time lecturer starting from 2010, with qualifications including grad. dip. in applied linguistics from relc, singapore."
+    },
+    "Q138": {
+        "question": "who is dr. sam chanphirun?",
+        "answer": "dr. sam chanphirun is a part-time lecturer starting from 2006, with qualifications including phd in educational development from free university amsterdam, the netherlands."
+    },
+    "Q139": {
+        "question": "who is mr. seng sangha?",
+        "answer": "mr. seng sangha is a part-time lecturer starting from 2009, with qualifications including msc in literacy education/esl and bilingual education from northern illinois university, usa."
+    },
+    "Q140": {
+        "question": "who is mr. soeung samnang?",
+        "answer": "mr. soeung samnang is a part-time lecturer starting from 2008, with qualifications including ma in tesol from rupp."
+    },
+    "Q141": {
+        "question": "who is mr. srey sokdara?",
+        "answer": "mr. srey sokdara is a part-time lecturer starting from 2012, with qualifications including msc in maritime affairs from the world maritime university, sweden."
+    },
+    "Q142": {
+        "question": "who is mr. tep sothearith?",
+        "answer": "mr. tep sothearith is a part-time lecturer starting from 2008, with qualifications including ma in english language and literature teaching from ateneo de manila university, philippines."
+    },
+    "Q143": {
+        "question": "who is ms. thoeun maniza?",
+        "answer": "ms. thoeun maniza is a part-time lecturer starting from 2020, with qualifications including b.ed (tefl) from rupp."
+    },
+     "Q144": {
+    "question": "what courses are included in the foundation year of the english language program?",
+    "answer": "core english 1b, writing skills 1, introduction to sociology 1, khmer grammar and communication, technology-based language learning 1, introduction to environment 1, khmer culture and civilization."
+  },
+  "Q145": {
+    "question": "what courses are included in year 2 of the english language program?",
+    "answer": "core english 2a and 2b, writing skills 2, exploring literary genres, literary critical analysis, introduction to development issues, culture and society, technology-based language learning 2."
+  },
+  "Q146": {
+    "question": "what courses are included in year 3 of the english language program?",
+    "answer": "english 3a and 3b, introduction to research methods 3, creative and reasoning skills, social issues, asean, critical thinking, technology-based language learning 3."
+  },
+  "Q147": {
+    "question": "what is the purpose of the year 4 b.ed. in tefl program?",
+    "answer": "the program aims to develop trainees’ professional skills in teaching english as a foreign language (tefl) at the secondary school level."
+  },
+  "Q148": {
+    "question": "what courses are included in year 4 of the b.ed. in tefl program?",
+    "answer": "teaching methodology 401, teaching language skills 401, approaches and methods in language teaching, theories of language and language learning, foundations of education, language assessment, material development, second language acquisition, educational psychology, school and society, practicum (teaching practice), thesis proposal and thesis writing."
+  },
+  "Q149": {
+    "question": "what is the goal of the ba in english for professional communication program?",
+    "answer": "to consolidate english language skills and develop critical thinking, communication, collaboration, and cross-cultural skills for professional, english-medium environments. it is not intended for teaching, translation, or business roles."
+  },
+  "Q150": {
+    "question": "what courses are included in the ba in english for professional communication program?",
+    "answer": "proposal writing, advanced english, people skills, introduction to globalization, communication skills, report writing, introduction to ethics, intercultural communication skills."
+  },
+  "Q151": {
+    "question": "what is the aim of the ba in english for international business program?",
+    "answer": "to help students use english effectively and confidently in daily business transactions, with emphasis on the four language skills and business vocabulary."
+  },
+  "Q152": {
+    "question": "what courses are included in the ba in english for international business program?",
+    "answer": "international business, communication skills, introduction to globalization, intercultural communication skills."
+  },
+  "Q153": {
+    "question": "what is the purpose of the ba in translation and interpreting program?",
+    "answer": "to prepare students to become translators and interpreters, understand various translation approaches, and enhance cross-cultural communication skills."
+  },
+  "Q154": {
+    "question": "what courses are included in the ba in translation and interpreting program?",
+    "answer": "introduction to translation, communication skills, introduction to interpreting, introduction to globalization, intercultural communication skills."
+  },
+  "Q155": {
+    "question": "what are the career paths for graduates of the b.ed. in tefl program?",
+    "answer": "graduates of the b.ed. in tefl program can become english language teachers at primary and secondary schools, english tutors, curriculum developers, education consultants, or continue postgraduate studies in education or linguistics."
+  },
+  "Q156": {
+    "question": "what are the career opportunities for graduates of the ba in english for professional communication program?",
+    "answer": "graduates of the ba in english for professional communication program can work in english-medium workplaces such as ngos, embassies, media, marketing, project coordination, public relations, customer service, and cross-cultural communication roles."
+  },
+  "Q157": {
+    "question": "what are the job prospects for graduates of the ba in english for international business program?",
+    "answer": "graduates of the ba in english for international business program are prepared to work in international trade, import-export companies, business communication roles, marketing, logistics, and corporate relations where english is the medium of communication."
+  },
+  "Q158": {
+    "question": "what are the possible careers for graduates of the ba in translation and interpreting program?",
+    "answer": "graduates of the ba in translation and interpreting program can work as translators, interpreters, language editors, bilingual content creators, or pursue careers in publishing, media, government, international organizations, and freelance translation services."
+  }
+}
