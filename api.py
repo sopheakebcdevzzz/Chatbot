@@ -1,37 +1,72 @@
-# main.py
-# FastAPI backend for RUPPEE Chatbot with Firebase sync and FAISS vector store
+
+# api.py
+# FastAPI backend for RUPP chatbot
+# FAISS + Ollama + Qwen 2.5 7B
+
+import asyncio
+import logging
+import re
+import os
+import json
+
+from typing import List, Dict, AsyncGenerator
 
 from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import StreamingResponse
-from pydantic import BaseModel
-from typing import List, Dict, AsyncGenerator
-from langchain_core.messages import HumanMessage, AIMessage, SystemMessage, BaseMessage
+
+from pydantic import BaseModel, Field
+
+from langchain_core.messages import (
+    HumanMessage,
+    AIMessage,
+    SystemMessage,
+    BaseMessage,
+)
+
 from langchain_ollama import ChatOllama, OllamaEmbeddings
 from langchain_community.vectorstores import FAISS
-from langchain.schema import Document
-import os
-import shutil
-import json
-import firebase_admin
-from firebase_admin import credentials, firestore
-from datetime import datetime
 
-import stat
 
-app = FastAPI()
+# ==========================================
+# APPLICATION
+# ==========================================
 
-# -------------------------------
-# 🔐 Configuration: Use absolute paths
-# -------------------------------
+app = FastAPI(
+    title="RUPP AI Chatbot",
+    description="Royal University of Phnom Penh AI Assistant",
+    version="2.1.0",
+)
+
+logger = logging.getLogger(__name__)
+logging.basicConfig(level=logging.INFO)
+
+
+# ==========================================
+# CONFIGURATION
+# ==========================================
+
 SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
-VECTOR_DB_DIR = os.path.join(SCRIPT_DIR, "current_vectorDB")
-UNI_INDEX_DIR = os.path.join(SCRIPT_DIR, "uni_index")
-FIREBASE_COLLECTION = "QnA"
-SERVICE_ACCOUNT_KEY = os.path.join(SCRIPT_DIR, "firebase_service_account.json")
 
-# CORS - Allow frontend
-origins = ["http://localhost:5173", "http://127.0.0.1:5173"]
+VECTOR_DB_DIR = os.path.join(
+    SCRIPT_DIR,
+    "current_vectorDB"
+)
+
+OLLAMA_MODEL = "qwen2.5:7b"
+EMBEDDING_MODEL = "nomic-embed-text"
+
+MAX_HISTORY = 20
+RETRIEVAL_K = 5
+
+ANSWER_SCORE_THRESHOLD = 0.48
+
+# CORS
+origins = [
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+]
+
 app.add_middleware(
     CORSMiddleware,
     allow_origins=origins,
@@ -40,307 +75,920 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
-# Global LLM & Embeddings
-llm = ChatOllama(model="llama3.1", disable_streaming=False)
-embedding_model = OllamaEmbeddings(model="nomic-embed-text")
 
-# Global vector store and chat histories
+# ==========================================
+# LLM AND EMBEDDINGS
+# ==========================================
+
+llm = ChatOllama(
+    model=OLLAMA_MODEL,
+    temperature=0.3,
+    num_predict=500,
+    disable_streaming=False,
+)
+
+embedding_model = OllamaEmbeddings(
+    model=EMBEDDING_MODEL
+)
+
+
+# ==========================================
+# GLOBAL VARIABLES
+# ==========================================
+
 vector_store = None
-user_histories: Dict[str, List] = {}
-MAX_HISTORY = 20
 
-def handle_remove_readonly(func, path, exc_info):
-    os.chmod(path, stat.S_IWRITE)
-    func(path)
+user_histories: Dict[str, List[BaseMessage]] = {}
 
-# -------------------------------
-# 🧠 Firebase Setup
-# -------------------------------
-def initialize_firebase(service_account_path: str = SERVICE_ACCOUNT_KEY):
-    """Initialize Firebase app if not already done"""
-    if not firebase_admin._apps:
-        if not os.path.exists(service_account_path):
-            raise FileNotFoundError(
-                f"Firebase service account key not found at:\n{service_account_path}\n"
-                "Please ensure 'firebase_service_account.json' is in the project root."
-            )
-        cred = credentials.Certificate(service_account_path)
-        firebase_admin.initialize_app(cred)
-        print("✅ Firebase initialized.")
-    return firestore.client()
+ENGLISH_STOP_WORDS = {
+    "a", "an", "and", "are", "as", "at", "be",
+    "beside", "by", "can", "do", "does", "for",
+    "from", "how", "in", "is", "it", "of",
+    "on", "or", "the", "there", "to", "what",
+    "when", "where", "which", "who", "why", "with",
+}
 
-def load_firebase_qna() -> List[Document]:
-    """Load Q&A data from Firebase Firestore in real-time"""
-    print("🔥 Fetching latest Q&A data from Firebase...")
-    try:
-        db = initialize_firebase()
-        collection_ref = db.collection(FIREBASE_COLLECTION)
-        docs = collection_ref.stream()
-        documents = []
 
-        for doc in docs:
-            try:
-                data = doc.to_dict()
-                question = data.get("question", "").strip()
-                answer = data.get("answer", "")
+# ==========================================
+# LOAD VECTOR DATABASE
+# ==========================================
 
-                if not question:
-                    continue  # Skip invalid entries
+def load_vector_store():
+    """Load the local FAISS knowledge database."""
 
-                if isinstance(answer, (list, dict)):
-                    answer = json.dumps(answer, ensure_ascii=False, indent=2)
-                else:
-                    answer = str(answer).strip()
-
-                documents.append(
-                    Document(
-                        page_content=question,
-                        metadata={
-                            "answer": answer,
-                            "source_file": "firestore",
-                            "doc_id": doc.id,
-                        },
-                    )
-                )
-            except Exception as e:
-                print(f"⚠️ Error processing document {doc.id}: {e}")
-
-        print(f"✅ Loaded {len(documents)} FAQs from Firebase")
-        return documents
-
-    except Exception as e:
-        print(f"❌ Failed to fetch data from Firebase: {e}")
-        raise RuntimeError(f"Firebase connection failed: {e}")
-
-def deduplicate_docs(base_store: FAISS, new_docs: List[Document]) -> List[Document]:
-    """Remove duplicates by comparing lowercase question text"""
-    existing_questions = {
-        doc.page_content.strip().lower()
-        for doc in base_store.docstore._dict.values()
-    }
-    unique_docs = []
-    for doc in new_docs:
-        qc = doc.page_content.strip().lower()
-        if qc not in existing_questions:
-            unique_docs.append(doc)
-        else:
-            print(f"🔁 Skipped duplicate: '{qc[:50]}...'")
-    return unique_docs
-
-def update_vector_store():
-    """Rebuild current_vectorDB with latest data"""
     global vector_store
 
-    print("🔄 Starting vector store rebuild...")
-
-    # Validate base index exists
-    index_faiss = os.path.join(UNI_INDEX_DIR, "index.faiss")
-    index_pkl = os.path.join(UNI_INDEX_DIR, "index.pkl")
-    if not (os.path.exists(index_faiss) and os.path.exists(index_pkl)):
-        raise FileNotFoundError(
-            f"❌ Base index not found in {UNI_INDEX_DIR}\n"
-            "Please ensure:\n"
-            "  - 'index.faiss' and 'index.pkl' exist\n"
-            "  - You've built the uni_index first."
-        )
-
-    # Clear current_vectorDB
-    if os.path.exists(VECTOR_DB_DIR):
-        print(f"🧹 Clearing old vector store at {VECTOR_DB_DIR}")
-        shutil.rmtree(VECTOR_DB_DIR, onerror=handle_remove_readonly)
-    os.makedirs(VECTOR_DB_DIR, exist_ok=True)
-
-    # Load base FAISS (uni_index)
-    print(f"📂 Loading base knowledge from {UNI_INDEX_DIR}...")
-    try:
-        base_store = FAISS.load_local(
-            UNI_INDEX_DIR,
-            embeddings=embedding_model,
-            allow_dangerous_deserialization=True,
-        )
-        print("✅ Base index loaded successfully.")
-    except Exception as e:
-        raise RuntimeError(f"❌ Failed to load base index: {e}")
-
-    # Save base to current_vectorDB
-    base_store.save_local(VECTOR_DB_DIR)
-    vector_store = base_store
-    print(f"💾 Base index copied to {VECTOR_DB_DIR}")
-
-    # Load fresh Firebase Q&A
-    try:
-        firebase_docs = load_firebase_qna()
-    except Exception as e:
-        print(f"❌ Cannot proceed: Firebase load failed: {e}")
-        raise
-
-    if not firebase_docs:
-        print("🟡 No Firebase documents found.")
-        return
-
-    # Deduplicate and add only new docs
-    new_docs = deduplicate_docs(vector_store, firebase_docs)
-    if new_docs:
-        print(f"📥 Adding {len(new_docs)} new document(s) from Firebase...")
-        vector_store.add_documents(new_docs)
-        vector_store.save_local(VECTOR_DB_DIR)
-        print(f"✅ Successfully added {len(new_docs)} new Q&A entries.")
-    else:
-        print("🟢 No new Q&A entries to add.")
-
-    print(f"🎉 Vector store rebuild complete: {VECTOR_DB_DIR}")
-
-# -------------------------------
-# 🚀 Startup Event
-# -------------------------------
-@app.on_event("startup")
-async def startup_event():
-    """On startup: rebuild vector store with latest data"""
-    try:
-        update_vector_store()
-        print("🚀 FastAPI server started! Chatbot is ready with up-to-date knowledge.")
-    except Exception as e:
-        print(f"❌ Startup failed: {e}")
-        raise
-
-# -------------------------------
-# 💬 Chat Logic (Improved)
-# -------------------------------
-def convert_to_langchain_messages(messages: List[BaseMessage]):
-    """Convert frontend/history messages to LangChain format"""
-    lc_messages = []
-    for m in messages:
-        if isinstance(m, dict):
-            if m["type"] == "human":
-                lc_messages.append(HumanMessage(content=m["content"]))
-            elif m["type"] == "ai":
-                lc_messages.append(AIMessage(content=m["content"]))
-            elif m["type"] == "system":
-                lc_messages.append(SystemMessage(content=m["content"]))
-        elif isinstance(m, (HumanMessage, AIMessage, SystemMessage)):
-            lc_messages.append(m)
-    return lc_messages
-
-def generate_refined_query(history: List[BaseMessage], user_input: str) -> str:
-    """Generate a standalone query using chat history"""
-    messages = convert_to_langchain_messages(history) + [HumanMessage(content=user_input)]
-    system_msg = SystemMessage(content=(
-        "You are an assistant that rewrites user questions into clear, self-contained queries for document retrieval.\n"
-        "Rules:\n"
-        "1. If the user's message depends on prior context, rewrite it to include the missing context.\n"
-        "2. If the message is already clear and independent, do not change it.\n\n"
-        "Examples:\n"
-        "History: 'What are the tuition fees for the Master of Science in Biology?'\n"
-        "User: 'What about scholarships?'\n"
-        "Output: 'What scholarships are available for the Master of Science in Biology?'\n\n"
-        "History: 'Tell me about the Bachelor of Arts in French program.'\n"
-        "User: 'Tell me about the Bachelor of Arts in French program.'\n"
-        "Output: 'Tell me about the Bachelor of Arts in French program.'\n"
-    ))
-   
-    prompt = [system_msg] + messages + [HumanMessage(content="Generate a concise, standalone query:")]
-    response = llm.invoke(prompt)
-    return response.content if hasattr(response, "content") else response
-
-def retrieve_docs(query: str):
-    """Retrieve relevant Q&A pairs from vector store"""
-    docs = vector_store.similarity_search(query, k=10)
-    return "\n\n".join(
-        f"Doc {i+1}:\nQ: {d.page_content}\nA: {d.metadata.get('answer', '')}\nSource: {d.metadata.get('source_file', 'unknown')}"
-        for i, d in enumerate(docs)
+    index_faiss = os.path.join(
+        VECTOR_DB_DIR,
+        "index.faiss"
     )
 
-async def generate_final_answer(user_id: str, history: List[BaseMessage], context: str, question: str) -> AsyncGenerator[str, None]:
-    """Stream the final answer using LLM + context"""
-    
-    system_msg = SystemMessage(content="You are a helpful assistant. Use the following context to answer the question. If it's not a question just chat normally")
-    context_msg = SystemMessage(content=f"Context:\n{context}")
-    conversation = convert_to_langchain_messages(history)
-    prompt = [system_msg, context_msg] + conversation + [HumanMessage(content=question)]
+    index_pkl = os.path.join(
+        VECTOR_DB_DIR,
+        "index.pkl"
+    )
 
-    full_answer = []
-    async for chunk in llm.astream(prompt):
-        
-        token = getattr(chunk, "content", "")
-        if token:
-            full_answer.append(token)
+    if not (
+        os.path.exists(index_faiss)
+        and os.path.exists(index_pkl)
+    ):
+        raise FileNotFoundError(
+            f"FAISS database not found: {VECTOR_DB_DIR}"
+        )
+
+    vector_store = FAISS.load_local(
+        VECTOR_DB_DIR,
+        embeddings=embedding_model,
+        allow_dangerous_deserialization=True,
+    )
+
+    logger.info(
+        "FAISS database loaded successfully."
+    )
+
+
+# ==========================================
+# STARTUP
+# ==========================================
+
+@app.on_event("startup")
+async def startup_event():
+
+    logger.info("Starting RUPP AI Chatbot...")
+
+    load_vector_store()
+
+    logger.info("RUPP AI Chatbot is ready.")
+
+
+# ==========================================
+# MESSAGE CONVERSION
+# ==========================================
+
+def convert_to_langchain_messages(
+    messages: List[BaseMessage]
+):
+
+    lc_messages = []
+
+    for message in messages:
+
+        if isinstance(message, dict):
+
+            if message.get("type") == "human":
+                lc_messages.append(
+                    HumanMessage(
+                        content=message["content"]
+                    )
+                )
+
+            elif message.get("type") == "ai":
+                lc_messages.append(
+                    AIMessage(
+                        content=message["content"]
+                    )
+                )
+
+            elif message.get("type") == "system":
+                lc_messages.append(
+                    SystemMessage(
+                        content=message["content"]
+                    )
+                )
+
+        elif isinstance(
+            message,
+            (HumanMessage, AIMessage, SystemMessage)
+        ):
+            lc_messages.append(message)
+
+    return lc_messages
+
+
+# ==========================================
+# QUERY REFINEMENT
+# ==========================================
+
+async def generate_refined_query(
+    history: List[BaseMessage],
+    user_input: str
+) -> str:
+
+    """
+    Rewrite follow-up questions into standalone queries.
+
+    Example:
+
+    Previous:
+    Tell me about ITE.
+
+    Current:
+    What about GPA?
+
+    Refined:
+    What is the GPA information for ITE?
+    """
+
+    if not history:
+        return user_input.strip()
+
+    follow_up = re.match(
+        r"^(what about|how about|and\b|what if|"
+        r"how much|how many|when is it|where is it|"
+        r"does it|is it|that\b|there\b|"
+        r"what are|tell me more|give me more|"
+        r"more information)",
+        user_input.strip(),
+        re.IGNORECASE,
+    )
+
+    short_question = len(user_input.split()) <= 8
+
+    pronoun_question = bool(
+        re.search(
+            r"\b(it|they|them|this|that|these|those|"
+            r"their|its|same|also)\b",
+            user_input,
+            re.IGNORECASE
+        )
+    )
+
+    # Rewrite only when the question may depend
+    # on previous conversation.
+    if not (
+        follow_up
+        or short_question
+        or pronoun_question
+    ):
+        return user_input.strip()
+
+    system_msg = SystemMessage(
+        content="""
+You are a university question understanding assistant.
+
+Rewrite the user's latest question into a standalone
+question using the conversation history.
+
+Rules:
+
+1. Understand the department or program from history.
+2. Understand the topic of the latest question.
+3. Preserve the user's original intent.
+4. Include the department only when it is clear
+   from the conversation.
+5. Do not invent information.
+6. Do not answer the question.
+7. Do not add unrelated details.
+8. Keep the original language when possible.
+9. Return ONLY the rewritten question.
+"""
+    )
+
+    messages = (
+        convert_to_langchain_messages(history[-10:])
+        + [HumanMessage(content=user_input)]
+    )
+
+    try:
+
+        response = await llm.ainvoke(
+            [system_msg] + messages
+        )
+
+        refined_query = (
+            response.content
+            if hasattr(response, "content")
+            else str(response)
+        )
+
+        return (
+            refined_query.strip().strip("\"'")
+            or user_input.strip()
+        )
+
+    except Exception:
+
+        logger.exception(
+            "Query refinement failed."
+        )
+
+        return user_input.strip()
+
+
+# ==========================================
+# FORMAT DATABASE ANSWERS
+# ==========================================
+
+def format_answer(answer) -> str:
+
+    """Convert stored JSON/list answers into readable text."""
+
+    if isinstance(answer, str):
+
+        answer = answer.strip()
+
+        if answer.startswith(("[", "{")):
+
+            try:
+                answer = json.loads(answer)
+
+            except json.JSONDecodeError:
+                pass
+
+    if isinstance(answer, list):
+
+        formatted_items = [
+            format_answer(item)
+            for item in answer
+        ]
+
+        return "\n".join(
+            f"- {item}"
+            for item in formatted_items
+            if item
+        )
+
+    if isinstance(answer, dict):
+
+        formatted_items = [
+            (key, format_answer(value))
+            for key, value in answer.items()
+        ]
+
+        return "\n".join(
+            f"- {key}: {value}"
+            for key, value in formatted_items
+            if value
+        )
+
+    return (
+        str(answer).strip()
+        if answer is not None
+        else ""
+    )
+
+
+# ==========================================
+# KEYWORD EXTRACTION
+# ==========================================
+
+def search_terms(text: str):
+
+    terms = set()
+
+    for token in re.findall(
+        r"[a-z0-9]+",
+        text.casefold()
+    ):
+
+        if token.endswith("ies") and len(token) > 4:
+
+            token = f"{token[:-3]}y"
+
+        elif token.endswith("ing") and len(token) > 5:
+
+            token = token[:-3]
+
+        elif token.endswith("s") and len(token) > 4:
+
+            token = token[:-1]
+
+        if token not in ENGLISH_STOP_WORDS:
+            terms.add(token)
+
+    return terms
+
+
+# ==========================================
+# FAISS RETRIEVAL
+# ==========================================
+
+def retrieve_context(query: str) -> str:
+
+    """
+    Retrieve relevant documents.
+
+    Combine semantic similarity and keyword matching.
+    """
+
+    if vector_store is None:
+
+        raise RuntimeError(
+            "The knowledge index is not ready."
+        )
+
+    matches = (
+        vector_store.similarity_search_with_relevance_scores(
+            query,
+            k=RETRIEVAL_K
+        )
+    )
+
+    query_terms = search_terms(query)
+
+    ranked_matches = []
+
+    for document, semantic_score in matches:
+
+        question = document.metadata.get(
+            "question",
+            document.page_content
+        )
+
+        document_terms = search_terms(question)
+
+        lexical_score = (
+            len(query_terms & document_terms)
+            / len(query_terms)
+            if query_terms
+            else 0
+        )
+
+        combined_score = (
+            0.7 * max(semantic_score, 0)
+            + 0.3 * lexical_score
+        )
+
+        ranked_matches.append(
+            (document, combined_score)
+        )
+
+    ranked_matches.sort(
+        key=lambda item: item[1],
+        reverse=True
+    )
+
+    if not ranked_matches:
+        return ""
+
+    best_score = ranked_matches[0][1]
+
+    if best_score < ANSWER_SCORE_THRESHOLD:
+
+        logger.info(
+            "No sufficiently relevant document found."
+        )
+
+        return ""
+
+    context_parts = []
+
+    for document, score in ranked_matches:
+
+        if score < ANSWER_SCORE_THRESHOLD:
+            continue
+
+        question = document.metadata.get(
+            "question",
+            ""
+        )
+
+        answer = document.metadata.get(
+            "answer",
+            ""
+        )
+
+        formatted_answer = format_answer(answer)
+
+        if not formatted_answer:
+            continue
+
+        context_parts.append(
+            f"""
+Question: {question}
+
+Answer:
+{formatted_answer}
+
+Relevance score: {score:.3f}
+"""
+        )
+
+    return "\n\n".join(context_parts)
+
+
+# ==========================================
+# SMART FALLBACK
+# ==========================================
+
+async def generate_smart_fallback(
+    user_question: str,
+    history: List[BaseMessage]
+) -> AsyncGenerator[str, None]:
+
+    """
+    Generate a natural response when
+    the knowledge base cannot answer the question.
+    """
+
+    fallback_prompt = SystemMessage(
+        content="""
+You are a friendly and helpful university assistant
+for the Royal University of Phnom Penh (RUPP).
+
+The knowledge base does not contain enough
+verified information to answer the student's question.
+
+Your task is to respond naturally and helpfully.
+
+IMPORTANT RULES:
+
+1. Understand the student's actual question.
+2. Identify the department or program if mentioned
+   or clearly established in conversation history.
+3. Identify the topic, such as GPA, tuition,
+   curriculum, admission, or scholarships.
+4. Respond in the same language as the student.
+5. Explain politely that verified information
+   is currently unavailable.
+6. Do not invent university information.
+7. Do not guess tuition fees, GPA requirements,
+   subject lists, or admission requirements.
+8. Suggest a relevant next step.
+9. Do not give the same generic response
+   for every question.
+10. Keep the answer concise and natural.
+11. Do not claim that you checked official sources
+    if you did not actually check them.
+12. Do not pretend to know information
+    that is missing from the knowledge base.
+
+If the student asks about GPA:
+Explain that the specific GPA information
+is not currently available.
+
+If the student asks about tuition:
+Explain that the verified fee information
+is not currently available.
+
+If the student asks about subjects:
+Explain that the verified curriculum information
+is not currently available.
+
+If the student asks about scholarships:
+Explain that the verified scholarship information
+is not currently available.
+
+IMPORTANT:
+Your job is to help the student understand
+what information is missing and what they can
+ask about next.
+
+Never invent factual university information.
+"""
+    )
+
+    messages = [
+        fallback_prompt
+    ]
+
+    messages.extend(
+        convert_to_langchain_messages(
+            history[-10:]
+        )
+    )
+
+    messages.append(
+        HumanMessage(
+            content=user_question
+        )
+    )
+
+    async for chunk in llm.astream(messages):
+
+        content = chunk.content
+
+        if isinstance(content, str) and content:
+
+            yield content
+
+
+# ==========================================
+# LLM FINAL ANSWER GENERATION
+# ==========================================
+
+async def generate_final_answer(
+    user_question: str,
+    context: str,
+    history: List[BaseMessage]
+) -> AsyncGenerator[str, None]:
+
+    """
+    Generate a natural and friendly response
+    using retrieved university knowledge.
+    """
+
+    # ======================================
+    # NO CONTEXT - SMART FALLBACK
+    # ======================================
+
+    if not context:
+
+        logger.info(
+            "No relevant context. Using smart fallback."
+        )
+
+        async for token in generate_smart_fallback(
+            user_question,
+            history
+        ):
+
             yield token
-    
-    # Save AI response to history
-    full_text = "".join(full_answer)
-    user_histories.setdefault(user_id, []).append(AIMessage(content=full_text))
 
-# -------------------------------
-# 📡 API Endpoints
-# -------------------------------
+        return
+
+    # ======================================
+    # NORMAL ANSWER GENERATION
+    # ======================================
+
+    system_prompt = """
+You are a friendly and helpful AI chatbot
+for the Royal University of Phnom Penh (RUPP).
+
+Your responsibility is to answer questions naturally
+using the retrieved university knowledge.
+
+IMPORTANT RESPONSE INSTRUCTIONS:
+
+1. Do not simply copy the database answer.
+   Transform it into a natural and helpful response.
+
+2. Start with a short introduction that directly
+   addresses the user's question.
+
+3. Preserve ALL important information from the
+   retrieved answer, including names, numbers,
+   programs, and important details.
+
+4. When the answer contains a list:
+   - Introduce the list naturally.
+   - Use clear bullet points.
+   - Explain the items briefly when appropriate.
+
+5. After the list, add a useful closing sentence
+   when it improves the response.
+
+6. Make the answer friendly, professional,
+   and easy for university students to understand.
+
+7. Do not create unsupported information.
+
+8. Never invent scholarship eligibility,
+   scholarship amounts, deadlines, application procedures,
+   university policies, or official requirements.
+
+9. If the database does not provide a detail,
+   do not pretend that you know it.
+
+10. If multiple retrieved records discuss different
+    questions, do not combine their answers as though
+    they describe the same thing.
+
+11. Do not repeat the same information unnecessarily.
+
+12. Use the same language as the user's question.
+
+13. Do not mention FAISS, databases, embeddings,
+    retrieval, or internal system processes.
+
+14. Answer the question directly.
+    Do not add unnecessary explanations.
+
+IMPORTANT:
+The retrieved information is your factual source.
+You may improve presentation and explain the information,
+but you must not change its factual meaning.
+
+If the retrieved information does not answer
+the actual question, clearly explain that the
+specific information is unavailable instead of
+using unrelated information.
+
+RETRIEVED KNOWLEDGE:
+
+{context}
+"""
+
+    messages = [
+
+        SystemMessage(
+            content=system_prompt.format(
+                context=context
+            )
+        )
+
+    ]
+
+    # Include recent conversation history.
+    messages.extend(
+        convert_to_langchain_messages(
+            history[-10:]
+        )
+    )
+
+    # Current user question.
+    messages.append(
+        HumanMessage(
+            content=user_question
+        )
+    )
+
+    # Stream LLM response.
+    async for chunk in llm.astream(messages):
+
+        content = chunk.content
+
+        if isinstance(content, str) and content:
+
+            yield content
+
+
+# ==========================================
+# REQUEST MODEL
+# ==========================================
+
 class ChatRequest(BaseModel):
-    user_id: str
-    message: str
+
+    user_id: str = Field(
+        min_length=1,
+        max_length=128
+    )
+
+    message: str = Field(
+        min_length=1,
+        max_length=2000
+    )
+
+
+# ==========================================
+# CHAT ENDPOINT
+# ==========================================
 
 @app.post("/chat")
 async def chat(req: ChatRequest):
+
     user_id = req.user_id
-    user_msg = req.message
 
-    # Initialize history if needed
-    user_histories.setdefault(user_id, [])
-    # Append user input and trim history
-    user_histories[user_id].append(HumanMessage(content=user_msg))
-    user_histories[user_id] = user_histories[user_id][-MAX_HISTORY:]
+    user_msg = req.message.strip()
 
-    # Step 1: generate refined query
-    refined_query = generate_refined_query(user_histories[user_id][:-1], user_msg)
-    
-    print("\n refined_query: ", refined_query, "\n" )
+    if not user_msg:
 
-    # Step 2: retrieve context
-    retrieved_context = retrieve_docs(refined_query)
-
-
-    # Step 3: generate final answer with context and full history
-    async def event_generator() -> AsyncGenerator[str, None]:
-        first_token= True
-        async for token in generate_final_answer(user_id,user_histories[user_id], retrieved_context, refined_query):
-            if first_token:
-                print(token)
-                first_token= False
-
-            yield f"data: {token}\n\n"
-            print(token)
-           
-
-    return StreamingResponse(event_generator(), media_type="text/event-stream")
-
-@app.post("/rebuild-vector-store")
-def rebuild_vector_store_endpoint():
-    """Admin endpoint: rebuild vector DB with latest Firebase data"""
-    timestamp = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
-    print(f"🔄 /rebuild-vector-store triggered at {timestamp}")
-
-    try:
-        update_vector_store()
-        return {
-            "status": "success",
-            "message": "Vector store rebuilt with latest Firebase data",
-            "timestamp": timestamp,
-            "vector_db": "current_vectorDB",
-        }
-    except Exception as e:
-        print(f"❌ Rebuild failed: {e}")
         raise HTTPException(
-            status_code=500,
-            detail=f"Rebuild failed: {str(e)}"
+            status_code=400,
+            detail="Please enter a question."
         )
 
-@app.get("/faq")
-def get_faq():
-    """Get FAQ data (example endpoint)"""
-    with open("faq.json") as f:
-        return json.load(f)
+    history = list(
+        user_histories.get(user_id, [])
+    )
 
-@app.put("/faq")
-def update_faq(new_data: dict):
-    """Update FAQ data (example endpoint)"""                   
-    with open("faq.json", "w") as f:
-        json.dump(new_data, f, indent=2)
-    return {"status": "updated"}
+    try:
+
+        # Step 1: Refine user question.
+
+        refined_query = await generate_refined_query(
+            history,
+            user_msg
+        )
+
+        logger.info(
+            "Original question: %s",
+            user_msg
+        )
+
+        logger.info(
+            "Refined question: %s",
+            refined_query
+        )
+
+        # Step 2: Retrieve knowledge from FAISS.
+
+        retrieved_context = await asyncio.to_thread(
+            retrieve_context,
+            refined_query
+        )
+
+        logger.info(
+            "Retrieved context length: %s",
+            len(retrieved_context)
+        )
+
+    except Exception as exc:
+
+        logger.exception(
+            "Failed to prepare chatbot response."
+        )
+
+        raise HTTPException(
+            status_code=503,
+            detail=(
+                "The assistant is temporarily unavailable. "
+                "Please try again shortly."
+            )
+        ) from exc
+
+    # ======================================
+    # STREAM RESPONSE
+    # ======================================
+
+    async def event_generator():
+
+        answer_parts = []
+
+        try:
+
+            async for token in generate_final_answer(
+                user_msg,
+                retrieved_context,
+                history
+            ):
+
+                answer_parts.append(token)
+
+                yield (
+                    f"data: {json.dumps(token, ensure_ascii=False)}\n\n"
+                )
+
+            # Save conversation history.
+
+            user_histories[user_id] = (
+
+                history
+                + [
+                    HumanMessage(
+                        content=user_msg
+                    ),
+                    AIMessage(
+                        content="".join(answer_parts)
+                    )
+                ]
+
+            )[-MAX_HISTORY:]
+
+        except Exception:
+
+            logger.exception(
+                "Failed while generating chatbot response."
+            )
+
+            error_message = {
+                "error": (
+                    "The assistant could not finish "
+                    "this answer. Please try again."
+                )
+            }
+
+            yield (
+                f"data: {json.dumps(error_message)}\n\n"
+            )
+
+    return StreamingResponse(
+        event_generator(),
+        media_type="text/event-stream",
+        headers={
+            "Cache-Control": "no-cache",
+            "X-Accel-Buffering": "no",
+        }
+    )
+
+
+# ==========================================
+# HEALTH CHECK
+# ==========================================
+
+@app.get("/health")
+def health():
+
+    return {
+        "status": (
+            "ok"
+            if vector_store is not None
+            else "not_ready"
+        ),
+        "model": OLLAMA_MODEL,
+        "embedding": EMBEDDING_MODEL,
+        "vector_database": (
+            "loaded"
+            if vector_store is not None
+            else "not_loaded"
+        )
+    }
+
+
+# ==========================================
+# RELOAD VECTOR DATABASE
+# ==========================================
+
+@app.post("/reload-vector-store")
+@app.post(
+    "/rebuild-vector-store",
+    include_in_schema=False
+)
+def reload_vector_store_endpoint():
+
+    try:
+
+        load_vector_store()
+
+        return {
+            "status": "success",
+            "vector_db": "current_vectorDB"
+        }
+
+    except Exception as exc:
+
+        logger.exception(
+            "Failed to reload vector store."
+        )
+
+        raise HTTPException(
+            status_code=500,
+            detail="Failed to reload local vector store."
+        ) from exc
+
+
+# ==========================================
+# FAQ ENDPOINT
+# ==========================================
+
+@app.get("/faqs")
+def get_faqs() -> List[str]:
+
+    if vector_store is None:
+
+        raise HTTPException(
+            status_code=503,
+            detail="The local knowledge index is not ready."
+        )
+
+    questions = {
+
+        str(
+            doc.metadata.get("question", "")
+        ).strip()
+
+        for doc in vector_store.docstore._dict.values()
+
+    }
+
+    return sorted(
+        question
+        for question in questions
+        if question
+    )
+
+
+# ==========================================
+# RUN SERVER
+# ==========================================
+
+if __name__ == "__main__":
+
+    import uvicorn
+
+    uvicorn.run(
+        "api:app",
+        host="0.0.0.0",
+        port=8001,
+        reload=True
+    )

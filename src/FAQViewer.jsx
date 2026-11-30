@@ -1,23 +1,22 @@
 import { useEffect, useState } from "react";
-import { db } from "./firebase"; // Adjust path as needed
-import { collection, getDocs } from "firebase/firestore";
 
 export default function FAQQuickQuestions({ onSend }) {
   const [faqs, setFaqs] = useState([]);
   const [disabled, setDisabled] = useState(false);
+  const apiUrl = import.meta.env.VITE_API_URL || "http://localhost:8001";
 
   useEffect(() => {
     const loadFaqs = async () => {
       try {
-        const querySnapshot = await getDocs(collection(db, "faqs"));
-        const questions = querySnapshot.docs.map((doc) => doc.data().question);
-        setFaqs(questions);
+        const response = await fetch(`${apiUrl}/faqs`);
+        if (!response.ok) throw new Error(`FAQ request failed (${response.status}).`);
+        setFaqs(await response.json());
       } catch (err) {
-        console.error("Failed to load FAQs from Firebase", err);
+        console.error("Failed to load local FAQ suggestions", err);
       }
     };
     loadFaqs();
-  }, []);
+  }, [apiUrl]);
 
   const handleClick = async (question) => {
     if (disabled) return;
